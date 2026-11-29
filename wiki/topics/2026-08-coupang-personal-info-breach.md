@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-11-26 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MHU1UnZNMkp2ZjduRGZwT2s3M2UyWVdERXhmVU8tdENvUW9tb1ZRdDBPS2FRTXNLZjBLalQwRmRVWGpCTzg4dXM0b0lBSWF4alRvZkFR0gFQQVVfeXFMTVhiSWdHLVRyVTlLX3BIMXlmUExjcUdmanhWQklRY0V1T1JVXzBTeTJtVnFxYVQyUmFmV0NMNE83THN4cjB6QVpaQXV6Ym1XVGA?oc=5) — 쿠팡 개인정보 유출 1년, 과징금 불복 소송 철회 필요 주장
 - 2026-11-19 [개인정보보호위원회](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ad3ZUTE9rT2hkTHpXaWNqZTdpX20tenpzZ2N2cnIyNFpOd29SeFBhY24yUTd1MElEdHAtVWVKT2FSSlJ1SFREWm8zTnVlLUIyZldWSVlCVFZ2dnlTRER5WDlmTUo2cktmcTY00gFUQVVfeXFMTWpwdS0wNnREZTNwclEzNGV1dFlVaGhMUHpBSXl1NjYxVlphaHNlZW9OcWY4TUZkX2E4eldvbk9xb0IzRXNpMmhtbHc5VnlCVXRic3Z6?oc=5) — 2차 피해 없어도 과징금 4236억원 처분 유지
 - 2026-09-27 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FaGl1amlyS1MtY3djYnRuZndhRDhPZU51ejRjb1paRURZT1lFbGxvSS1MMXROd3VHNlJwYlhuLWJNbGJkcjlnMkVLRU5iaVVQeFhpc3RNbTExeHg4b0E?oc=5) — 쿠팡 과징금 산정 과정 재분석, 기사 상세 검토
 - 2026-09-26 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lTHhtWUlac0l5QU9pVkZ5Rm40THRHaFY2QVZwdHVZd3pkRWthZUtIV3BmZlY1QlItclNvUDZlOWd1QWlSOVpyX09GZzdZRnZuUWUxX1JIQkV3cVpJd1FYdHRB?oc=5) — 쿠팡 과징금 4,236억원 산정 적법성 재확인, 순액법 적용·약한 위반 판정 모두 불수용

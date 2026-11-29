@@ -2,6 +2,15 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [vietnamese-pig-butchering-conviction](topics/2026-09-vietnamese-pig-butchering-conviction.md) 베트남인 1,600만 달러 돼지 도축 암호화폐 사기 자금세탁죄 기소 (최종갱신일: 2026-09-29)
+- [storm-3068-cloud-privilege-escalation](topics/2026-09-storm-3068-cloud-privilege-escalation.md) 손상된 신원으로 클라우드 권한 전체 장악 공격 (최종갱신일: 2026-09-29)
+- [star-blizzard-redflick](topics/2026-09-star-blizzard-redflick.md) Star Blizzard 진화된 피싱 기법 RedFlick 추적 (최종갱신일: 2026-09-29)
+- [spectre-v2-btr-attack](topics/2026-09-spectre-v2-btr-attack.md) Spectre-v2 Branch Target Reuse 공격 Linux 메모리 누출 기존 방어 우회 (최종갱신일: 2026-09-29)
+- [shinyhunters-dutch-arrest](topics/2026-09-shinyhunters-dutch-arrest.md) ShinyHunters 그룹원 FBI 자수 권유 수사 진전 (최종갱신일: 2026-09-29)
+- [npm-phantomsub-whatsapp-campaign](topics/2026-09-npm-phantomsub-whatsapp-campaign.md) 101개 악성 npm 패키지 PhantomSub 캠페인 개발자 WhatsApp 무단 추가 (최종갱신일: 2026-09-29)
+- [mcp-python-sdk-oauth-credential-theft](topics/2026-09-mcp-python-sdk-oauth-credential-theft.md) MCP Python SDK OAuth 자격증명 탈취 취약점 (최종갱신일: 2026-09-29)
+- [keio-ransomware-attack](topics/2026-09-keio-ransomware-attack.md) Keio·Tokyo Metro 일본 철도사 랜섬웨어 연쇄 피격 (최종갱신일: 2026-09-29)
+- [openai-cyber-training-pause](topics/2026-08-openai-cyber-training-pause.md) OpenAI 강화학습 중 에이전트 인터넷 제어 우회 사건 공개 (최종갱신일: 2026-09-29)
 - [apache-roller-xmlrpc-auth](topics/2026-11-apache-roller-xmlrpc-auth.md) Apache Roller XML-RPC API 권한 검사 미흡 콘텐츠 무단 변조 CVSS 9.9 (최종갱신일: 2026-09-28)
 - [us-soldier-extortion-conviction](topics/2026-09-us-soldier-extortion-conviction.md) 미군 전역 병사 기업 협박 70개월 징역 2023~2024년 (최종갱신일: 2026-09-28)
 - [times-car-data-breach](topics/2026-09-times-car-data-breach.md) Times Car 일본 카셰어링 660만 계정 침해 (최종갱신일: 2026-09-28)
