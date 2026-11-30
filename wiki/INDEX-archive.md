@@ -2,6 +2,17 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [venezuela-atm-jackpotting-guilty](topics/2026-09-venezuela-atm-jackpotting-guilty.md) Tren de Aragua 연계 ATM 잭팟팅 미국 제재 지정 (최종갱신일: 2026-09-30)
+- [teamviewer-multiple-vulnerabilities](topics/2026-09-teamviewer-multiple-vulnerabilities.md) TeamViewer 고심각도 취약점 긴급 패치 필요 (최종갱신일: 2026-09-30)
+- [openssl-dtls-heap-leak](topics/2026-09-openssl-dtls-heap-leak.md) OpenSSL DTLS 힙 메모리 누출 취약점 (최종갱신일: 2026-09-30)
+- [korea-gov24-personal-data-leak](topics/2026-09-korea-gov24-personal-data-leak.md) 정부24 어린이포털 취약점으로 메모리 덤프 유출 (최종갱신일: 2026-09-30)
+- [kimsuky-funhouse-hangul-campaign](topics/2026-09-kimsuky-funhouse-hangul-campaign.md) Funhouse 랜섬웨어 Kimsuky 악성 한글 문서 배포 (최종갱신일: 2026-09-30)
+- [google-ai-vuln-surge](topics/2026-09-google-ai-vuln-surge.md) AI 시대 취약점 발견·악용 대폭 급증 (최종갱신일: 2026-09-30)
+- [csuite-phishing-m365-rmm](topics/2026-09-csuite-phishing-m365-rmm.md) CSuite 피싱 M365 자격증명 탈취 RMM 설치 (최종갱신일: 2026-09-30)
+- [cisco-catalyst-sd-wan-manager-rce](topics/2026-09-cisco-catalyst-sd-wan-manager-rce.md) Cisco Catalyst SD-WAN Manager 관리자 권한 인증우회 제로데이 (최종갱신일: 2026-09-30)
+- [china-uat-11587-antino-backdoor](topics/2026-09-china-uat-11587-antino-backdoor.md) 중국 연계 UAT-11587 아시아 정부 기관 Antino 백도어 (최종갱신일: 2026-09-30)
+- [chatgpt-custom-gpt-clickfix-rat](topics/2026-09-chatgpt-custom-gpt-clickfix-rat.md) ChatGPT 맞춤 앱 RAT 배포 캠페인 40건 적발 (최종갱신일: 2026-09-30)
+- [ai-agents-github-image-leakage](topics/2026-09-ai-agents-github-image-leakage.md) AI 코딩 에이전트 내부 이미지 13,000건 공개 (최종갱신일: 2026-09-30)
 - [vietnamese-pig-butchering-conviction](topics/2026-09-vietnamese-pig-butchering-conviction.md) 베트남인 1,600만 달러 돼지 도축 암호화폐 사기 자금세탁죄 기소 (최종갱신일: 2026-09-29)
 - [storm-3068-cloud-privilege-escalation](topics/2026-09-storm-3068-cloud-privilege-escalation.md) 손상된 신원으로 클라우드 권한 전체 장악 공격 (최종갱신일: 2026-09-29)
 - [star-blizzard-redflick](topics/2026-09-star-blizzard-redflick.md) Star Blizzard 진화된 피싱 기법 RedFlick 추적 (최종갱신일: 2026-09-29)
