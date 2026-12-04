@@ -18616,5 +18616,1793 @@
     "tags": [],
     "title": "국가 데이터 교환: 운영 메커니즘 및 시민을 위한 실질적인 혜택",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX21XVG1jRk9LRXRlVnZZcmJSNXYtZXJiODVCNkE2QmxGX1hvYTYzcER3RlZEeVJkakN4b1JuVTFrZ0N6cnJoYTJoeEVlWVBzajJEcTVjbDNJU3BhTVFfcGs4eTI1STJCNDJudmJtX3lRc2hKR1NpX3RoTF9CNU5lZnBVMVhtNnlLVnI1eFBTWXVPa1pMWnJIWlZDdlVyeDdpbHdkcVZ1dW1mU1VL?oc=5"
+  },
+  {
+    "category": "critical",
+    "id": "CVE-2026-85046",
+    "kev": true,
+    "published": "2026-09-04T00:00:00+00:00",
+    "severity": "critical",
+    "source": "CISA KEV",
+    "summary": "Google Chromium V8 contains a type confusion vulnerability that allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, an",
+    "tags": [],
+    "title": "CVE-2026-85046: Google Chromium V8 Type Confusion Vulnerability (Google Chromium V8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85046"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-102095",
+    "published": "2026-09-30T21:16:56.120",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Kiteworks Email Protection Gateway before version 9.5.0 is vulnerable to Server-Side Request Forgery. Kiteworks Email Protection Gateway performed server-side fetches of URLs contained in the message content it processed, without adequately restricting the fetch destination. A remote, unauthenticated sender could craft a message that caused the gateway to issue requests to internal services and cloud instance metadata endpoints and return the responses, potentially disclosing sensitive internal data and, depending on the internal service reached, affecting its state.",
+    "tags": [],
+    "title": "CVE-2026-102095 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102095"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-102102",
+    "published": "2026-09-30T21:16:57.000",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Kiteworks Email Protection Gateway before version 9.5.0 is vulnerable to Server-Side Request Forgery (SSRF). A server-side request forgery (SSRF) weakness in Kiteworks Email Protection Gateway could allow a remote, unauthenticated attacker to induce the gateway to issue crafted requests to internal or otherwise unintended network destinations. The requests are triggered while the gateway retrieves an issuer certificate in an inbound message. Depending on the services reachable from the gateway, this could disclose sensitive internal information or disrupt gateway operation.",
+    "tags": [],
+    "title": "CVE-2026-102102 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102102"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-102103",
+    "published": "2026-09-30T21:16:57.127",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Kiteworks Email Protection Gateway before version 9.5.0 is vulnerable to Server-Side Request Forgery (SSRF). A server-side request forgery (SSRF) weakness in Kiteworks Email Protection Gateway could allow a remote, unauthenticated attacker to induce the gateway to issue crafted requests to internal or otherwise unintended network destinations. The requests are triggered while the gateway retrieves a certificate revocation list in an inbound message. Depending on the services reachable from the gateway, this could disclose sensitive internal information or disrupt gateway operation.",
+    "tags": [],
+    "title": "CVE-2026-102103 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102103"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-102104",
+    "published": "2026-09-30T21:16:57.250",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Kiteworks Email Protection Gateway before version 9.5.0 is vulnerable to Server-Side Request Forgery (SSRF). A server-side request forgery (SSRF) weakness in Kiteworks Email Protection Gateway could allow a remote, unauthenticated attacker to induce the gateway to issue crafted requests to internal or otherwise unintended network destinations. The requests are triggered while the gateway performs an online certificate status check for an inbound message. Depending on the services reachable from the gateway, this could disclose sensitive internal information or disrupt gateway operation.",
+    "tags": [],
+    "title": "CVE-2026-102104 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102104"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-102105",
+    "published": "2026-09-30T21:16:57.370",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Kiteworks Email Protection Gateway before version 9.5.0 is vulnerable to Server-Side Request Forgery (SSRF). A server-side request forgery (SSRF) weakness in Kiteworks Email Protection Gateway could allow a remote, unauthenticated attacker to induce the gateway to issue crafted requests to internal or otherwise unintended network destinations. The requests are triggered while the gateway renders message content that references external resources. Depending on the services reachable from the gateway, this could disclose sensitive internal information or trigger unintended actions on internal systems.",
+    "tags": [],
+    "title": "CVE-2026-102105 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102105"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-102106",
+    "published": "2026-09-30T21:16:57.490",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Improper authentication in a Kiteworks Email Protection Gateway administrative service. An administrative service in Kiteworks Email Protection Gateway did not consistently enforce administrator authentication, so the required password check could be bypassed. An attacker who referenced a valid administrator account could potentially create, modify, or delete internal users and managed domains and change their security-feature configuration without authenticating; deleting a managed domain also removes its user accounts and could lock administrators out of the gateway.",
+    "tags": [],
+    "title": "CVE-2026-102106 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102106"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-102115",
+    "published": "2026-09-30T21:16:59.180",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Kiteworks Core did not correctly validate a parameter submitted to the password reset workflow. An unauthenticated attacker who knew the email address of a user with a locally stored password could potentially reset that account's password without access to the emailed reset link and then authenticate as that user, including where the account holds administrative privileges.",
+    "tags": [],
+    "title": "CVE-2026-102115 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102115"
+  },
+  {
+    "category": "high",
+    "cvss": 9.3,
+    "id": "CVE-2026-102147",
+    "published": "2026-09-30T21:17:03.633",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "A stored cross-site scripting (XSS) weakness in Kiteworks Core could allow an unauthenticated attacker to store crafted content that later executes arbitrary JavaScript in the authenticated session of an administrator who views the affected page. This could have permitted the attacker to gain full administrative control, including the creation of a new administrative account.",
+    "tags": [],
+    "title": "CVE-2026-102147 (CVSS 9.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102147"
+  },
+  {
+    "category": "high",
+    "cvss": 9.4,
+    "id": "CVE-2026-102149",
+    "published": "2026-09-30T21:17:03.760",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Kiteworks Email Protection Gateway did not sufficiently restrict which account a certificate could be assigned to. This could allow an attacker to associate a certificate with another user's account, affecting the confidentiality and integrity of that account's encrypted mail and, where certificate-based login is enabled, potentially permitting unauthorized access to the account.",
+    "tags": [],
+    "title": "CVE-2026-102149 (CVSS 9.4)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102149"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-129817",
+    "published": "2026-11-27T15:17:36.963",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine.\n\n\n\nThis issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed.\n\n\n\nAs this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users.\n\n\n\nNOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
+    "tags": [],
+    "title": "CVE-2026-129817 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129817"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-138258",
+    "published": "2026-11-29T23:17:00.477",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "HTTP::Message::Signature versions before 0.1.1 for Perl download public keys from a client-named host without a response size limit.\n\nTo verify a request, the module fetches the signatures directory from the host named in the Signature-Agent header. The default user agent sets no maximum response size, so the whole response is read into memory.\n\nA remote client can send a signed request naming its own server, which then returns an arbitrarily large response and exhausts the verifier's memory.",
+    "tags": [],
+    "title": "CVE-2026-138258 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138258"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-124294",
+    "published": "2026-11-30T00:17:58.000",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Net::Server versions through 2.018 for Perl admit unlisted clients when an allow rule contains top-level alternation, as allow_deny anchors only the first and last branch.\n\nEach allow and deny rule is matched against the peer address, and against the peer hostname under reverse_lookups, as /^$_$/. In a rule with an ungrouped |, the ^ binds to the first branch and the $ to the last, so the rule 10\\.0\\.0\\.1|10\\.0\\.0\\.2 matches any address that starts with 10.0.0.1 or ends with 10.0.0.2.\n\nA remote client at an address the operator never listed, such as 10.0.0.15 or 110.0.0.2, passes the allow check. Under double  reverse_lookups, a hostname rule of the same shape also admits a PTR name such as a.example.attacker.test.",
+    "tags": [],
+    "title": "CVE-2026-124294 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124294"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-124296",
+    "published": "2026-11-30T00:17:58.223",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Net::Server::HTTP versions through 2.018 for Perl allow a single request to abort a worker with out-of-memory via the client's Content-Length used as a read size in exec_cgi.\n\nexec_cgi forwards the request body to the CGI script with read() calls sized by the Content-Length header. Perl grows the buffer to that size before reading, so a request declaring a huge length aborts the worker with an out-of-memory error that no eval can catch.\n\nThe same loop never treats a 0 return from read() as end of input. When the client closes its side before sending the declared body, the remaining length stays unchanged and the loop spins at full CPU until the request times out.\n\nAny server that dispatches requests to a CGI script, including an app target given as an executable, is affected.",
+    "tags": [],
+    "title": "CVE-2026-124296 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124296"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-124299",
+    "published": "2026-11-30T00:17:58.563",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Net::Server versions through 2.018 for Perl allow file access outside the chroot jail via relative paths when post_bind calls chroot without chdir.\n\nThe working directory stays wherever the server was started, outside the new root. Relative paths, and paths climbing from it with .., resolve against the real filesystem.\n\nA request handler that opens a request-influenced relative path can read or write files outside the jail with the run-as user's permissions, which the chroot option exists to prevent.",
+    "tags": [],
+    "title": "CVE-2026-124299 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124299"
+  },
+  {
+    "category": "high",
+    "cvss": 9.4,
+    "id": "CVE-2026-124306",
+    "published": "2026-11-30T00:17:59.357",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Net::Server::HTTP versions through 2.018 for Perl allow a remote client to reach an app handler that a reverse proxy blocks, via dot segments that app dispatch does not remove.\n\nThe app setting maps path prefixes to CGI scripts or code references. Dispatch matches each prefix against the request path as received, without removing \".\" and \"..\" segments, so GET /admin/../pub runs the handler configured for /admin.\n\nWhere a reverse proxy enforces access rules on the normalised path and forwards the original request path, a remote client can run a handler the proxy was meant to block.",
+    "tags": [],
+    "title": "CVE-2026-124306 (CVSS 9.4)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124306"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-135843",
+    "published": "2026-11-30T00:17:59.663",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write.\n\nprocess_request bounds each request with an alarm whose handler dies, and print_psgi_body writes the response to the blocking client socket. When the alarm interrupts a write that has already sent part of its buffer, perl's I/O layer returns the partial count without running the handler and blocks again on the rest, so the handler runs only once the write ends.\n\nA remote attacker who requests a response larger than the socket buffers and then stops reading holds one server process per connection. Enough such connections to reach max_servers stop the server from answering new requests.",
+    "tags": [],
+    "title": "CVE-2026-135843 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135843"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-120362",
+    "published": "2026-11-30T01:17:04.000",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Email::Address::XS versions before 1.06 for Perl allow injection of extra addresses when formatting a display name that contains \"=?\".\n\nThe formatter treats any display name or group name containing \"=?\" as an RFC 2047 encoded word and writes it without quoting or escaping. A name such as \"=? <admin@example.com>, x\" is emitted as address-list syntax.\n\nAn attacker who controls a display name passed to format_email_addresses or format can add recipients to the formatted address list.",
+    "tags": [],
+    "title": "CVE-2026-120362 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120362"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-143883",
+    "published": "2026-12-03T20:17:45.373",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formAccept of the file /goform/formAccept of the component Web-based Configuration Interface. This manipulation of the argument submit-url causes os command injection. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-143883 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143883"
+  },
+  {
+    "category": "high",
+    "cvss": 9.6,
+    "id": "CVE-2026-18155",
+    "published": "2026-12-03T20:17:48.553",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+    "tags": [
+      "금융"
+    ],
+    "title": "CVE-2026-18155 (CVSS 9.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+  },
+  {
+    "category": "high",
+    "cvss": 9.6,
+    "id": "CVE-2026-18158",
+    "published": "2026-12-03T20:17:48.740",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1  could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+    "tags": [
+      "금융"
+    ],
+    "title": "CVE-2026-18158 (CVSS 9.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18158"
+  },
+  {
+    "category": "high",
+    "cvss": 9.6,
+    "id": "CVE-2026-18160",
+    "published": "2026-12-03T20:17:49.070",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+    "tags": [
+      "금융"
+    ],
+    "title": "CVE-2026-18160 (CVSS 9.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-18168",
+    "published": "2026-12-03T20:17:49.257",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0,  and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to improper neutralization of user-controlled input during JavaScript evaluation.",
+    "tags": [
+      "금융"
+    ],
+    "title": "CVE-2026-18168 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18168"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-108183",
+    "published": "2026-12-03T21:17:52.920",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this vulnerability to execute arbitrary operating system commands.",
+    "tags": [],
+    "title": "CVE-2026-108183 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-143935",
+    "published": "2026-12-03T21:18:04.990",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-143935 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935"
+  },
+  {
+    "category": "high",
+    "cvss": 9.6,
+    "id": "CVE-2026-118743",
+    "published": "2026-12-04T00:19:10.760",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+    "tags": [],
+    "title": "CVE-2026-118743 (CVSS 9.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743"
+  },
+  {
+    "category": "high",
+    "cvss": 10.0,
+    "id": "CVE-2026-133300",
+    "published": "2026-12-04T00:19:11.157",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+    "tags": [],
+    "title": "CVE-2026-133300 (CVSS 10.0)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-139934",
+    "published": "2026-12-04T00:19:11.340",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+    "tags": [],
+    "title": "CVE-2026-139934 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-105103",
+    "published": "2026-12-04T03:17:04.313",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "A backdoor in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows the manufacturer to maintain persistent remote control over all sold devices via a Command and Control server (imei.elinktek.cn:8090). The device automatically connects to the C2 server every 24 hours and transmits device telemetry including IMEI, ICCID, MAC address, serial number, firmware version, and WiFi SSID. The C2 server can respond with commands to: (1) remotely reboot the device, (2) perform factory reset erasing all user data, (3) change the web admin password, (4) change the WiFi password. The API also returns MQTT broker credentials enabling real-time bidirectional communication via imei.elinktek.cn:1883. The C2 API is unauthenticated and publicly accessible, allowing any attacker who knows a device IMEI and serial number to obtain MQTT credentials and send commands. This is an intentional backdoor, not a software vulnerability, as the C2 infrastructure is actively maintained and responds to requests.",
+    "tags": [],
+    "title": "CVE-2026-105103 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105103"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-105104",
+    "published": "2026-12-04T03:17:04.473",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows unauthenticated attackers to gain administrative access to any device. The firmware contains multiple hard-coded passwords for web administration, WiFi access, IMEI modification, and SIM switching functions. These credentials are identical across all manufactured devices and cannot be changed by end users, allowing attackers who obtain the credentials through reverse engineering to access administrative functions on any device.",
+    "tags": [],
+    "title": "CVE-2026-105104 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105104"
+  },
+  {
+    "category": "high",
+    "cvss": 8.4,
+    "id": "CVE-2020-17141",
+    "published": "2020-12-10T00:15:15.933",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Microsoft Exchange Remote Code Execution Vulnerability",
+    "tags": [
+      "RCE"
+    ],
+    "title": "CVE-2020-17141 (CVSS 8.4)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-17141"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-78439",
+    "published": "2026-09-08T18:20:41.757",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Stack-based buffer overflow in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.",
+    "tags": [],
+    "title": "CVE-2026-78439 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78439"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-81955",
+    "published": "2026-09-08T18:20:59.120",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.",
+    "tags": [],
+    "title": "CVE-2026-81955 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81955"
+  },
+  {
+    "category": "high",
+    "cvss": 8.7,
+    "id": "CVE-2026-102092",
+    "published": "2026-09-30T21:16:55.743",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Kiteworks Core before version 9.5.0 is vulnerable to Stored Cross-site Scripting (XSS) that could allow an authenticated user to store crafted content that executes arbitrary JavaScript in another user's authenticated session when they preview shared content. This could potentially lead to session compromise and account takeover.",
+    "tags": [],
+    "title": "CVE-2026-102092 (CVSS 8.7)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102092"
+  },
+  {
+    "category": "high",
+    "cvss": 8.7,
+    "id": "CVE-2026-102100",
+    "published": "2026-09-30T21:16:56.750",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Kiteworks Core before version 9.5.0 is vulnerable to Stored Cross-Site Scripting. A stored cross-site scripting (XSS) weakness in Kiteworks Core could allow an authenticated user to submit content that, when later viewed by another user, executes arbitrary JavaScript in that user's authenticated session. This could be used to perform actions on the victim's behalf and may have permitted account takeover, including of higher-privileged users. Exploitation requires the victim to view the attacker-supplied content.",
+    "tags": [],
+    "title": "CVE-2026-102100 (CVSS 8.7)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102100"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-102101",
+    "published": "2026-09-30T21:16:56.880",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Kiteworks Core before version 9.5.0 is vulnerable to Deserialization of Untrusted Data. A deserialization weakness in Kiteworks Core could, under certain conditions, allow crafted data to be deserialized unsafely, potentially resulting in remote code execution on the appliance. Exploitation depends on an attacker first being able to influence the affected data, so this issue is not exploitable on its own.",
+    "tags": [
+      "RCE"
+    ],
+    "title": "CVE-2026-102101 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102101"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-102120",
+    "published": "2026-09-30T21:17:00.057",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A privilege escalation vulnerability in Kiteworks could have allowed an attacker who had already obtained code execution on one node of a clustered Kiteworks deployment to run operating system commands with elevated privileges on another node of the same cluster. Insufficient input validation in an internal cluster management function let attacker-supplied values reach a privileged execution context; exploitation requires existing access to a node in the cluster, and the affected function is not reachable from outside the cluster.",
+    "tags": [],
+    "title": "CVE-2026-102120 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102120"
+  },
+  {
+    "category": "high",
+    "cvss": 8.6,
+    "id": "CVE-2026-102121",
+    "published": "2026-09-30T21:17:00.213",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A form-rendering interface in the Advanced Forms component is reachable without authentication so that published forms can be displayed to anonymous visitors, but it returned more data than the form itself required. Anyone who knew the web address of a published form could potentially retrieve the form owner's Kiteworks account profile, including personal details, along with parts of the deployment's configuration settings; no passwords, authentication tokens, or multi-factor secrets were exposed.",
+    "tags": [],
+    "title": "CVE-2026-102121 (CVSS 8.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102121"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-102125",
+    "published": "2026-09-30T21:17:00.813",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "The sandbox that isolates document conversion on a Kiteworks appliance did not fully confine the code running inside it. Code already executing within that sandbox could potentially escape its confinement and act with the privileges of the service account that runs the application, which could allow an attacker in that position to read or modify application data and configuration, or to disrupt the service on the affected appliance.",
+    "tags": [],
+    "title": "CVE-2026-102125 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102125"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-102126",
+    "published": "2026-09-30T21:17:00.963",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A stored cross-site scripting (XSS) weakness in Kiteworks Core could allow an administrator holding only a single, narrowly scoped delegated permission to store crafted content that later executes arbitrary JavaScript in the authenticated session of a System Administrator who views the affected page. This could have permitted the lower-privileged administrator to escalate to full administrative control of the tenant, including the creation of a new administrative account.",
+    "tags": [],
+    "title": "CVE-2026-102126 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102126"
+  },
+  {
+    "category": "high",
+    "cvss": 6.5,
+    "id": "CVE-2026-102963",
+    "published": "2026-11-27T16:18:02.527",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "dns_resolve_cancel_with_name() in subsys/net/lib/dns/resolve.c looks up the pending query to cancel by DNS id plus a hash of the name the caller originally asked for. When a reply contains only a CNAME, the resolver sends a new query for the alias and overwrites the slot's query_hash with the hash of the alias name. After one or more CNAME hops, cancelling by the original name silently fails with -ENOENT and the query stays pending.\n\nzsock_getaddrinfo() (exec_query() in subsys/net/lib/sockets/getaddrinfo.c) passes a pointer to its stack-local ai_state as the resolver callback context. When its semaphore wait times out, it calls dns_cancel_addr_info_with_name(), ignores the result, and returns. The CNAME re-query restarts the resolver timer, so a CNAME-only response that arrives more than about 100 ms after the query lets the getaddrinfo() wait expire first. The cancel then fails and getaddrinfo() returns. An attacker who can supply DNS responses can trigger this reliably: a malicious or compromised DNS server, an on-path attacker, or any host on the link for mDNS/LLMNR lookups. The device only has to resolve a name with getaddrinfo().\n\nWhen the orphaned query later times out, dns_resolve_cb() writes the status and calls k_sem_give() on the dead stack frame. If the attacker answers the alias query instead, the callback copies attacker-supplied address data through a stale ai_arr pointer read from the reused stack. The result is a kernel fault (denial of service) or memory corr",
+    "tags": [],
+    "title": "CVE-2026-102963 (CVSS 6.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102963"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-130488",
+    "published": "2026-11-29T22:18:15.110",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cross-site state-changing requests.",
+    "tags": [],
+    "title": "CVE-2026-130488 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130488"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-144268",
+    "published": "2026-12-03T18:17:25.287",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Zealot 5.3.0 through 6.2.2 contains a missing authorization vulnerability in Api::CollaboratorsController#create that allows authenticated users to add themselves as app admins. Attackers with any API token can send POST requests to /api/apps/:app_id/collaborators with their user_id and role=admin to read, modify, delete apps and remove collaborators.",
+    "tags": [],
+    "title": "CVE-2026-144268 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144268"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-108139",
+    "published": "2026-12-03T19:17:15.677",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to have untrusted data deserialized by the backup service on Windows-based backup servers, resulting in instantiation of attacker-chosen .NET types and disclosure of internal error details. The certificate exchange service used to connect Veeam Backup Enterprise Manager to the backup server is exposed without authentication and deserializes request data without type restrictions.",
+    "tags": [],
+    "title": "CVE-2026-108139 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108139"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-108144",
+    "published": "2026-12-03T19:17:15.907",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windows-based backup server while an Enterprise Manager registration is pending. The Enterprise Manager certificate update service is reachable without authentication and trusts a certificate thumbprint supplied by the caller instead of deriving it from the certificate data. An attacker can therefore register their own certificate as the Enterprise Manager signing key and request access tokens on its behalf.",
+    "tags": [],
+    "title": "CVE-2026-108144 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108144"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-108145",
+    "published": "2026-12-03T19:17:16.027",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to execute arbitrary commands on the backup server with the privileges of the Veeam Backup Service, which is SYSTEM on Windows-based servers. The job management interface of the backup service lets this role modify backup job options, including the pre-job script command, even though the role is not permitted to edit jobs. The user can then start the job to run the injected command.",
+    "tags": [],
+    "title": "CVE-2026-108145 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108145"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-124158",
+    "published": "2026-12-03T19:17:17.940",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an authenticated user to gain elevated privileges due to an unqualified library call. A bad actor could cause user-controlled code to run with administrator privilege.",
+    "tags": [],
+    "title": "CVE-2026-124158 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124158"
+  },
+  {
+    "category": "high",
+    "cvss": 8.3,
+    "id": "CVE-2026-143862",
+    "published": "2026-12-03T19:17:29.720",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability was found in ProFTPD up to 1.3.10rc5. Affected by this issue is the function auth_user of the file modules/mod_auth.c. The manipulation results in improper authentication. The attack may be launched remotely. The exploit has been made public and could be used. Upgrading to version 1.3.10rc6 can resolve this issue. The patch is identified as 04f1ac85bef8ee0cae4cdbe915c7278b451f11c8. Upgrading the affected component is recommended.",
+    "tags": [],
+    "title": "CVE-2026-143862 (CVSS 8.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143862"
+  },
+  {
+    "category": "high",
+    "cvss": 4.7,
+    "id": "CVE-2026-144334",
+    "published": "2026-12-03T19:17:31.190",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account allowed to create drive-root directories can influence the owner identity recorded by SoftFileLock and MarkerSoftFileLock, including for locks in a private directory. If the holder dies, later processes can mistake the dead owner's marker for a remote hold and leave the lock unavailable. This issue is fixed in version 4.3.0.",
+    "tags": [],
+    "title": "CVE-2026-144334 (CVSS 4.7)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144334"
+  },
+  {
+    "category": "high",
+    "cvss": 2.5,
+    "id": "CVE-2026-144339",
+    "published": "2026-12-03T19:17:31.870",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a native lock file can delay a nonblocking or short-timeout FileLock acquisition. With AsyncFileLock(run_in_executor=False), the delay also blocks unrelated tasks on the event loop. The default executor keeps the loop responsive but an acquisition can still miss its own deadline on the affected release. The delay is caused by a Windows opportunistic lock (oplock). This issue is fixed in version 4.3.0.",
+    "tags": [],
+    "title": "CVE-2026-144339 (CVSS 2.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144339"
+  },
+  {
+    "category": "high",
+    "cvss": 2.5,
+    "id": "CVE-2026-144341",
+    "published": "2026-12-03T19:17:32.207",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, another local account with read access to a SQLite lock database can delay cancellation of an AsyncReadWriteLock acquisition. The task and application shutdown can wait past the task deadline, up to the lock's own timeout. Older databases and deliberately shared databases may grant the necessary access. The delay is caused by a Windows opportunistic lock (oplock). This issue is fixed in version 4.3.0.",
+    "tags": [],
+    "title": "CVE-2026-144341 (CVSS 2.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144341"
+  },
+  {
+    "category": "high",
+    "cvss": 2.5,
+    "id": "CVE-2026-144342",
+    "published": "2026-12-03T19:17:32.373",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a shared strict-lock claims directory can delay a later StrictSoftFileLock acquisition beyond its timeout. This requires an aged private record left by an interrupted acquisition. The observed effect was a delayed acquisition. This issue is fixed in version 4.3.0.",
+    "tags": [],
+    "title": "CVE-2026-144342 (CVSS 2.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144342"
+  },
+  {
+    "category": "high",
+    "cvss": 2.5,
+    "id": "CVE-2026-144389",
+    "published": "2026-12-03T20:17:46.063",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects SoftFileLock, MarkerSoftFileLock and SoftFileLease when another process holds a read-handle opportunistic lock on the stale marker. The delay is caused by a Windows opportunistic lock (oplock). This issue is fixed in version 4.3.0.",
+    "tags": [],
+    "title": "CVE-2026-144389 (CVSS 2.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144389"
+  },
+  {
+    "category": "high",
+    "cvss": 3.3,
+    "id": "CVE-2026-144392",
+    "published": "2026-12-03T20:17:46.403",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to an idle StrictSoftFileLock sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during a nonblocking acquisition. This issue is fixed in version 4.3.0.",
+    "tags": [],
+    "title": "CVE-2026-144392 (CVSS 3.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144392"
+  },
+  {
+    "category": "high",
+    "cvss": 3.3,
+    "id": "CVE-2026-144404",
+    "published": "2026-12-03T20:17:47.257",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a process with read access to strict-lock claims can cause StrictSoftFileLock.release() to fail. A published claim can continue blocking later acquisitions after the reader closes its handle. The handle behavior was confirmed on Windows 11. This issue is fixed in version 4.3.0.",
+    "tags": [],
+    "title": "CVE-2026-144404 (CVSS 3.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144404"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-112767",
+    "published": "2026-12-03T21:17:53.827",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A privileged executable search-path vulnerability in the UpdateParam.bat script included with Silicon Labs CP210x Universal Windows Driver version 11.6.0 allows a local attacker with sufficient filesystem access to execute arbitrary code with elevated privileges when an administrator runs the script. The script invokes regedit.exe without specifying an absolute trusted path, potentially causing an attacker-controlled executable placed in the driver package directory to execute instead of the legitimate Windows registry editor. The corrected version is 11.6.0 02-OCT-2026 release.",
+    "tags": [],
+    "title": "CVE-2026-112767 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112767"
+  },
+  {
+    "category": "high",
+    "cvss": 3.3,
+    "id": "CVE-2025-71478",
+    "published": "2026-12-04T00:19:09.183",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Zipware for Windows through 1.6 contains a Mark-of-the-Web bypass vulnerability because it does not propagate the Zone.Identifier alternate data stream to extracted files. Attackers can persuade victims to download and extract ZIP archives containing malicious .bat, .cmd, .js or .hta scripts that run without SmartScreen warnings in the user's context.",
+    "tags": [],
+    "title": "CVE-2025-71478 (CVSS 3.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71478"
+  },
+  {
+    "category": "high",
+    "cvss": 8.2,
+    "id": "CVE-2026-144477",
+    "published": "2026-12-04T00:19:16.213",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "readsb 3.14.1607 before 3.16.8 contains a heap-based buffer overflow vulnerability in readFspec() in net_io.c that copies ASTERIX FSPEC and variable-length item bytes into a fixed-size heap buffer for as long as each byte has its extension (FX) bit set, without a length limit or a check against the end of the received data. Remote unauthenticated attackers who can send data to an ASTERIX input, enabled with --net-asterix-in-port or an asterix_in net-connector, can send a record with a long FX chain to write attacker-controlled bytes past the end of the buffer, crashing readsb or corrupting heap memory.",
+    "tags": [],
+    "title": "CVE-2026-144477 (CVSS 8.2)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144477"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-144499",
+    "published": "2026-12-04T00:19:17.523",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "ASN1SCC before 4.7.0.1 contains an out-of-bounds write vulnerability in the SequenceOf_decode template in StgC/xer_c.stg, which generates XER decoders for SEQUENCE OF types that store each decoded element at arr[i] in a loop running until the closing tag and compare the element count with the type's maximum size only after the loop ends. Attackers who supply crafted XER input with more elements than the SIZE constraint allows to an application using decoders generated with -XER by an affected version can write attacker-controlled element values past the end of the fixed-size array, corrupting adjacent memory, crashing the decoder or potentially executing code. Decoders generated by affected versions remain vulnerable until they are regenerated with a fixed version and rebuilt.",
+    "tags": [],
+    "title": "CVE-2026-144499 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144499"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-144500",
+    "published": "2026-12-04T00:19:17.710",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "ASN1SCC before 4.7.0.1 contains a buffer overflow vulnerability in Xer_DecodePrimitiveElement() in asn1crt/asn1crt_encoding_xer.c, the XER runtime that the compiler emits alongside generated C decoders, which copies the text content of an XML element into the caller's buffer until the next '<' without any length limit. The runtime decodes INTEGER, REAL, BOOLEAN, ENUMERATED, NULL, OCTET STRING, BIT STRING and OBJECT IDENTIFIER values through fixed stack buffers of 256 to 2048 bytes, and character strings directly into the decoded value. Attackers who supply crafted XER input to an application using decoders generated with -XER by an affected version can overflow these buffers with overlong element content, crashing the decoder or potentially executing code. Decoders generated by affected versions remain vulnerable until they are regenerated with a fixed version and rebuilt.",
+    "tags": [],
+    "title": "CVE-2026-144500 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144500"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-144501",
+    "published": "2026-12-04T00:19:17.900",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Improperly controlled model selection in the license and generic JSON import of Hermine before 0.7.1 allows an authenticated user with the license or generic import permission to create or overwrite arbitrary database objects, including a superuser account, via a crafted JSON file.",
+    "tags": [],
+    "title": "CVE-2026-144501 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144501"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-77417",
+    "published": "2026-12-04T00:19:19.673",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Local CI is a ground-up rewrite of the GitHub Actions orchestration layer that runs entirely on a personal machine. From version 0.3.0 to before version 0.17.0, dtu-github-actions exposes DTU control endpoints for seeding jobs, registering runners, and dumping state without authentication. An attacker able to reach an active ephemeral DTU server can inject a job that a runner executes. This issue has been patched in version 0.17.0.",
+    "tags": [],
+    "title": "CVE-2026-77417 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77417"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-77418",
+    "published": "2026-12-04T00:19:20.283",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Local CI is a ground-up rewrite of the GitHub Actions orchestration layer that runs entirely on a personal machine. From version 0.8.1 to before version 0.17.0, dtu-github-actions constructs a shell command from attacker-controlled Git compare route parameters. An attacker able to reach the ephemeral DTU server, including from an untrusted job container, can execute commands as the process that runs Agent CI. This issue has been patched in version 0.17.0.",
+    "tags": [],
+    "title": "CVE-2026-77418 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77418"
+  },
+  {
+    "category": "high",
+    "cvss": 8.6,
+    "id": "CVE-2026-144579",
+    "published": "2026-12-04T02:17:00.767",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection bypass in allow_redirects='safe' mode because is_internal_ip() omits 0.0.0.0 and IPv4-mapped IPv6 addresses. Malicious remote servers can redirect requests to 0.0.0.0 or ::ffff:-prefixed addresses to reach loopback services or cloud instance metadata and read the responses.",
+    "tags": [],
+    "title": "CVE-2026-144579 (CVSS 8.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144579"
+  },
+  {
+    "category": "high",
+    "cvss": 8.2,
+    "id": "CVE-2026-144586",
+    "published": "2026-12-04T02:17:02.203",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "LangBot through 4.11.9 contains a symlink following vulnerability in MCP stdio workspace staging that allows sandboxed code to delete or overwrite host files outside the Box sandbox. Code running in the sandbox can replace .mcp, process, or workspace path components with symlinks so the host's rmtree and copytree operations clobber arbitrary host paths with LangBot service privileges.",
+    "tags": [],
+    "title": "CVE-2026-144586 (CVSS 8.2)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144586"
+  },
+  {
+    "category": "high",
+    "cvss": 5.5,
+    "id": "CVE-2026-144587",
+    "published": "2026-12-04T02:17:02.420",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Graphify 0.9.70 through 0.9.126 contains a file disclosure vulnerability that allows attackers to read local host files by bypassing include-directive stripping in Fortran preprocessing. Malicious capital-F Fortran files can use #import, #include_next, line splices, comments, or bare CR line endings to make cpp inline files like credentials into graph.json and LLM context.",
+    "tags": [
+      "AI"
+    ],
+    "title": "CVE-2026-144587 (CVSS 5.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144587"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-144588",
+    "published": "2026-12-04T02:17:02.607",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "turbo-graph 2.8.9 before 3.0.0 contains a cross-site request forgery vulnerability that allows malicious web pages to run Turborepo tasks because the /api/run and /api/graph handlers lack Origin, Referer, Host or token checks. Attackers can trigger simple cross-origin requests with tasks, filter and force parameters to run build, deploy or publish scripts as the developer, reading output via DNS rebinding.",
+    "tags": [],
+    "title": "CVE-2026-144588 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144588"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-144598",
+    "published": "2026-12-04T02:17:04.693",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Homebox 0.22.0-rc.2 through 0.27.1 contains an authentication bypass vulnerability in UserService.LoginOIDC that allows attackers to take over existing accounts by matching unverified OIDC email addresses. Attackers can self-register at the configured identity provider with a victim's email to log in as that user, including superusers, and rebind the account to their OIDC identity.",
+    "tags": [],
+    "title": "CVE-2026-144598 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144598"
+  },
+  {
+    "category": "high",
+    "cvss": 5.5,
+    "id": "CVE-2026-144606",
+    "published": "2026-12-04T02:17:06.327",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Arq Backup for Windows before 7.50.0.0 contains an insecure permissions vulnerability that allows local non-administrator users to read the Arq7Agent configuration file arqagentconfig.json and obtain the derivedAppPassword API credential. Attackers can use the derived AES-256 and HMAC-SHA256 keys to sign requests with X-Arq-Date and X-Arq-HMAC headers to the localhost agent API on port 49050. They can then decrypt responses and read the machine-wide agent configuration from the LocalSystem service.",
+    "tags": [],
+    "title": "CVE-2026-144606 (CVSS 5.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144606"
+  },
+  {
+    "category": "high",
+    "cvss": 8.3,
+    "id": "CVE-2026-144607",
+    "published": "2026-12-04T02:17:06.510",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Tencent WeKnora 0.3.2 through 0.9.1 contains an incorrect authorization vulnerability that allows any self-registered tenant admin to replace the global DocumentReader address via the docreader reconnect endpoint. Attackers can point the shared parser at their own gRPC or HTTP server to steal all tenants' uploaded documents, inject forged parsed content, or break ingestion.",
+    "tags": [],
+    "title": "CVE-2026-144607 (CVSS 8.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144607"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-144665",
+    "published": "2026-12-04T02:17:11.837",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Supabase Studio before commit 0433eeb5f5cc (supabase/studio Docker image before 2026.06.01-sha-a4334a2) contains an SQL injection vulnerability in filterLiteral() in packages/pg-meta/src/query/Query.utils.ts, which inserted any filter value that began with \"ARRAY[\" and ended with \"]\" into generated SQL without quoting it. The Table Editor builds its row queries from filter parameters in the page URL (filter=column:operator:value), so attackers can craft a Table Editor link whose filter value carries arbitrary SQL. When a project member opens the link, Studio runs that SQL against the project database with the privileges Studio uses for the Table Editor, allowing the attacker to read, modify or delete data.",
+    "tags": [],
+    "title": "CVE-2026-144665 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144665"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-144674",
+    "published": "2026-12-04T02:17:13.637",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "UVdesk core-framework through 1.1.7 contains a missing authorization vulnerability in EmailSettingsXHR::updateSettingsXHR that allows any authenticated agent to overwrite config/packages/uvdesk.yaml by submitting unescaped JSON fields. Attackers can embed newlines in the id, name, mailer_id or smtp[transport] fields to inject arbitrary Symfony configuration keys, then trigger /member/cache-clear to apply changes or break application boot.",
+    "tags": [],
+    "title": "CVE-2026-144674 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144674"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-105101",
+    "published": "2026-12-04T03:17:03.023",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "An OS command injection vulnerability in the ping diagnostic function (InternetState.java) in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows unauthenticated attackers with network access to the device web interface to execute arbitrary commands as root via the pingAddress parameter. The vulnerable code passes user input directly to Runtime.getRuntime().exec() without sanitization. The device runs Android 4.4.4 with SELinux in permissive mode, maximizing impact.",
+    "tags": [],
+    "title": "CVE-2026-105101 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105101"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-105102",
+    "published": "2026-12-04T03:17:04.157",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "An authentication bypass vulnerability in the Boa web interface of BDCOM routers allows unauthenticated attackers to download the complete device configuration file containing plaintext administrator credentials. The /boaform/admin/formSaveConfig endpoint fails to validate user authentication or session tokens. By sending a crafted POST request with save_cs=Backup and postSecurityFlag parameters, an attacker can retrieve the full XML configuration including SUSER_NAME, SUSER_PASSWORD (superadmin credentials), CWMP_ACS_PASSWORD (TR-069 credentials), and WiFi passphrases in cleartext. This enables complete device takeover, DNS hijacking, traffic interception, and unauthorized access to the internal network.",
+    "tags": [],
+    "title": "CVE-2026-105102 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105102"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-136988",
+    "published": "2026-12-04T05:19:04.407",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO's `adjust_booking_cost()` method calls `tm_add_cart_item_data()` directly — a path that reaches `wp_handle_upload()` with `test_type=false` and `ALLOW_UNFILTERED_UPLOADS` defined as `true`, fully bypassing WordPress core's filetype checks. This makes it possible for unauthenticated attackers to upload files of any extension, including `.php`, to the `wp-content/uploads/extra_product_options/` directory, potentially enabling remote code execution on the server. Exploitation requires WooCommerce Bookings or Easy Booking to be active and at least one bookable product to be configured with an EPO file-upload element.",
+    "tags": [
+      "RCE"
+    ],
+    "title": "CVE-2026-136988 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136988"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-118966",
+    "published": "2026-12-04T09:17:04.453",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A missing authentication vulnerability in the SSH server of Nokia SR Linux allows an unauthenticated attacker with adjacent network access to execute arbitrary system commands on the affected device. This issue affects SR Linux versions earlier than 24.10.9, 25.10.7 and 26.10.1 running on 7215 IXS, 7220 IXR and 7250 IXR hardware platforms.",
+    "tags": [],
+    "title": "CVE-2026-118966 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118966"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-137449",
+    "published": "2026-12-04T09:17:05.277",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Cross-Site request forgery (CSRF) vulnerability in DivvyDrive Bilişim Teknolojileri A.Ş. DivvyDrive allows Cross Site Request Forgery.\n\nThis issue affects DivvyDrive: from 4.8.3.2 before 4.8.3.13.",
+    "tags": [],
+    "title": "CVE-2026-137449 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137449"
+  },
+  {
+    "category": "high",
+    "cvss": 8.4,
+    "id": "CVE-2026-81133",
+    "published": "2026-12-04T09:17:10.630",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges and Remote execution.",
+    "tags": [],
+    "title": "CVE-2026-81133 (CVSS 8.4)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81133"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-81135",
+    "published": "2026-12-04T09:17:10.977",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
+    "tags": [],
+    "title": "CVE-2026-81135 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81135"
+  },
+  {
+    "author": "",
+    "category": "critical",
+    "id": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=&nttId=73302",
+    "published": "2026-12-04T00:00:00+00:00",
+    "severity": "info",
+    "source": "KISA 보안공지 (보호나라)",
+    "summary": "",
+    "tags": [],
+    "title": "TeamViewer 제품 보안 업데이트 권고",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
+    "published": "2026-12-04T18:07:28+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "넛지헬스케어가 운영하는 건강관리 및 리워드 애플리케이션 캐시워크(Cashwalk)가 외부 해킹 공격을 받아 회원 17명의 개인정보가 유출됐다. 공격자는 관리자 계정을 대상으로 무차별 로그인 공격을 시도해 관리자 페이지에 접속했으며, 회원정보와 로그인 인증 토큰 등을 조회한 것으로 파악됐다.캐시워크는 12월 3일 개인정보 유출 안내 및 사과문을 게시하고 사고 경위와 피해 현황을 공개했다.■ 관리자 계정 대상 무차별 로그인 공격…29일 만에 침해 사실 확인사고 안내문에 따르면 지난 11월 1일 오후 9시 37분경 외부 공격자가 관리자",
+    "tags": [
+      "금융"
+    ],
+    "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209966"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
+    "published": "2026-12-04T18:01:27+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "심리상담 및 정신건강 관리 플랫폼 트로스트(Trost)가 외부 해킹 공격을 받아 이용자들의 개인정보와 정신건강 관련 민감정보가 유출됐다. 이름과 휴대전화번호 등 일반적인 개인정보뿐 아니라 정신과 진료 경험, 심리상담 고민 내용, 상담사가 작성한 내담자 메모, 감정일기 본문까지 외부로 반출됐다. 일부 심리상담사의 주민등록번호와 계좌번호도 유출된 것으로 확인됐다.트로스트를 운영하는 다인은 12월 4일 공식 홈페이지에 일반 회원과 상담사를 대상으로 각각 개인정보 유출 안내 및 사과문을 게시했다.회사 측에 따르면 지난 11월 26일부터 3",
+    "tags": [
+      "금융"
+    ],
+    "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209964",
+    "published": "2026-12-04T17:55:51+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "AIoT(지능형 사물인터넷) 기반 공급망 인텔리전스 기업 윌로그가 지난 3일 제주신협연수원에서 국방혁신기술보안협회, 한국해군과학기술학회와 국방 스마트 물류 체계 고도화 및 보안 강화를 위한 업무협약(MOU)을 체결했다.협약식에는 정경두 국방혁신기술보안협회 이사장, 신승민 한국해군과학기술학회 학회장, 배성훈 윌로그 대표이사 등 주요 관계자가 참석했다.이번 협약은 세 기관이 보유한 전문 역량과 인프라를 결합해 함정, 탄약, 군수물자의 상태 모니터링 과정에 보안 기술을 적용하고 국방 정보통신기술(ICT)과 공급망 보안 체계를 강화하기 위",
+    "tags": [],
+    "title": "윌로그, 국방혁신기술보안협회-한국해군과학기술학회와 국방 물류 보안 협력",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209964"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
+    "published": "2026-12-04T17:50:40+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "국내 증권사를 겨냥한 해킹 공격으로 개인정보 유출 피해가 확대되고 있다. NH투자증권이 고객 2859명의 개인정보 유출 사실을 추가로 확인한 가운데 삼성증권도 정밀 재점검 과정에서 1727명의 개인정보 유출을 추가 확인했다.■ NH투자증권, 고객 2859명 계좌번호 등 유출NH투자증권은 4일 모바일트레이딩시스템(MTS)을 통해 자체 보안점검 과정에서 고객 2859명의 성명과 계좌번호, 계좌 종류 등이 유출된 사실을 확인했다고 밝혔다.지난 2일 보안 모니터링 과정에서 이상 징후를 발견한 NH투자증권은 관련 IP를 차단하고 보안점검을",
+    "tags": [
+      "금융"
+    ],
+    "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
+    "published": "2026-12-04T17:48:19+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "한국해킹보안협회가 윤재옥 국회의원실과 공동으로 오는 11일 오후 1시 30분 서울 여의도 국회의원회관 제1소회의실에서 '제17회 SecureKorea 2026 컨퍼런스'를 개최한다. 올해 행사는 '대한민국을 방어하라'를 주제로 열린다.행사에서는 정보보호 발전에 기여한 유공자 시상이 진행된다. 부총리 겸 과학기술정보통신부 장관 표창과 SecureKorea 대상, 기업·개인·교육·공공 4개 부문 시상을 비롯해 한국인터넷진흥원장 표창과 한국전자통신연구원장 표창이 수여된다.주요 강연 프로그램으로는 과학기술정보통신부가 'AI 확산에 따른 사",
+    "tags": [],
+    "title": "한국해킹보안협회, 11일 '제17회 SecureKorea 2026 컨퍼런스' 개최",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209962"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209961",
+    "published": "2026-12-04T17:24:40+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "AI스페라가 지난 3일 서울 종로구 KT 광화문빌딩에서 열린 'AIDC 사이버회복력 강화 기술 워크숍'에서 AI와 위협 인텔리전스를 결합한 '크리미널 IP SBOM(Criminal IP SBOM)'의 개발 방향을 발표했다.한국사이버안보학회가 주최한 이번 행사는 국가 AI 데이터센터(AIDC)의 사이버회복력을 높이기 위한 방어 기술을 논의하는 자리다.강병탁 AI스페라 대표는 'SBOM이 찾아낸 수만 개의 취약점, AI는 무엇부터 패치할까'를 주제로 자사 보안 제품에 소프트웨어 자재명세서(SBOM)를 적용하며 겪은 현장의 과제와 개선",
+    "tags": [],
+    "title": "AI스페라, AI·위협 인텔리전스 결합한 '크리미널 IP SBOM' 개발 방향 발표",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209961"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
+    "published": "2026-12-04T17:19:01+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "엔피코어가 12월부터 파이오링크의 일본 현지 법인 파이오플랫폼을 통해 랜섬웨어 대응 솔루션 '랜섬마루(RansomMARU)'를 일본 시장에 공급한다. 일본 통신·네트워크 장비 기업 SaXa 역시 11월 27일 공식 발표를 통해 12월부터 자사 보안 장비의 선택 사양으로 랜섬마루를 제공한다고 밝혔다.최근 일본에서는 중소기업을 중심으로 랜섬웨어 피해가 잇따르고 있다. 일본 경찰청 집계에 따르면 2026년 상반기 접수된 랜섬웨어 피해 신고 123건 가운데 79건(약 64%)이 중소기업에서 발생했다. 이는 2020년 하반기 관련 통계를 집",
+    "tags": [
+      "랜섬웨어"
+    ],
+    "title": "엔피코어, 일본 보안 기업 사쿠사와 손잡고 '랜섬마루' 현지 보급",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209960"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
+    "published": "2026-12-04T17:12:38+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "데이터 보안 기업 코헤시티(Cohesity)가 자사 제품의 잠재적인 보안 취약점을 찾아내 수정하기 위해 OpenAI의 GPT 사이버 모델을 도입한다. 코헤시티는 통제되고 격리된 환경에서 소프트웨어 취약점을 점검할 계획이라고 4일 밝혔다.이번 테스트는 코헤시티의 아이덴티티 위협 탐지 및 대응(ITDR) 소프트웨어부터 시작된다. 엔지니어들이 개발 수명주기의 초기 단계에서 취약점을 식별하고 검증해 해결하는 것이 주요 목적이다.코헤시티는 '오픈AI 신뢰 기반 사이버 접근' 프로그램을 통해 '데이브레이크 레드'와 '데이브레이크 블루' 모델에",
+    "tags": [],
+    "title": "코헤시티, 오픈AI 사이버 모델로 제품 보안 취약점 사전 점검",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209959"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209957",
+    "published": "2026-12-04T15:57:30+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "아마존웹서비스(AWS)가 미국 라스베이거스에서 열린 'AWS re:Invent 2026'에서 클라우드 고객센터 솔루션 '아마존 커넥트 커스터머(Amazon Connect Customer)'의 신규 AI 에이전트 기능을 공개했다.기존 AI가 단순 주문 확인에 그쳤다면, 새 기능은 반품이나 보험금 청구, 부정 결제 조사처럼 여러 부서와 시스템이 얽힌 복잡한 고객 문제를 끝까지 해결하는 데 초점을 맞췄다.이번에 추가된 기능은 '프리딕티브 인사이트', '레졸루션', '매니저 어시스트'와 'AI 에이전트 개별 평가 기능' 등 네 가지다.먼저",
+    "tags": [
+      "금융"
+    ],
+    "title": "AWS, 복잡한 고객 응대 처리하는 AI 기능 공개...선제적 문제 해결 지원",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209957"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209955",
+    "published": "2026-12-04T15:32:59+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "가상자산거래소 플라이빗(Flybit)이 신규 회원가입 절차에 대한 보안 강화를 마치고 12월 3일 오전 9시부터 신규 가입 서비스를 재개했다. 지난 11월 29일 서비스를 일시 중단한 지 나흘 만이다.이번 조치는 최근 내부 모니터링 과정에서 수십 건의 비정상적인 회원가입 시도가 포착되면서 이뤄졌다. 플라이빗은 이상징후를 인지한 즉시 해당 계정의 접근을 차단하고, 이용자 보호를 위해 신규 가입을 잠정 중단한 뒤 시스템 점검과 보안 강화 작업을 진행했다.플라이빗 측은 이번 비정상 가입 시도로 인한 실제 보안 침해나 이용자 자산 피해는",
+    "tags": [],
+    "title": "플라이빗, 회원가입 보안 강화 완료...서비스 정상화",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209955"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209954",
+    "published": "2026-12-04T15:05:10+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "파이오링크가 제63회 무역의 날 기념식에서 '700만불 수출의 탑'을 수상했다. 2023년 '500만불 수출의 탑'을 받은 이후 3년 만에 올린 수출 성과다.파이오링크는 이번 수상을 발판 삼아 해외 시장을 넓히고 전체 매출에서 수출이 차지하는 비중을 키워나갈 계획이다.이번 성과는 일본 시장의 꾸준한 성장세가 이끌었다. 일본 기업과 기관에서 디지털 전환과 제로트러스트 보안 체계 도입이 늘어나면서 네트워크 보안 수요가 커졌다. 파이오링크가 현지 파트너사를 늘리며 대응한 결과 보안스위치와 보안AP 공급이 증가했고, 최근 2년간 일본 매출",
+    "tags": [],
+    "title": "파이오링크, '700만불 수출의 탑' 수상",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209954"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209953",
+    "published": "2026-12-04T13:24:05+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "\"인공지능이 사이버공격에 필요한 전문지식의 진입장벽을 낮추고 취약점 발굴부터 공격 실행까지 자동화하면서 기존의 인간 중심 보안체계가 한계에 직면했다. 기업의 사이버보안 전략도 정기적인 점검과 사후 대응에서 벗어나 AI 기반의 지속적인 검증과 실시간 대응, 위험관리 중심으로 전환해야 한다.\" 김창오 KT 개인정보보호최고책임자(CPO·상무)는 12월 3일 서울 광화문 KT 온마당에서 열린 ‘AIDC 사이버회복력 강화 기술 워크숍’에서 ‘Trusted AIDC: AI 시대, 데이터와 인프라 보안의 새로운 패러다임’을 주제로 강연했다.이날",
+    "tags": [
+      "AI"
+    ],
+    "title": "김창오 KT CPO “AI 발전 속도 늦출순 없어…AI 위험 통제 역량이 미래 보안 경쟁력\"",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209953"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209952",
+    "published": "2026-12-04T10:36:32+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "전자결제대행(PG) 업체 웰컴페이먼츠의 해킹 사고로 고객 개인정보와 결제 관련 정보뿐 아니라 일부 마스킹 처리된 카드번호까지 유출된 것으로 파악됐다. 당초 카드번호는 유출되지 않은 것으로 알려졌으나 추가 조사에서 새로운 유출 항목이 확인됐다.◆ 최초 공지 이후 세 차례 수정…카드번호 일부 유출 뒤늦게 확인데일리시큐가 웰컴페이먼츠의 공식 홈페이지를 확인한 결과, 회사는 12월 3일 오후 5시 4차 개인정보 유출 안내문을 게시하고 전체 피해자 1327명 가운데 35명의 카드번호 일부가 유출됐다고 밝혔다. 해당 고객들에게는 문자로 별도",
+    "tags": [
+      "금융"
+    ],
+    "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209952"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209951",
+    "published": "2026-12-04T09:04:04+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "\"인공지능이 스스로 공격 전략을 수립하고 실패한 공격의 원인을 분석해 새로운 공격을 시도하는 시대가 열렸다. 공격자들이 AI 에이전트를 활용해 공격의 속도와 지속성을 높이는 가운데 국가 AI 핵심 인프라인 인공지능 데이터센터(AIDC) 역시 침해사고 예방을 넘어 공격을 견디고 핵심 서비스를 지속할 수 있는 사이버회복력(Cyber Resilience) 중심으로 설계해야 한다.\"손기욱 서울과학기술대학교 교수(한국사이버안보학회 회장)는 12월 3일 서울 광화문 KT 온마당에서 열린 ‘AIDC 사이버회복력 강화 기술 워크숍’에서 AI 에이",
+    "tags": [
+      "AI"
+    ],
+    "title": "손기욱 교수 “AI 데이터센터, 완벽한 방어보다 공격에도 살아남는 사이버회복력 확보해야”",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209951"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209950",
+    "published": "2026-12-04T08:13:25+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "영어교육 전문기업 아발론교육(대표 김명기)이 외부 해킹 공격을 받아 과거 운영을 종료한 캠퍼스의 회원 개인정보와 채용·인사 관련 정보 일부가 유출됐다. 운영을 종료한 지 10~22년이 지난 캠퍼스의 회원정보가 여전히 시스템에 남아 있었던 것으로 파악되면서 개인정보 보관 및 파기 실태에 대한 점검이 필요해졌다.아발론교육은 12월 3일 홈페이지에 개인정보 유출 사실 안내 및 사과문을 게시했다. 지난 11월 24일 홈페이지 일부에서 외부 해킹 흔적을 발견했으며 조사 과정에서 개인정보 유출 사실을 확인한 것으로 알려졌다.■ 과거 회원정보와",
+    "tags": [
+      "금융"
+    ],
+    "title": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209950"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209949",
+    "published": "2026-12-04T08:05:34+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "서울 가락농수산물도매시장의 도매시장법인 중앙청과가 외부 해킹 공격을 받아 홈페이지 회원들의 개인정보 4000여 건이 유출된 것으로 확인됐다.중앙청과는 12월 3일 공식 홈페이지에 개인정보 유출 사고 사과문을 게시하고 지난 1일 회사 업무시스템에 대한 외부 비인가 접근으로 고객 개인정보가 유출된 사실을 확인했다고 밝혔다.■ 업무시스템 비인가 접근…회원 개인정보 외부 유출중앙청과가 공개한 개인정보 유출 내역은 ▲관리번호·성명·회원 아이디(ID)·가입일 4187건 ▲관리번호·성명·회원 아이디·가입일·휴대전화번호 183건이다.두 항목군을",
+    "tags": [
+      "금융"
+    ],
+    "title": "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209949"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209947",
+    "published": "2026-12-04T07:58:57+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "국내 나노기술 연구자들의 교류와 협력을 지원하는 나노기술연구협의회가 해킹 공격을 받아 회원들의 개인정보가 유출됐다. 이름과 연락처뿐 아니라 소속 연구기관과 학력, 전공 등 연구자들의 상세한 신상정보까지 유출된 것으로 확인됐다.나노기술연구협의회는 12월 3일 홈페이지를 통해 외부 침입자가 파일 다운로드 기능의 보안 취약점을 악용해 관리자 계정을 탈취하고 회원정보에 접근했다고 밝혔다.공격은 12월 2일 오후 8시 52분경부터 오후 11시 33분경까지 약 2시간 41분간 이뤄졌다. 협의회는 다음 날인 3일 오전 8시 사고를 인지했다.유출",
+    "tags": [
+      "금융"
+    ],
+    "title": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209947"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209945",
+    "published": "2026-12-04T07:53:55+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "국내 골프장 운영기업 골프존카운티가 외부 해킹 공격을 받아 고객 개인정보와 골프장 예약정보가 유출됐을 가능성이 있는 것으로 확인됐다.골프존카운티는 3일 개인정보 유출 가능성 공지를 통해 지난 1일 외부의 비정상적인 접근을 인지하고 즉시 차단했으며, 긴급 점검 과정에서 일부 고객의 개인정보가 유출됐을 가능성을 확인했다고 밝혔다.회사는 신원 미상의 공격자가 비정상적인 경로로 서버에 접근해 일부 예약정보를 조회한 것으로 추정하고 있다.유출 가능성이 있는 정보는 ▲라운드 일자 ▲티타임 ▲코스정보 ▲내장자명 ▲연락처 ▲성별 ▲프로필 이미지",
+    "tags": [],
+    "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209945"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209944",
+    "published": "2026-12-04T07:41:56+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "법무부가 가석방심사위원회 회의록을 홈페이지에 공개하는 과정에서 개인정보 가림(마스킹) 처리를 제대로 하지 않아 수형자 507명의 개인정보가 노출된 것으로 확인됐다. 성명과 범죄경력뿐 아니라 건강상태, 재범예측지표, 치료 예정 병원 등 민감한 정보까지 포함됐다.법무부는 12월 2일 공식 홈페이지에 개인정보 노출 안내문을 게시하고 사과했다.■ 1년 8개월간 개인정보 노출…문서 가림 처리 미흡법무부는 ‘형의 집행 및 수용자의 처우에 관한 법률’ 제120조에 따라 5년이 경과한 가석방심사위원회 회의록을 홈페이지에 공개하는 과정에서 개인정보",
+    "tags": [
+      "금융"
+    ],
+    "title": "법무부 개인정보 보호 허점…가석방심사 회의록서 수형자 507명 민감정보 노출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209944"
+  },
+  {
+    "author": "Roni Yehanov",
+    "category": "research",
+    "id": "https://unit42.paloaltonetworks.com/?p=190876",
+    "published": "2026-12-03T23:00:13+00:00",
+    "severity": "info",
+    "source": "Unit 42",
+    "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .",
+    "tags": [
+      "피싱"
+    ],
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "published": "2026-12-04T07:26:58+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+    "tags": [],
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "published": "2026-12-04T07:08:57+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+    "tags": [
+      "금융",
+      "랜섬웨어"
+    ],
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "published": "2026-12-03T17:45:35+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+    "tags": [],
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+  },
+  {
+    "author": "Sergiu Gatlan",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "published": "2026-12-04T09:44:22+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+    "tags": [],
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+  },
+  {
+    "author": "Sergiu Gatlan",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "published": "2026-12-04T07:37:14+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "tags": [
+      "제로데이"
+    ],
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+  },
+  {
+    "author": "Lawrence Abrams",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "published": "2026-12-04T01:08:48+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "tags": [],
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  {
+    "author": "Bill Toulas",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+    "published": "2026-12-03T22:14:03+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+    "tags": [],
+    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+  },
+  {
+    "author": "Lawrence Abrams",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "published": "2026-12-03T21:39:06+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+    "tags": [],
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+  },
+  {
+    "author": "Bill Toulas",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "published": "2026-12-03T21:04:26+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "tags": [
+      "RCE"
+    ],
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+  },
+  {
+    "author": "Lawrence Abrams",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "published": "2026-12-03T19:21:39+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+    "tags": [],
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+    "published": "2026-12-03T20:18:00+00:00",
+    "severity": "info",
+    "source": "The Record",
+    "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+    "tags": [],
+    "title": "European Commission: Meta likely broke the law by allowing scam ads",
+    "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads"
+  },
+  {
+    "author": "Pierluigi Paganini",
+    "category": "high",
+    "id": "https://securityaffairs.com/?p=204621",
+    "published": "2026-12-03T23:30:28+00:00",
+    "severity": "info",
+    "source": "Security Affairs",
+    "summary": "The EU Commission’s internal systems were down for hours. It cites network maintenance, but a cyberattack from October is still under investigation. The European Commission’s core internal IT systems were down for several hours on Thursday morning, leaving thousands of civil servants unable to work. Four EU officials confirmed the outage to the outlet on […]",
+    "tags": [],
+    "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
+    "url": "https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html"
+  },
+  {
+    "author": "Hazel Burton",
+    "category": "high",
+    "id": "6b10710a54663a0001b140ba",
+    "published": "2026-12-03T19:00:00+00:00",
+    "severity": "info",
+    "source": "Cisco Talos",
+    "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
+    "tags": [],
+    "title": "The Good Chocolate",
+    "url": "https://blog.talosintelligence.com/the-good-chocolate/"
+  },
+  {
+    "author": "Lindsay Myers",
+    "category": "research",
+    "id": "https://www.microsoft.com/en-us/security/blog/?p=151169",
+    "published": "2026-12-03T17:00:00+00:00",
+    "severity": "info",
+    "source": "Microsoft Security Blog",
+    "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog .",
+    "tags": [],
+    "title": "What’s new in Microsoft Security: December 2026",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "https://isc.sans.edu/diary/rss/33574",
+    "published": "2026-12-04T02:30:12+00:00",
+    "severity": "info",
+    "source": "SANS ISC",
+    "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+    "tags": [],
+    "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+    "url": "https://isc.sans.edu/diary/rss/33574"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMicEFVX3lxTE4xZTF1Y3pJYi1EYXNrdXFBNzhHWExFNWcwVnRQWmdrbjZXeGlwRk9rTHcwUWxYTEpBd0IwZHh1NEVxSnZNWWFFUnJxcWRsdERkNnpuLWFiMmwwNllEX1JGbFFFQU1FN1Y2V0dmUWh0aUQ",
+    "published": "2026-12-03T18:30:01+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "MiniMax M4 vs Gemini 4 Carbon: 100만당 $0.80 vs $4.00",
+    "tags": [],
+    "title": "MiniMax M4 vs Gemini 4 Carbon: 100만당 $0.80 vs $4.00",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xZTF1Y3pJYi1EYXNrdXFBNzhHWExFNWcwVnRQWmdrbjZXeGlwRk9rTHcwUWxYTEpBd0IwZHh1NEVxSnZNWWFFUnJxcWRsdERkNnpuLWFiMmwwNllEX1JGbFFFQU1FN1Y2V0dmUWh0aUQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMikgFBVV95cUxQT3UtMDZMUXlFSnZTeHNRQ1o2d2N4X2QzSHp1bzR4WFR5RTQ3ZlNHMnZ0c2MtOFh2a2RKdExzUnNJWGZJUzJ2akRvNmRtRHU2ZzNaM3pFa0c3eXBfUGoyblNOUmJReHhPN2xNSGVUTXJkeEp1NFZxVUl6QzdGMHpXVHpXNTFrVjBEb2hxUXFTNl93QQ",
+    "published": "2026-12-03T18:01:00+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "Anthropic, 사이버보안 우려에 주가 사상 최고",
+    "tags": [],
+    "title": "Anthropic, 사이버보안 우려에 주가 사상 최고",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT3UtMDZMUXlFSnZTeHNRQ1o2d2N4X2QzSHp1bzR4WFR5RTQ3ZlNHMnZ0c2MtOFh2a2RKdExzUnNJWGZJUzJ2akRvNmRtRHU2ZzNaM3pFa0c3eXBfUGoyblNOUmJReHhPN2xNSGVUTXJkeEp1NFZxVUl6QzdGMHpXVHpXNTFrVjBEb2hxUXFTNl93QQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMimAFBVV95cUxNRlI2aVBDX0Rmd3ZFTUtPa3FrUUh2TF9XT0RuWXdwMWt1QklNcjNyeE13bFpubEhLN0FLZVhXWFphOFdZU0VZWlBtb2VqQXdVZWRRYkF0MWV0NHJBcV84dlAtVVNIb2Y4TDhYUDlFWElBbXVfaHRjb2g0ZmE4Ym9JZEc5REZrU0o1UmR2Uy10YTExcWIxTEZ2Mw",
+    "published": "2026-12-02T20:48:03+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "Anthropic, 논리 버그 테스트에서 에이전트 기반 코드 리뷰가 퍼징을 앞선다고 밝혀",
+    "tags": [],
+    "title": "Anthropic, 논리 버그 테스트에서 에이전트 기반 코드 리뷰가 퍼징을 앞선다고 밝혀",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlI2aVBDX0Rmd3ZFTUtPa3FrUUh2TF9XT0RuWXdwMWt1QklNcjNyeE13bFpubEhLN0FLZVhXWFphOFdZU0VZWlBtb2VqQXdVZWRRYkF0MWV0NHJBcV84dlAtVVNIb2Y4TDhYUDlFWElBbXVfaHRjb2g0ZmE4Ym9JZEc5REZrU0o1UmR2Uy10YTExcWIxTEZ2Mw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMigAFBVV95cUxNUk9ob0ZJbmpsUmtUeUdIY21WSEpKZ3plSzZyX2hCWTV4MDVTX2g4cmpsZEM1MllTeUJyMHRfc2MxZW5aM1ZhZm5UYXdnck5UazBidC1ZdUxxSW1VUy0zdTB3YnpLY0FwZ19XdFdlX0otdVNMRVJ1WU50ckp6c1ViddIBlAFBVV95cUxPX1JjMmtBWFhYN3IxR2pMUURaWmc2bEkxMllMZ1BUMnh5bUlKRkRVdUtHU3ZhTXdXNEJZT2FheE1KX1ZwU19FUVF5SzNDMWR3VWZsREJIUGNhUldGZjNSaHM4T1JLN3lhS1E4SkhPNldOU2d4ZmlOcTk5N19STThxcTBmQ3ZHYzJ0SFJJdkxoSG9JNDIz",
+    "published": "2026-12-04T01:32:54+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 비회원사 대상 상시 보안관제 서비스 검토",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 비회원사 대상 상시 보안관제 서비스 검토",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUk9ob0ZJbmpsUmtUeUdIY21WSEpKZ3plSzZyX2hCWTV4MDVTX2g4cmpsZEM1MllTeUJyMHRfc2MxZW5aM1ZhZm5UYXdnck5UazBidC1ZdUxxSW1VUy0zdTB3YnpLY0FwZ19XdFdlX0otdVNMRVJ1WU50ckp6c1ViddIBlAFBVV95cUxPX1JjMmtBWFhYN3IxR2pMUURaWmc2bEkxMllMZ1BUMnh5bUlKRkRVdUtHU3ZhTXdXNEJZT2FheE1KX1ZwU19FUVF5SzNDMWR3VWZsREJIUGNhUldGZjNSaHM4T1JLN3lhS1E4SkhPNldOU2d4ZmlOcTk5N19STThxcTBmQ3ZHYzJ0SFJJdkxoSG9JNDIz?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMia0FVX3lxTE5SUjEyR2pLUlVJOWtrLXktVVVwUjRnVDRVZzhpcVZaYi1uck5pczhKb2pMcGM4MFUzaHUzSV9rTjF0VmJtQ045RnFtdjI0QU92N2dlYVBFYmZsTDZGM0dTdmp1d0RQLTNURWVr0gFwQVVfeXFMTlZKODlmMG55bnA5d0xqUDJMQ01zSXhYdkQzWG1EVXB3MTFBUmg1N3N0RDJKMl9xUHRrU1R5Tm5nZ21JWmN5Ymg1cHJBTDRxZWdkQnRvZ21RTXprLVhfaWxiYV82WEtTTVBWakpJYnIweg",
+    "published": "2026-12-04T01:45:28+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "해킹 피해 파악 이끈 금융보안원…내년 침해조사팀 2배로 확대",
+    "tags": [
+      "금융"
+    ],
+    "title": "해킹 피해 파악 이끈 금융보안원…내년 침해조사팀 2배로 확대",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUjEyR2pLUlVJOWtrLXktVVVwUjRnVDRVZzhpcVZaYi1uck5pczhKb2pMcGM4MFUzaHUzSV9rTjF0VmJtQ045RnFtdjI0QU92N2dlYVBFYmZsTDZGM0dTdmp1d0RQLTNURWVr0gFwQVVfeXFMTlZKODlmMG55bnA5d0xqUDJMQ01zSXhYdkQzWG1EVXB3MTFBUmg1N3N0RDJKMl9xUHRrU1R5Tm5nZ21JWmN5Ymg1cHJBTDRxZWdkQnRvZ21RTXprLVhfaWxiYV82WEtTTVBWakpJYnIweg?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMic0FVX3lxTE5UbGhEZnpjNHNGTW5HNXhENHMzdndYVllFV0hFVmF1VWNoaElNMDNUM0JkR3E3aHJoaFRuN2l0Sm9Idkk3SmNmOWwxMmh3a3cxTE5JSXg1bWFyalhjRURaZXN3YlpESmZDU3ZaaHVQQWwxT0HSAXdBVV95cUxQdm5TaEVWajhxX3VDQXNpWHRoaHZ5RVl3cDlPckhBWnZMWllleWtsZnJkN0oxcTRIb0M3T3R1LXFTWDNIalpueFlPRTRLUm91QTRGWkJwRmY5cE9vSllBS0psZ1A3bXFCd3N6QXNKV0xzMVpwV0pGcw",
+    "published": "2026-12-04T09:43:17+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "대형 GA 19곳, 금융보안원 가입 추진…‘분담금’ 낮추면 가입률 60%",
+    "tags": [
+      "금융"
+    ],
+    "title": "대형 GA 19곳, 금융보안원 가입 추진…‘분담금’ 낮추면 가입률 60%",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UbGhEZnpjNHNGTW5HNXhENHMzdndYVllFV0hFVmF1VWNoaElNMDNUM0JkR3E3aHJoaFRuN2l0Sm9Idkk3SmNmOWwxMmh3a3cxTE5JSXg1bWFyalhjRURaZXN3YlpESmZDU3ZaaHVQQWwxT0HSAXdBVV95cUxQdm5TaEVWajhxX3VDQXNpWHRoaHZ5RVl3cDlPckhBWnZMWllleWtsZnJkN0oxcTRIb0M3T3R1LXFTWDNIalpueFlPRTRLUm91QTRGWkJwRmY5cE9vSllBS0psZ1A3bXFCd3N6QXNKV0xzMVpwV0pGcw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMicEFVX3lxTFBIRFRyMkdmcGFzUVowSWhlUEk3VmljNDZqVHlLaDY0WnZpUVVKWDNIYUltUlZhWGtxSFdYTEoxT2FheFdrRUYyUWU2Z0VOQ3RNTWNweE82RUxRN1ZBeURCcjNfUHdoSXIwX2VEYUhvMzQ",
+    "published": "2026-12-04T01:10:50+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "'금융보안 문지기'까지 덮친 해킹…금융사 4곳 중 1곳이 보안 인력 찾아",
+    "tags": [
+      "금융"
+    ],
+    "title": "'금융보안 문지기'까지 덮친 해킹…금융사 4곳 중 1곳이 보안 인력 찾아",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIRFRyMkdmcGFzUVowSWhlUEk3VmljNDZqVHlLaDY0WnZpUVVKWDNIYUltUlZhWGtxSFdYTEoxT2FheFdrRUYyUWU2Z0VOQ3RNTWNweE82RUxRN1ZBeURCcjNfUHdoSXIwX2VEYUhvMzQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMigAFBVV95cUxOZ2Q0U0J5UFZFRVZXWm1YWlRuaUNNRVFDcnhTa0gwdnN3VGV4WDVzSzBLRFF5MFdPSlpyUWF1MC1ZSmdOcExKOUFDaGsxeXN3amgtTWVhX3F1REZOalQtaVI0cmIzMXZ3QXp1U004ZWRmdnBMWDFsYnB4eXFweXItbNIBlAFBVV95cUxOS3JzRldyWVNUaVVLVUFIM3dEZGtUSldDNUx2RC1FaVdlWlFDVXQ1NVp0OXFvSzdFYUE2Rk9LbG9UV2R2emlxdGlRQ0FnYk9DSUhuampCT1laTlhRUXltMWdtd1dZdlQxRS1qLXg1T2RfTW9SQVd6dG5sVDNhR0xRSWxBTS12MVdXM3dwdmJhLVRpSU50",
+    "published": "2026-12-04T01:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "대형 GA 19곳 금융보안원 가입 추진… 年 분담금 인하 협의",
+    "tags": [
+      "금융"
+    ],
+    "title": "대형 GA 19곳 금융보안원 가입 추진… 年 분담금 인하 협의",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2Q0U0J5UFZFRVZXWm1YWlRuaUNNRVFDcnhTa0gwdnN3VGV4WDVzSzBLRFF5MFdPSlpyUWF1MC1ZSmdOcExKOUFDaGsxeXN3amgtTWVhX3F1REZOalQtaVI0cmIzMXZ3QXp1U004ZWRmdnBMWDFsYnB4eXFweXItbNIBlAFBVV95cUxOS3JzRldyWVNUaVVLVUFIM3dEZGtUSldDNUx2RC1FaVdlWlFDVXQ1NVp0OXFvSzdFYUE2Rk9LbG9UV2R2emlxdGlRQ0FnYk9DSUhuampCT1laTlhRUXltMWdtd1dZdlQxRS1qLXg1T2RfTW9SQVd6dG5sVDNhR0xRSWxBTS12MVdXM3dwdmJhLVRpSU50?oc=5"
+  },
+  {
+    "category": "news",
+    "id": "fsec:253:12155",
+    "published": "2026-12-04T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "(이하 후략) 원문보기 : 여신금융협회 (https://www.crefia.or.kr/)> 여신금융연구소 > 간행물 > 계간 「 여신금융 」 > 제87 호",
+    "tags": [
+      "금융"
+    ],
+    "title": "[여신금융 제87호] AI 기반 해킹 확산과 금융권 보안 대응방향 (김성웅 금융보안원 금융 AI보안연구소장)",
+    "url": "https://www.fsec.or.kr/bbs/detail?menuNo=253&bbsNo=12155"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250340",
+    "published": "2026-12-04T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융감독원, 대출성상품 판매대리,중개법인 내부통제 강화를 위한 워크숍 개최",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250340&menuNo=200218"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250339",
+    "published": "2026-12-04T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융감독원-한국은행-기상청 공동 기후금융 컨퍼런스 개최",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250339&menuNo=200218"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250326",
+    "published": "2026-12-04T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [
+      "금융"
+    ],
+    "title": "FSS 어린이 금융스쿨 8기 참가자를 모집합니다",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250326&menuNo=200218"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250325",
+    "published": "2026-12-04T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [
+      "금융"
+    ],
+    "title": "2026년 3분기 증권, 선물회사 영업실적",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250325&menuNo=200218"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiaEFVX3lxTE1VMElzVDY0Q1BSUnVpTDJUQS1JVWdtVHpVeDlYdnV6ZXNNYmZyazZCcGhnck9FM0twSlNpSVprSEs0MTV1ODZlQXJEMTFmbnN6ZGdTMnEza2RhTUxXcDZlSmpiRy1ibG9r",
+    "published": "2026-12-02T00:31:12+00:00",
+    "severity": "info",
+    "source": "금융결제원",
+    "summary": "카카오페이, 금융결제원 주관 ‘AI 에이전트 결제’ 기술 실증(PoC) 업무협약 체결",
+    "tags": [
+      "금융"
+    ],
+    "title": "카카오페이, 금융결제원 주관 ‘AI 에이전트 결제’ 기술 실증(PoC) 업무협약 체결",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VMElzVDY0Q1BSUnVpTDJUQS1JVWdtVHpVeDlYdnV6ZXNNYmZyazZCcGhnck9FM0twSlNpSVprSEs0MTV1ODZlQXJEMTFmbnN6ZGdTMnEza2RhTUxXcDZlSmpiRy1ibG9r?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMicEFVX3lxTFBHNi1FdGJzNGpsTGpLREd3Sko4cF9OZ2w5MHRvWmd4ZDVOemhmekktZjZtTG9nOEl6S3VUUW4yYmt2VEJKLTFvVkxSMUstRkZlM2tHN2wyV1RKOUhickVULTk1dkdDSy04YzNfYzVldGLSAXRBVV95cUxPZ0NUbVBLaHJjczJKU3VlRU9CQzBBUjU2NVphTXFFREVEbHZVZURqaVVBT2RqMm9DREdWV3h0QTFxaVlTVlhCVGpxLVhjQi1rVE5jSFlhNHczVWF3UnZkcEdMZnI5LTM4T0c4MEFKVGxMNmJXWg",
+    "published": "2026-12-04T04:04:01+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "안전한 개인정보 활용과 신뢰 사회 구축… 개인정보보호위원회 예산 확대 연합인포맥스 개인정보위, 내년 예산 1099억원 확정... 사상 첫 ‘1천억대’ 보안뉴스 [개인정보보호위원회 2027년도 예산] 1099억 원 확정 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑 개인정보위, 내년 예산 1099억원 확정…전년比 50.7%↑ 전자신문 개인정보위 내년 예산 1099억 원 확정…올해 대비 370억 원 증액 뉴스1 개인정보위, 43억원 들여 ‘개인정보 예방 체계’ 구축…유출 신고 포상금 94억원 세계일보 개인정보위 내년 예산 1099억원…신고포상금 94억원 책정 Chosunbiz 개인정보위, 내년 예산 1099억원 확정…사전 예방·AI 안전 활용에 무게 뉴스웍스 개인정보위 내년 예산 1099억…유출 사전 예방에 73억 서울경제",
+    "tags": [],
+    "title": "안전한 개인정보 활용과 신뢰 사회 구축… 개인정보보호위원회 예산 확대",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHNi1FdGJzNGpsTGpLREd3Sko4cF9OZ2w5MHRvWmd4ZDVOemhmekktZjZtTG9nOEl6S3VUUW4yYmt2VEJKLTFvVkxSMUstRkZlM2tHN2wyV1RKOUhickVULTk1dkdDSy04YzNfYzVldGLSAXRBVV95cUxPZ0NUbVBLaHJjczJKU3VlRU9CQzBBUjU2NVphTXFFREVEbHZVZURqaVVBT2RqMm9DREdWV3h0QTFxaVlTVlhCVGpxLVhjQi1rVE5jSFlhNHczVWF3UnZkcEdMZnI5LTM4T0c4MEFKVGxMNmJXWg?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiXkFVX3lxTE1fdkozV2FNLTF2RmdMVVhMQUk2VlN3aG9YS1hKMTAtYXRtRlVQSWtNUEswSDBBanI5VHhEVnU5SjQ3YUdOS1F6UFpNM05wMlp4cm1JYjFFblZPcW5ZNXfSAVhBVV95cUxQQlNmYjN0UjdrYWdFWGtsMkxLbzFpRXNWRlB4V0taVUJTVjJNZUFncWxITHVDblhVa1c5cWZDVEF2ZnRCYkowUHVnNFo0S1VWR2RKN0dxbkpt",
+    "published": "2026-12-04T06:52:23+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "'개보법의 현재와 미래' 진단한 개인정보보호법학회 [TF사진관]",
+    "tags": [],
+    "title": "'개보법의 현재와 미래' 진단한 개인정보보호법학회 [TF사진관]",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fdkozV2FNLTF2RmdMVVhMQUk2VlN3aG9YS1hKMTAtYXRtRlVQSWtNUEswSDBBanI5VHhEVnU5SjQ3YUdOS1F6UFpNM05wMlp4cm1JYjFFblZPcW5ZNXfSAVhBVV95cUxQQlNmYjN0UjdrYWdFWGtsMkxLbzFpRXNWRlB4V0taVUJTVjJNZUFncWxITHVDblhVa1c5cWZDVEF2ZnRCYkowUHVnNFo0S1VWR2RKN0dxbkpt?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiVkFVX3lxTE8zdS0zMllDQldsN2VMenFQeU91V0lXUmZ4czhkbWtheFZHckZCYUx1V212a0pVMGRtR2RFcnZaSmJJVWt3azJsOXJJeVBpckNCU2QzUUl3",
+    "published": "2026-12-04T02:09:25+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "한국모바일인증, 개인정보보호까지 영역 넓혀 ‘ISMS-P’ 인증 획득",
+    "tags": [],
+    "title": "한국모바일인증, 개인정보보호까지 영역 넓혀 ‘ISMS-P’ 인증 획득",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zdS0zMllDQldsN2VMenFQeU91V0lXUmZ4czhkbWtheFZHckZCYUx1V212a0pVMGRtR2RFcnZaSmJJVWt3azJsOXJJeVBpckNCU2QzUUl3?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMicEFVX3lxTE9MekxRTVQxczloU2ZUd2g3Rk5Eem52REtCRkRQQmMzdVRBMlVMMnQ2U2RQNlZtenJTLTI5c0ZJX0NYQkE3ZlZpWUE4bFdSaU5GSjBMTEgwZmdkeFNxWWNQNG1TV2lZZjdaZ3k0TEliby3SAXRBVV95cUxONkxlSkd3c2hNU2R3Zll2NnM4V3dvSjR5OER1TldMcENlZURSak9TZ3dTX2dEa214LXUwemJmclRXQUhpSDlldFhFWjFzZHFCUmloMlkzaEYtNEVkajc1dkNOVV93QTNZMklPcXNpYTl4Q3VPUQ",
+    "published": "2026-12-04T07:43:49+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "KCPO, 개인정보 유출 대응 방안 논의",
+    "tags": [],
+    "title": "KCPO, 개인정보 유출 대응 방안 논의",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MekxRTVQxczloU2ZUd2g3Rk5Eem52REtCRkRQQmMzdVRBMlVMMnQ2U2RQNlZtenJTLTI5c0ZJX0NYQkE3ZlZpWUE4bFdSaU5GSjBMTEgwZmdkeFNxWWNQNG1TV2lZZjdaZ3k0TEliby3SAXRBVV95cUxONkxlSkd3c2hNU2R3Zll2NnM4V3dvSjR5OER1TldMcENlZURSak9TZ3dTX2dEa214LXUwemJmclRXQUhpSDlldFhFWjFzZHFCUmloMlkzaEYtNEVkajc1dkNOVV93QTNZMklPcXNpYTl4Q3VPUQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiVkFVX3lxTE1hVHJiTFk3WVBrNW1FLWxyWmxIUE10TDRlSW1YeTEta2FtQTVXcmo3SUVMb2pITTlnRWtlZExmUnF3NTNMR0wyN2pkYzBXVktKWlhFNVVn",
+    "published": "2026-12-04T02:36:22+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "법원 “보험사 ‘다크패턴’ 마케팅 제재 정당”···악사손보 과징금 취소소송 패소",
+    "tags": [
+      "금융"
+    ],
+    "title": "법원 “보험사 ‘다크패턴’ 마케팅 제재 정당”···악사손보 과징금 취소소송 패소",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hVHJiTFk3WVBrNW1FLWxyWmxIUE10TDRlSW1YeTEta2FtQTVXcmo3SUVMb2pITTlnRWtlZExmUnF3NTNMR0wyN2pkYzBXVktKWlhFNVVn?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYkFVX3lxTE5oQ05UWENvRkdubDJrZ3Zpa1Q4dU5sYjk1R0hkNksxZVRSVTFTeE1IMlA1TU9ramhfd3NvQnFYWndzc3FPRDVOaC1BSHJDOUk0TDVMTGpyZXhXdi03R21TX3VB",
+    "published": "2026-12-04T07:07:45+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "올해 우수 개인정보 보호 책임자는?…교통안전공단·카카오·스푼랩스 수상",
+    "tags": [],
+    "title": "올해 우수 개인정보 보호 책임자는?…교통안전공단·카카오·스푼랩스 수상",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oQ05UWENvRkdubDJrZ3Zpa1Q4dU5sYjk1R0hkNksxZVRSVTFTeE1IMlA1TU9ramhfd3NvQnFYWndzc3FPRDVOaC1BSHJDOUk0TDVMTGpyZXhXdi03R21TX3VB?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMigAFBVV95cUxQeFJIaHZfREpZVklPZnFqb3hheTVhYW5HM20xZjNoR2t4bm5TQ0V6QndwVG5zdDFaeFZrbHdkVXZxWmY2Nl9ZZGJ4VVJyVkgwemRrWFYwUnM4WEUzTVIwY29XMlEzRERrRXN0UTRHRjBBLWdNM2tCdEk0UmtPcFA5Wg",
+    "published": "2026-12-04T07:47:48+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보 유출 대응 머리 맞댄 CPO…KCPO, 제9차 브릿지포럼",
+    "tags": [],
+    "title": "개인정보 유출 대응 머리 맞댄 CPO…KCPO, 제9차 브릿지포럼",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFJIaHZfREpZVklPZnFqb3hheTVhYW5HM20xZjNoR2t4bm5TQ0V6QndwVG5zdDFaeFZrbHdkVXZxWmY2Nl9ZZGJ4VVJyVkgwemRrWFYwUnM4WEUzTVIwY29XMlEzRERrRXN0UTRHRjBBLWdNM2tCdEk0UmtPcFA5Wg?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMicEFVX3lxTE13N21UY3ZUTkk4T3N3WHVuQkNXb0ROZGJaZmZqR2o3cGhkaHRmWFEyRERRUEo1MjNmYzltWWVXNUpERlFtSGpSS2xHeUJENkhKcG8xS1B2VjYteHhHY1lueWFILTgzclRmbEJXc3RiVU4",
+    "published": "2026-12-04T03:00:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "비대면진료 제도화 코앞인데…플랫폼 정보 유출 도마 위",
+    "tags": [],
+    "title": "비대면진료 제도화 코앞인데…플랫폼 정보 유출 도마 위",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13N21UY3ZUTkk4T3N3WHVuQkNXb0ROZGJaZmZqR2o3cGhkaHRmWFEyRERRUEo1MjNmYzltWWVXNUpERlFtSGpSS2xHeUJENkhKcG8xS1B2VjYteHhHY1lueWFILTgzclRmbEJXc3RiVU4?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMic0FVX3lxTFA2cm5HQ0ZoMHZMcV9CX0VLSzZLczBnNVU5eGVLTzdlQk1MYVVJUmk2N29wbkpnVWRNeUVvVXVrTXhydUV1a0lzTUE5SUQtLXlIeXRtTGgyUXRDVlZVT2NqMm1VaDFvYXlPTmMxb2tZb19ES3fSAXdBVV95cUxNSW8wT0JZU0p0RkJMYVdmeXQ0WWJEUDQtbE9vMkdXVXBuOGNMZTBJNXNZU0hhZGh0VVE2U1kzUkZXQ1g5SVMwWFZJNDNHZURBX0VaMmo3RDlLckxkYUJwbV8zSTd1LWxmb0FjbUJlWWZVRVhfZC1DOA",
+    "published": "2026-12-04T04:07:43+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "쿠팡, 보안인증 취소 위기···플랫폼 경영 패러다임 바뀌나",
+    "tags": [],
+    "title": "쿠팡, 보안인증 취소 위기···플랫폼 경영 패러다임 바뀌나",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2cm5HQ0ZoMHZMcV9CX0VLSzZLczBnNVU5eGVLTzdlQk1MYVVJUmk2N29wbkpnVWRNeUVvVXVrTXhydUV1a0lzTUE5SUQtLXlIeXRtTGgyUXRDVlZVT2NqMm1VaDFvYXlPTmMxb2tZb19ES3fSAXdBVV95cUxNSW8wT0JZU0p0RkJMYVdmeXQ0WWJEUDQtbE9vMkdXVXBuOGNMZTBJNXNZU0hhZGh0VVE2U1kzUkZXQ1g5SVMwWFZJNDNHZURBX0VaMmo3RDlLckxkYUJwbV8zSTd1LWxmb0FjbUJlWWZVRVhfZC1DOA?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMifEFVX3lxTE9wQXo1V1VIdDJ0RDkxQmZHZVZOaVd5RF9lc1NmUEl2Q05oWE81MzYxQVhwbTVfUG5qb0piNDFESWpTc0x5Mmk2Q0Q2dXB1ekxBNkdWa0VsMlEtd0dfZmQ5dXFwc3FHXzVQaDVtRW9oR2FaSk9LekZCYnczNHo",
+    "published": "2026-12-04T07:36:52+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "한국모바일인증, ISMS-P 인증 취득...본인확인·MyOTP·INFOCAP 101개 기준 충족",
+    "tags": [],
+    "title": "한국모바일인증, ISMS-P 인증 취득...본인확인·MyOTP·INFOCAP 101개 기준 충족",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wQXo1V1VIdDJ0RDkxQmZHZVZOaVd5RF9lc1NmUEl2Q05oWE81MzYxQVhwbTVfUG5qb0piNDFESWpTc0x5Mmk2Q0Q2dXB1ekxBNkdWa0VsMlEtd0dfZmQ5dXFwc3FHXzVQaDVtRW9oR2FaSk9LekZCYnczNHo?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiUkFVX3lxTE9ITElrRjFBSGlETWtJcU1fMXhiaG5nUDZvR2V6MzBrTjdobHhXT0hKTHlhcG9ITzd3amtvT190Z2cwUzg4VEluRFBJWjNveldUOXc",
+    "published": "2026-12-04T00:25:08+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보위 내년 예산 1099억 확정…신고포상금 94억 신설",
+    "tags": [],
+    "title": "개인정보위 내년 예산 1099억 확정…신고포상금 94억 신설",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ITElrRjFBSGlETWtJcU1fMXhiaG5nUDZvR2V6MzBrTjdobHhXT0hKTHlhcG9ITzd3amtvT190Z2cwUzg4VEluRFBJWjNveldUOXc?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMibEFVX3lxTE8tVm5xRjVldFd4S191Z3FSVG4ySldBZF9fMl9hMWNEaVczaGY2N3BBOEluLXRLd3R6Qmp4cE42RmFvU3ZHekFPUUhrWHRmMXRYYlkwbk5rUjdKeEJKTjVCTzM5UTRjSmcta29NYg",
+    "published": "2026-12-03T08:51:19+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "파주도시공사, 대표 홈페이지 ‘개인정보보호 우수 웹사이트 인증(ePRIVACY)’ 획득",
+    "tags": [
+      "금융"
+    ],
+    "title": "파주도시공사, 대표 홈페이지 ‘개인정보보호 우수 웹사이트 인증(ePRIVACY)’ 획득",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tVm5xRjVldFd4S191Z3FSVG4ySldBZF9fMl9hMWNEaVczaGY2N3BBOEluLXRLd3R6Qmp4cE42RmFvU3ZHekFPUUhrWHRmMXRYYlkwbk5rUjdKeEJKTjVCTzM5UTRjSmcta29NYg?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiZ0FVX3lxTFBHWFMwZGlTcjhsZzBoOU1pQzhrMGtNcW5RS213Q0poblJDRElRa1pNN3ZXWm0xdHFoTGZQTGJiNjVleEN0a3o4SlQ3UjlnOUNrQ2FqMjdaQ1BrQXJ6clhNU21KRklCSHfSAWxBVV95cUxOd0plRDlKUkZ1SC1WYVhQOWVMRDlUT2ROelRSR3VfREVObVliZmZFZjB6OW9Gb0o2Q1FhZG10SHczRlRxTGxFWHFKeGhiOGRCMlFLMDZoSUZlU09VR1RwRFVUS0VneHJrSDRXc0U",
+    "published": "2026-12-03T06:35:34+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보위 내년 예산 1099억, 전년比 370억↑…세종 이전에 91억",
+    "tags": [],
+    "title": "개인정보위 내년 예산 1099억, 전년比 370억↑…세종 이전에 91억",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWFMwZGlTcjhsZzBoOU1pQzhrMGtNcW5RS213Q0poblJDRElRa1pNN3ZXWm0xdHFoTGZQTGJiNjVleEN0a3o4SlQ3UjlnOUNrQ2FqMjdaQ1BrQXJ6clhNU21KRklCSHfSAWxBVV95cUxOd0plRDlKUkZ1SC1WYVhQOWVMRDlUT2ROelRSR3VfREVObVliZmZFZjB6OW9Gb0o2Q1FhZG10SHczRlRxTGxFWHFKeGhiOGRCMlFLMDZoSUZlU09VR1RwRFVUS0VneHJrSDRXc0U?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYEFVX3lxTFBqc09CWmdWVjBDQVVFc1VvUGU4S0d2eWEzSmZoYVJPcWpQNXhSME9RWEJPYUdZSGVVM2lldjFKekpnZkJrWlpKZ1A5b3Fsem11aVZuZHJ2dTdxS0RNQWxIWtIBeEFVX3lxTFBCRncwc0xiYWdtZEhaYmJ4bUpyWmswNGtDVVV6RTdsQ2JkSkJpOGRUcFFac3FnVU41anJ5WFp5T2lwNGh0MkVwVDVHZUNnUTg5bVV1YVk0UGU1YU5VVXVqczhJZ05uZGI4dC1ES09YcGtIQ0NEUHFEWQ",
+    "published": "2026-12-04T09:27:52+00:00",
+    "severity": "info",
+    "source": "금융위원회",
+    "summary": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
+    "tags": [
+      "금융"
+    ],
+    "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqc09CWmdWVjBDQVVFc1VvUGU4S0d2eWEzSmZoYVJPcWpQNXhSME9RWEJPYUdZSGVVM2lldjFKekpnZkJrWlpKZ1A5b3Fsem11aVZuZHJ2dTdxS0RNQWxIWtIBeEFVX3lxTFBCRncwc0xiYWdtZEhaYmJ4bUpyWmswNGtDVVV6RTdsQ2JkSkJpOGRUcFFac3FnVU41anJ5WFp5T2lwNGh0MkVwVDVHZUNnUTg5bVV1YVk0UGU1YU5VVXVqczhJZ05uZGI4dC1ES09YcGtIQ0NEUHFEWQ?oc=5"
   }
 ]
