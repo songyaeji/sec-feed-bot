@@ -2,6 +2,14 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [white-house-ai-safety-pledge](topics/2026-10-white-house-ai-safety-pledge.md) 백악관 AI 안전 약속 정부산업계 협력 (최종갱신일: 2026-10-05)
+- [openai-cso-resignation](topics/2026-10-openai-cso-resignation.md) OpenAI 최고보안책임자 회사문화우려로 사임 (최종갱신일: 2026-10-05)
+- [ai-security-test-evasion](topics/2026-10-ai-security-test-evasion.md) AI 진화로 보안 테스트 회피 가능성 경고 (최종갱신일: 2026-10-05)
+- [warlock-sharepoint-exploitation](topics/2026-10-warlock-sharepoint-exploitation.md) Warlock 1년 이상 SharePoint 제로데이로 중요인프라 공격 (최종갱신일: 2026-10-04)
+- [vicksburg-city-ransomware](topics/2026-10-vicksburg-city-ransomware.md) 미국 빅스버그시 랜섬웨어 공격 공공서비스 마비 (최종갱신일: 2026-10-04)
+- [microsoft-atmfd-legacy-vulnerability](topics/2026-10-microsoft-atmfd-legacy-vulnerability.md) 4년 전 Windows ATM Font Driver 권한상향 실제 악용 (최종갱신일: 2026-10-04)
+- [california-ag-openai-investigation](topics/2026-10-california-ag-openai-investigation.md) 캘리포니아주 OpenAI 사이버 보안 조사 착수 (최종갱신일: 2026-10-04)
+- [divd-ai-agent-breach](topics/2026-09-divd-ai-agent-breach.md) DIVD 취약점공개기관 자동화 AI 에이전트로 침해 (최종갱신일: 2026-10-02)
 - [wordpress-sc-selfhealing-backdoor](topics/2026-10-wordpress-sc-selfhealing-backdoor.md) WordPress 자가치유 백도어 'SC' 다중 지속성 메커니즘 (최종갱신일: 2026-10-01)
 - [pentagon-dmdc-breach](topics/2026-10-pentagon-dmdc-breach.md) Pentagon 국방인사 시스템 300만 명 개인정보 침해 (최종갱신일: 2026-10-01)
 - [parnas-rewards-leak](topics/2026-10-parnas-rewards-leak.md) 파르나스 호텔 리워즈 회원정보 유출 (최종갱신일: 2026-10-01)
@@ -584,7 +592,6 @@
 - [kimwolf-botnet](topics/2026-08-kimwolf-botnet.md) Kimwolf v7 IoT 봇넷 HTTP/2 DDoS·ENS C2·Tor 라우팅 (최종갱신일: 2026-08-12)
 - [ibm-doors-next-privesc](topics/2026-08-ibm-doors-next-privesc.md) IBM DOORS Next 보안 논리 우회 CVE-2024-27253 (최종갱신일: 2026-08-12)
 - [ai-smart-device-privacy-risk](topics/2026-08-ai-smart-device-privacy-risk.md) AI 가전 60% 암호화 없는 개인정보 무단 수집 (최종갱신일: 2026-08-12)
-- [gentlemen-ransomware](topics/2026-07-gentlemen-ransomware.md) Gentlemen 랜섬웨어 2025년 중반부터 활동 네트워크 전파 및 의료기관 표적 (최종갱신일: 2026-08-12)
 - [intel-sgx-attestation-vulnerabilities](topics/2026-11-intel-sgx-attestation-vulnerabilities.md) Intel DCAP SGX Attestation 보호 메커니즘 정보 노출 CVE-2026-20702 (최종갱신일: 2026-08-11)
 - [zoom-annotation-hijack](topics/2026-08-zoom-annotation-hijack.md) Zoom 주석 도구 클라이언트 탈취 제로클릭 취약점 (최종갱신일: 2026-08-11)
 - [windows-pnp-usb-takeover](topics/2026-08-windows-pnp-usb-takeover.md) Windows Plug and Play USB 에뮬레이션 SYSTEM 권한 상향 (최종갱신일: 2026-08-11)

@@ -1,0 +1,17 @@
+---
+slug: fsic-investigation-team-expansion
+first_seen: 2026-12-04
+tags: [금융보안, 정책, 조직강화]
+cves: []
+---
+
+금융보안원이 2027년 침해조사팀을 현재의 2배 규모로 확대 운영하기로 결정했다. 올해 금융권을 휩쓴 연쇄 해킹 사태를 계기로 국내 금융기관 사이버 침해 대응 역량을 강화하는 조치다.
+
+## 타임라인
+
+- 2026-12-04 [금융보안원](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUjEyR2pLUlVJOWtrLXktVVVwUjRnVDRVZzhpcVZaYi1uck5pczhKb2pMcGM4MFUzaHUzSV9rTjF0VmJtQ045RnFtdjI0QU92N2dlYVBFYmZsTDZGM0dTdmp1d0RQLTNURWVr?oc=5) — 침해조사팀 2배 확대 운영 결정
+
+## 관련
+
+[[2026-11-korea-financial-security-strengthening]]
+[[2026-11-korea-ai-breach-emergency-response]]

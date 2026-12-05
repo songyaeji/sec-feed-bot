@@ -15,6 +15,7 @@ cves: []
 - 2026-10-12 [금융보안원](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IT2RzRnhNZmloc0luUTFHMi1iTnpuZWdra0NXdlFOdFBReEpLUFJtdkdOMV9reGJnaDZmTmJNVEdrbjZvbjczVndMZWhfajR5N201NF80bVZsUdIBX0FVX3lxTE1OclA5Q2EwWDN3b3paSUYwck9BRE5HM0doUE9ZWFladzduUlNuQVRNSExWWVgwR3dxbjVsR2tfZ1pKTEdUcEs5T1RTUTBKNHJ6X1gtTk54dTkzalI1SkZF?oc=5) — 망분리 규제 완화 금융사 10곳이 보안계획 수립 후에도 실제 이행 미흡 지적
 - 2026-10-26 [금융위원회](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GSDgya2xmVEFSVllmRnBlOEdYeGJmM1JWV1ZFY0VVbnk0bHJsemNIYU05dG9oQ0Z6SWczY3lLZGJqc1BVRXMzazJUaTE1cXE5eWZYamtCckxveVBUMnFYOUtOZFIxTVJm?oc=5) — 금감원 "AI 보안역량 갖춘 금융사부터 망분리 전면 해제"
 - 2026-10-30 [금융위원회](https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVzZ1UXlpTzlOZ0haYWdNcWVIczdQcW9nZ0lNeHZkdjhTdVhYUEs2a29PUzVlQU02WkZzNHhBYmlSRjlScVlIUlZVcWFWUHp1OG9mWG01NlJteTl4dzVTNTh4eTBWanhWWDJxYw?oc=5) — 2차 망분리 완화 추진 재개에 보안업계 외부망 노출 우려 제기
+- 2026-12-02 [금융감독원](https://news.google.com/rss/articles/CBMickFVX3lxTE1vbzFTX2ZDcUFMd0NScmc0ZlpTREIySEctYU05VlB0ckNnOVI4NHhGVVFaS0RHbGlVY1A5NXR5WGItZnNjVlVMMm41d01QVVJ6UkJmbHRnQk03XzVaNlJBRDB2djZJX253Nk9SOTNtTkprdw?oc=5) — 보안 망분리 규제 완화로 금융사의 외부 해킹 신속 탐지 역량 강화 추진
 
 ## 관련
 
