@@ -2354,5 +2354,246 @@
     "tags": [],
     "title": "파이프드림에서 탈취한 API 키로 외부 서비스 접근…퍼플렉시티 고객 슬랙 키도 노출",
     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209994"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-136104",
+    "published": "2026-12-06T09:18:36.727",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Deserialization of Untrusted Data vulnerability in ServMask, Inc All-in-One WP Migration all-in-one-wp-migration allows Object Injection.This issue affects All-in-One WP Migration: from n/a before 7.114.",
+    "tags": [],
+    "title": "CVE-2026-136104 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136104"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-145755",
+    "published": "2026-12-06T09:18:37.660",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g., before 3.6.1 on Windows), combines message processing and security features in a way that lets an unauthenticated remote attacker submit forged SAML assertions to the SAML 2 Enhanced Client/Proxy (ECP) endpoint, which is enabled by default. The forged messages can appear to come from any trusted Identity Provider and contain any attacker-chosen data, letting the attacker create a session and bypass access controls on protected resources. A similar flaw in the SOAP endpoint(s) allows forged messages such as logout requests.",
+    "tags": [],
+    "title": "CVE-2026-145755 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145755"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
+    "published": "2026-12-06T16:12:20+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "공소청 직원 전용 인터넷 사이트가 해킹 공격을 받아 전·현직 직원 1만3927명의 개인정보가 유출됐다. 민간기업에 이어 국가기관에서도 대규모 개인정보 유출 사고가 발생하면서 정부기관의 정보보호 관리 실태와 책임 체계를 재점검해야 한다는 목소리가 커지고 있다.공소청은 12월 6일 언론 공지를 통해 지난 4일 직원 전용 인터넷 사이트인 ‘복지징검다리’에 대한 외부의 비정상적인 접근으로 개인정보가 유출된 사실을 확인했다고 밝혔다.■ 전·현직 직원 1만3927명 개인정보 유출…사칭 범죄 우려복지징검다리는 공소청 직원들이 연수시설과 예식장",
+    "tags": [],
+    "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210010"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+    "published": "2026-12-06T16:04:24+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "공소청 직원 전용 인터넷 사이트가 해킹 공격을 받아 전·현직 직원 1만3927명의 개인정보가 유출됐다. 직원들의 이름과 소속, 직급 등이 외부로 유출되면서 공소청 직원을 사칭한 보이스피싱 등 2차 피해가 우려된다.공소청은 12월 6일 언론 공지를 통해 지난 4일 직원 전용 인터넷 사이트인 ‘복지징검다리’에 대한 외부의 비정상적인 접근으로 개인정보가 유출된 사실을 확인했다고 밝혔다. ■ 전·현직 직원 1만3927명 개인정보 유출…외부 접근 차단복지징검다리는 공소청 직원들이 연수시설과 예식장 등 복지시설을 예약하기 위해 이용하는 인터넷",
+    "tags": [
+      "피싱"
+    ],
+    "title": "공소청 직원 전용 사이트 해킹…전·현직 직원 1만3927명 개인정보 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210009"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210008",
+    "published": "2026-12-06T15:26:08+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "금융정보 제공업체 에프앤가이드(FnGuide)에서 개인정보 유출 사고가 발생했다. 금융정보와 투자분석 데이터를 제공하는 4개 서비스가 사고 관련 서비스에 포함됐으며 구체적인 피해 규모는 조사 중이다.에프앤가이드는 지난 11월 30일 공식 고객지원 페이지를 통해 11월 29일 일부 웹서비스에서 외부의 비정상적인 접근을 확인했으며 이 과정에서 일부 회원의 개인정보가 유출된 것으로 판단했다고 밝혔다.사고 관련 서비스는 ▲와이즈리포트(WiseReport) ▲리타민(Retamin) ▲퀀티와이즈(QuantiWise) ▲에프앤스페이스(FnSpa",
+    "tags": [
+      "금융"
+    ],
+    "title": "에프앤가이드 개인정보 유출 사고…금융정보 서비스 4종 영향, 피해 규모 조사 중",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210008"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
+    "published": "2026-12-06T14:09:44+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "소개팅 앱 아만다의 해킹 사고로 인한 개인정보 유출 범위가 확대됐다. 기존에 공개된 회원 계정과 프로필 정보, 익명 게시판 작성 기록뿐 아니라 본인인증용 셀카 사진, 회원이 등록한 지인 연락처, 채팅 메시지, 만남 약속 기록까지 유출된 사실이 추가로 확인됐다.아만다 운영사 링크허브는 지난 12월 1일 게시한 개인정보 유출 사고 안내문을 3일 갱신하고 추가로 확인된 유출 항목을 공개했다.이번 사고는 지난 11월 25일부터 29일까지 발생했다. 외부 공격자가 아만다 관리자 기능의 보안 취약점을 악용해 회원정보에 불법적으로 접근했으며 회",
+    "tags": [],
+    "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210007"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210006",
+    "published": "2026-12-06T13:59:47+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "교적·헌금 관리 시스템을 외부 업체에 위탁한 평강제일교회에서 교인 4,788명의 개인정보가 유출됐다. 위탁업체가 업무 과정에서 별도로 보관하던 문서가 공격자에게 넘어가면서 교인들의 신상정보뿐 아니라 세례 여부와 교회 직분, 헌금 기록 등 사생활과 밀접한 정보까지 유출됐다.12월 4일, 교회 측에 따르면 외부 공격자는 지난 10월 4일 교적·헌금 시스템 관리 위탁업체의 이메일 계정을 도용하고 6일 업체의 작업 문서 보관함을 복제했다.위탁업체는 10월 8일 침해 사실을 확인해 관련 연결을 차단하고 교회에 통보했다. 다음 날 한국인터넷진",
+    "tags": [],
+    "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210006"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210005",
+    "published": "2026-12-06T13:54:09+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "일본 기업용 소프트웨어 업체 비즈니스엔지니어링(B-EN-G)이 랜섬웨어 공격으로 고객사 4곳에 일부 서비스를 제공하지 못했다고 12월 3일 발표했다.회사가 고객용 환경의 암호화 피해를 확인한 날은 11월 30일이다. 서비스가 멈춘 고객은 회계·판매관리 클라우드 이용 기업 3곳과 공급망 관리 시스템의 서버 수용 서비스 이용 기업 1곳이다.회사는 외부인이 해당 환경에 무단 접근해 데이터를 암호화했다고 밝혔다.공지 당시 나머지 서비스는 정상 운영 중이었으며, 외부 전문기관과 침입 원인과 영향 범위를 조사하고 있었다. 데이터 반출 여부와",
+    "tags": [
+      "랜섬웨어"
+    ],
+    "title": "회계 클라우드와 공급망 관리 서비스 동시 중단…일본 B-EN-G 고객 4곳 랜섬웨어 피해",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210005"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210004",
+    "published": "2026-12-06T13:51:48+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "일본 홋코쿠은행은 지점 방문예약 시스템이 외부 침입을 받아 예약 고객 연인원 1만368명의 정보가 유출됐다고 12월 3일 밝혔다. 고객이 홈페이지에 직접 입력한 정보뿐 아니라 직원이 전화 등으로 예약을 받고 대신 입력한 내용도 포함됐다. 은행이 확인한 의심 접속 시간은 12월 1일 밤부터 2일 아침까지다. 2일 평소와 다른 예약 상황을 발견해 조사에 착수했고, 같은 날 오후 2시 50분 시스템을 중단했다. 유출 항목은 이름, 주소, 전화번호, 이메일, 방문 예정 일시, 처리하려던 업무와 계좌번호다. 계좌번호는 고객이나 직원이 예약",
+    "tags": [
+      "금융"
+    ],
+    "title": "일본 홋코쿠은행 방문예약 정보 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210004"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210003",
+    "published": "2026-12-06T13:48:54+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "일본 스포츠기업 미즈노(Mizuno)의 시설 운영관리 시스템 해킹으로 지방자치단체가 운영을 맡긴 체육·교육시설 이용자 정보까지 유출 위험에 놓였다. 오사카부 기시와다시는 12월 5일 시내 3개 시설의 강좌·행사 등록자 등 1,118명이 영향 대상이라고 밝혔다. 도쿄도 후추시도 전날 평생학습센터 이용 기록 65건이 관련됐다고 공개했다. 기시와다시가 12월 2일 위탁운영사로부터 통보받은 대상은 시 종합체육관, 중앙체육관, 하마공업공원에서 미즈노스포츠서비스가 운영한 강좌와 행사다. 시가 밝힌 유출 가능 항목에는 이름과 연락처뿐 아니라 보",
+    "tags": [],
+    "title": "미즈노 체육시설 해킹, 일본 지자체로 영향 확산…보호자 이름·학교명까지 유출 우려",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210003"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210002",
+    "published": "2026-12-06T13:41:33+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "해비치호텔앤드리조트가 해킹 공격을 받아 회원들의 개인정보가 외부에 노출된 것으로 파악됐다. 호텔과 리조트뿐 아니라 골프장 등 4개 사업장에서 개인정보 유출 관련 안내문을 게시했다.6일 확인한 해비치 홈페이지 공지사항에는 ▲해비치호텔앤드리조트 ▲롤링힐스 호텔 ▲해비치컨트리클럽 서울 ▲해비치컨트리클럽 제주 등 4개 사업장의 개인정보 유출 관련 안내문이 올라와 있다.이번 사고는 지난 12월 1일 외부인이 업무 시스템의 보안 취약점을 악용해 불법적으로 접근하면서 발생한 것으로 파악됐다.현재까지 알려진 노출 개인정보는 성명, 성별, 생년월일",
+    "tags": [
+      "금융"
+    ],
+    "title": "해비치호텔앤드리조트 해킹…호텔·골프장 4곳 개인정보 유출 관련 공지",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210002"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
+    "published": "2026-12-06T11:03:52+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "네트워크 장비 제조사 지엘아이넷(GL.iNet)이 해킹 피해를 조사하면서 고객 공유기에 원격 명령을 내릴 수 있는 연결을 직접 사용했다고 밝혔다.회사는 12월 4일 사고 경과를 공개하고, 고객 장비의 로그에서 발견된 일부 외부 연결이 자사 조사 활동에서 발생했다고 설명했다. 사건의 발단은 원격 관리 서비스 굿클라우드(GoodCloud) 침해였다. 회사는 11월 20일 이상 활동을 탐지했다. 조사 결과 공격자가 굿클라우드의 결함을 악용해 연결된 일부 공유기와 원격 KVM 장비에 무단 명령을 보냈으며, 일부 장비에서는 악성코드도 발견됐",
+    "tags": [],
+    "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210001"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209999",
+    "published": "2026-12-06T10:53:33+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "일본 상장사 크루즈(CROOZ)의 업무용 클라우드에서 호텔 투숙객의 여권번호와 전·현직 임직원의 급여이체 관련 정보 등이 유출됐다. 크루즈는 12월 4일 적시공시를 통해 외부인이 11월 23일부터 26일까지 그룹의 클라우드 서버에 무단 접근해 파일 일부를 빼낸 사실을 확인했다고 밝혔다. 유출된 호텔 사업 관련 기록은 약 4,000건으로 이름, 생년월일, 국적, 여권번호 등이 포함됐다. 전자상거래 사업 위탁업체의 연락처와 은행 계좌 등 약 150건, 퇴직자를 포함한 그룹 임직원의 주소·긴급연락처·급여이체 관련 정보 등 약 1,000건",
+    "tags": [
+      "금융"
+    ],
+    "title": "일본 크루즈 클라우드 해킹…호텔 투숙객 여권번호 등 약 4,000건 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209999"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209998",
+    "published": "2026-12-06T10:47:56+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "일본 오사카가스가 자사 시스템에서 외부인의 무단 접근을 확인해 가정·기업용 온라인 서비스 9개를 중단했다. 회사는 12월 3일 무단 접근이 발생했으며, 피해 확산을 막고 영향 범위를 조사하기 위해 해당 시스템의 외부 접속을 차단했다고 4일 밝혔다. 중단 대상은 고객 포털 ‘마이 오사카가스’, 온라인 스토어 등 가정용 서비스 4개와 업무·산업용 서비스 5개다. 회사는 도시가스와 전력 공급에는 영향이 없다고 밝혔다. 고객정보 유출 여부는 공지 시점까지 조사 중이었다. 오사카가스는 서비스 재개 시점을 추후 안내하겠다고 밝혔다. 4일 공지",
+    "tags": [],
+    "title": "일본 오사카가스, 해킹 확인 후 온라인 서비스 9개 중단…가스·전력 공급은 정상",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209998"
+  },
+  {
+    "author": "Pierluigi Paganini",
+    "category": "high",
+    "id": "https://securityaffairs.com/?p=204752",
+    "published": "2026-12-06T05:49:22+00:00",
+    "severity": "info",
+    "source": "Security Affairs",
+    "summary": "Greece takes its tax portal offline after hackers target government systems, raising concerns over public services and sensitive data. Greece took its tax portal offline on Saturday afternoon, and the reason goes beyond a routine upgrade. The BBC reports that the site, which residents use to manage tax payments, stayed down for nearly three hours. […]",
+    "tags": [],
+    "title": "Greece takes tax portal offline after cyberattack on government systems",
+    "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMihgFBVV95cUxQcHpqOGJGdFBGc3RtMU1uN1BDRUlXOVU4ekF6cHBhMHNmbVBmTGQ5MjVneHlFRXRzZWhIa2tadXhYZWQ5d2E2UlJBOWUwWlFXeWxIMWl1VFM1SzRxV2F2eW53ZjhyME5SWlk0WDR6YmZjczdkMktGbm92TDMwZUdDQnUzcjcyQQ",
+    "published": "2026-12-05T18:44:48+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "OpenAI·Anthropic, AI 암호화 공격 방지 보안 강화",
+    "tags": [],
+    "title": "OpenAI·Anthropic, AI 암호화 공격 방지 보안 강화",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcHpqOGJGdFBGc3RtMU1uN1BDRUlXOVU4ekF6cHBhMHNmbVBmTGQ5MjVneHlFRXRzZWhIa2tadXhYZWQ5d2E2UlJBOWUwWlFXeWxIMWl1VFM1SzRxV2F2eW53ZjhyME5SWlk0WDR6YmZjczdkMktGbm92TDMwZUdDQnUzcjcyQQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMijgFBVV95cUxPMDhYN3BIVkgwaGctajJ0VWVVaVdqZnRJTGtzZzE1RXdxZTBNYVp4UnlIR2NVZ0lPMldNOEFObWhYbTlnUEFWbUprTHRmaHZGQUk5dHJWRldObjFFWnZtbHcyNkNnZDVqUTZ1YTNySklzamlESV8yaWwzTzJOY2pmcER3em50dkhDQU9ldjhB",
+    "published": "2026-12-06T09:38:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "[사설] 비트코인 폭락 부른 AI 위협, 금융 보안 재정비 시급",
+    "tags": [
+      "금융"
+    ],
+    "title": "[사설] 비트코인 폭락 부른 AI 위협, 금융 보안 재정비 시급",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDhYN3BIVkgwaGctajJ0VWVVaVdqZnRJTGtzZzE1RXdxZTBNYVp4UnlIR2NVZ0lPMldNOEFObWhYbTlnUEFWbUprTHRmaHZGQUk5dHJWRldObjFFWnZtbHcyNkNnZDVqUTZ1YTNySklzamlESV8yaWwzTzJOY2pmcER3em50dkhDQU9ldjhB?oc=5"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250348",
+    "published": "2026-12-06T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [],
+    "title": "경기도 특사경 등 지자체와 대부중개사이트 공동점검 결과, 파악된 소비자 유의사항을 안내드립니다",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250348&menuNo=200218"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiXkFVX3lxTFAyR05jRmFTcnRuTEtSQXQzYkxHYldZc2tFVEFDNGx1OUIwMnVuRFNtZ2pBTmRXczQwcG5yblJOSURIMHY1eGZVd2FRanY2ZG41aGpqWmhnRURUSHpQNGc",
+    "published": "2026-12-06T04:00:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "반복되는 개인정보 노출에 이커머스 셀러·이용자 불안 증폭",
+    "tags": [],
+    "title": "반복되는 개인정보 노출에 이커머스 셀러·이용자 불안 증폭",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyR05jRmFTcnRuTEtSQXQzYkxHYldZc2tFVEFDNGx1OUIwMnVuRFNtZ2pBTmRXczQwcG5yblJOSURIMHY1eGZVd2FRanY2ZG41aGpqWmhnRURUSHpQNGc?oc=5"
   }
 ]
