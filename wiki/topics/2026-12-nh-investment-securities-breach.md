@@ -10,7 +10,7 @@ NH투자증권이 외부 해킹 공격으로 고객의 내부정보 5,102명 분
 ## 타임라인
 
 - 2026-12-01 [NH투자증권](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGlFcHJPU2hZdWo4MklhNnhrWnNORVR2R2ItazZHTFk3WGFubkxROUlhd0pORzhsSzQ3M2Z1YjFGaXhvTm1LWkdSbkJTYk0tQnpySm0wbXU0WXBHZFFkR09ydEY4dXZKUW03UTk1V0c5eUVaUjBwbmNTa1kzSHZxYzRhSGZvVEc3RGw5TXpJbQ?oc=5) — 외부 해킹으로 고객 내부정보 5,102명 노출
-- 2026-12-04 [금융위원회](https://news.google.com/rss/articles/CBMicEFVX3lxTE5DX1U5SUVqeHQxUVlwN0xPR0YwMVZLMUlOZG9tWWJZNUpndzYzajFOSGNLN0FZdUt1bXlZOHpXZDktTTUtNFZUV3JUaFBVUUNtbU9BR1poaDZpR2k0SUJLZU5fRXRiaU93d0dzV3dab2E?oc=5) — 고객 2859명 계좌번호 등 추가 유출, 총 피해 규모 7901명
+- 2026-12-04 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=209963) — NH투자증권 고객 2859명, 삼성증권 고객 1727명 추가 개인정보 유출 확인
 
 ## 관련
 

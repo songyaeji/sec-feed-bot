@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-03 [KB국민은행](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80Q0oyN3c2dkFGemxYMUE0a1U1MGZ0aHZiOFNPOVRtTDVhT2wwNGgzdUNnVE82bFhpXzBsVzVxQ2RVRjNZWVdrYzBPejdLeER0Ui1iV3g5YlFnbnl4cUl3Vy1MekxFRk3SAWtBVV95cUxPanh5QWtjM2xQdzNHQzRsbkZRTm5hbjdlZkh0blM5ZkZEWU1ndzNTU0R6S0VKdlVDNF9QZGhLVDNuay1uOXJOcmNLVDZyUHgtSDdlUVFaRGZ4RTBRb3B4dWtlV19RNURTbjhmYw?oc=5) — KB국민은행, 금융결제원 등 17곳과 AI 에이전트 결제 협약 체결
 - 2026-12-02 [금융위원회](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13QWJRcEptNjV0Rm85c1VKTFY1eXNQYzdaYkxjVXlYSFlIY0ZReHRWcm1wdGRya1V4dkZpbV9iOUx5SzRlMlduOWwyTUx5VDhSc3BfX2owZ00tZnh1TmFwWjNOWE5faWVq?oc=5) — 2027년부터 AI 금융거래 대행 샌드박스 시작, 실행 전 이용자 승인 필수
 - 2026-12-01 [금융위원회](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZ1BBX0hwYUl3QVdOYXBSVm85WGhSZHJEYjhVdkhqWTg3RTl3aktHQzNOQXBqLVR6SHZnY1FVV1R4YVJZTjNta3NfVllUeEVfZmk0V1JTSTFtNTJjWEJrR2VPcHQtdDZWSUY4?oc=5) — AI 에이전트 이체·상품 추천·가입 대행, 금융위 내년 1월 실증 추진
 

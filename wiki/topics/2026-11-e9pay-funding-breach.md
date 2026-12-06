@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-11-28 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=209798) — 90여 회 해킹 공격으로 약 25억원 자금 탈취, 금융감독원 현장점검 착수, 고객 자금·개인정보는 유출 없음
+- 2026-12-04 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=209970) — 고객 258명 개인정보 407건 추가 유출 확인
 
 ## 관련

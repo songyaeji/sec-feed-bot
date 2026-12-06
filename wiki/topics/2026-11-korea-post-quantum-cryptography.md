@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-11-16 [국가정보원](https://www.dailysecu.com/news/articleView.html?idxno=209543) — 국가정보원·국가보안기술연구소 "암호 안전성 기준"·"양자내성암호 전환 가이드북" 발표
+- 2026-12-05 [과기정통부/KISA](https://www.dailysecu.com/news/articleView.html?idxno=209987) — 2026년 양자내성암호 전환 성과공유회 개최(12월 9일), 산업별 시범전환 성과 공유 및 민간기업 전환 가이드라인 마련 추진
 
 ## 관련
 

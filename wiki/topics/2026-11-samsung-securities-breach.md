@@ -12,6 +12,7 @@ cves: []
 - 2026-11-23 [금융위원회](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpNEtwbkV5eFY3WDgyTF9UWHEwaFVQY2pCdkpsbEpIamtrN2cwSC1kS21lT1ZoZ3lYZXV0T3RxODZfREsxX1RJSVlMOWVVMk00MHdqejVIcG00dEnSAWBBVV95cUxPYmNlakRkdG53UU9OSmtNcnlFdDlTM0NxXzhfZkM2Y3EzaEpScERidHRpU1c4WUllUV9wYlIyLWtKbU1qOGlpa3pqZXlnOGlYQzZTUC1XYUhUNTNXejB0RnI?oc=5) — 삼성증권 고객의 소리 해킹, 8천여명 개인정보 유출
 - 2026-11-23 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=209660) — 고객 8,241명의 VOC 첨부파일에서 개인정보 유출, 이름·계좌번호·주소·연락처·운전면허번호 등 13개 항목
 - 2026-11-28 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=209799) — 2차 정밀검증으로 3,927명 추가 발견, 피해자 총 1만2,168명으로 확대(47.7% 증가)
+- 2026-12-04 [금융위원회](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45RUx3ZkQxTUowRkVKQ2VFX3BIZ19uQmpRMmJVVElVdFFFbFNZNFNRN0R2UVFTX0RCX0plQ3JPY0RvQ3VSb1VpOTdkZDBPQkoweDV3?oc=5) — 삼성증권, 피해 고객에 1인 3만원·거래수수료 면제 보상
 
 ## 관련
 

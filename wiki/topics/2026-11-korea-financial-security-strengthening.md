@@ -25,6 +25,7 @@ cves: []
 - 2026-12-03 [금융위원회](https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVVVwNHIwanV5cDNFOVBQX2JpVWZ6THdJWmhndzBKQmhMZGwtV1J1YnE3VjcwNkFpTC1wYUZMVUJyWWUwMlJPVlJ2UWF4LWhIcVhnSnlVOVZWa2JodDRndFpRYmhaWTV3MXpoN2530gFyQVVfeXFMTlJTck5NLWdlNTM1UjBtMXAtNDF5T3NycEZsTE9PekFOZW1zV3puT0tEV3d4NFB5V0lCSlJWWXhvX2JCanJsU0xOT0o1ZzU5cGR6SHU1RlNpalp5VjM4Wjg3V2Zwa0lhSFlDZ2pyTVR5a0N3) — 「全금융권 보안체계 혁신방안」 발표, 「전자금융감독규정」 개정안 규정변경예고
 - 2026-12-05 [금융보안원](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5zRGFpUmRiQm1pOXAxdFBtQTMyWDZWNElxbDZWbFl3ekJGQnNJVTc5V3RVODE5VWRvTF9kemtGazFJRmM?oc=5) — 금융위 "AI 공격은 AI로 방어" 중소 금융사에 원스톱 AI방어서비스 지원
 - 2026-12-05 [금융보안원](https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVVVwNHIwanV5cDNFOVBQX2JpVWZ6THdJWmhndzBKQmhMZGwtV1J1YnE3VjcwNkFpTC1wYUZMVUJyWWUwMlJPVlJ2UWF4LWhIcVhnSnlVOVZWa2JodDRndFpRYmhaWTV3MXpoN2530gFyQVVfeXFMTlJTck5NLWdlNTM1UjBtMXAtNDF5T3NycEZsTE9PekFOZW1zV3puT0tEV3d4NFB5V0lCSlJWWXhvX2JCanJsU0xOT0o1ZzU5cGR6SHU1RlNpalp5VjM4Wjg3V2Zwa0lhSFlDZ2pyTVR5a0N3?oc=5) — 금융위원회, 「全금융권 보안체계 혁신방안」 발표 및 「전자금융감독규정」 개정안 규정변경예고
+- 2026-12-05 [금융감독원](https://www.dailysecu.com/news/articleView.html?idxno=209988) — 대출중개법인 130여 곳에 AI 해킹 대응·정보보호·내부통제 강화 주문
 - 2026-12-05 [금융보안원](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ga1FCbFM3RElrVi1Ua0F3WkVuN0YyUEU5U0g1RjhDWUkzc3QxSDU3VVRkaWhLZXZyUW9zdFEtTFRvMG12QWVEWEI3dEpCT3lFZ2dj?oc=5) — 금융권 해킹 잇따르자 금감원 보안인력 긴급 충원
 
 ## 관련

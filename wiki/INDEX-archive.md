@@ -2,6 +2,8 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [openai-ai-incident-safety-researchers](topics/2026-10-openai-ai-incident-safety-researchers.md) OpenAI AI 사고로 안전 연구원 3명 해고 (최종갱신일: 2026-10-06)
+- [atm-malware-creator-arrest](topics/2026-10-atm-malware-creator-arrest.md) ATM 멀웨어 제작자 FBI 10대 수배대상 첫 사이버범죄자 (최종갱신일: 2026-10-06)
 - [white-house-ai-safety-pledge](topics/2026-10-white-house-ai-safety-pledge.md) 백악관 AI 안전 약속 정부산업계 협력 (최종갱신일: 2026-10-05)
 - [openai-cso-resignation](topics/2026-10-openai-cso-resignation.md) OpenAI 최고보안책임자 회사문화우려로 사임 (최종갱신일: 2026-10-05)
 - [ai-security-test-evasion](topics/2026-10-ai-security-test-evasion.md) AI 진화로 보안 테스트 회피 가능성 경고 (최종갱신일: 2026-10-05)
