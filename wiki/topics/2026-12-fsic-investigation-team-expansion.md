@@ -10,6 +10,8 @@ cves: []
 ## 타임라인
 
 - 2026-12-04 [금융보안원](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUjEyR2pLUlVJOWtrLXktVVVwUjRnVDRVZzhpcVZaYi1uck5pczhKb2pMcGM4MFUzaHUzSV9rTjF0VmJtQ045RnFtdjI0QU92N2dlYVBFYmZsTDZGM0dTdmp1d0RQLTNURWVr?oc=5) — 침해조사팀 2배 확대 운영 결정
+- 2026-12-04 [금융보안원](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUjEyR2pLUlVJOWtrLXktVVVwUjRnVDRVZzhpcVZaYi1uck5pczhKb2pMcGM4MFUzaHUzSV9rTjF0VmJtQ045RnFtdjI0QU92N2dlYVBFYmZsTDZGM0dTdmp1d0RQLTNURWVr?oc=5) — 금융보안원이 해킹 피해 파악 과정에서 침해조사팀의 역할 중요성 확인
+- 2026-12-07 [금융보안원](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUjEyR2pLUlVJOWtrLXktVVVwUjRnVDRVZzhpcVZaYi1uck5pczhKb2pMcGM4MFUzaHUzSV9rTjF0VmJtQ045RnFtdjI0QU92N2dlYVBFYmZsTDZGM0dTdmp1d0RQLTNURWVr0gFwQVVfeXFMTlZKODlmMG55bnA5d0xqUDJMQ01zSXhYdkQzWG1EVXB3MTFBUmg1N3N0RDJKMl9xUHRrU1R5Tm5nZ21JWmN5Ymg1cHJBTDRxZWdkQnRvZ21RTXprLVhfaWxiYV82WEtTTVBWakpJYnIweg?oc=5) — 해킹 피해 파악 이끈 금융보안원…내년 침해조사팀 2배로 확대
 
 ## 관련
 

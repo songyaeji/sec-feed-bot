@@ -35,6 +35,7 @@ cves: []
 - 2026-11-27 [금융보안원](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PTDlPUjVMVkNjNnBINDlST1U5aFZQbFhZWFMtS2NTNWMzVzc1ejkzWF9DNjhiQzdob0NNSXpZNGRWdlMzZm1iY3gtTUlIX0s1UTBGRTctVm5oUW9GV0x6VkRUSVNhT0lrMVY00gFvQVVfeXFMT0EwNFRnS01xaG04YU9DVWhodjNERkVGZWg0REJrOW40QldhTG1HZ1ZZUzBpQU5uOW8tRnJtRlVmQWx0OHRiZDkxNjJQcWwzbVpNQmd5VFFZSFYtbEV4ajA2LUYySXRTX0paeGJ0SHRr?oc=5) — CIA도 해킹됐다는 보도, 중국·북한 귀속 ARTEX 그룹의 공격
 - 2026-12-04 [금융위원회](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQN281TjdzMC1SZVlqeVFSWlpfbENtbV9FVUpNY01PMmJXWVkzdWd6UmpLYUUwdFlSNldiQmNhRUFPQjlNVGdIM2RwSzE?oc=5) — 금융사 직원 개인정보 수백 건 추가 유출 확인
 - 2026-12-05 [금융보안원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mQlBDUm9DLXMybWFVU05LbVZURTNPaXJQeEYtVGVwYlJIb0N0aFh1Qk9VTFluXzEyQ0dvSkxiLUZMSWdTelVaa2tydTNOQ1NJZ3ViRW1sQnE0Skp1MkFtbFdrSGJuZ3FL?oc=5) — 상시평가 지원시스템 침해 관련 추가 조사
+- 2026-12-04 [금융위원회](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQN281TjdzMC1SZVlqeVFSWlpfbENtbV9FVUpNY01PMmJXWVkzdWd6UmpLYUUwdFlSNldiQmNhRUFPQjlNVGdIM2RwSzE?oc=5) — 금융사 직원 개인정보 수백 건 추가 유출 확인
 
 ## 관련
 

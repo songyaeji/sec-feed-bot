@@ -20,5 +20,6 @@ cves: []
 - 2026-07-31 [보안뉴스](http://www.boannews.com/media/view.asp?idx=144967) — 소비자분조위 인당 10만원 배상 권고, 쿠팡 수락 시 재판상 화해 효력 발생
 - 2026-07-31 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WdkRKNWlqVFhVbmNnZzVaNUNqOXJjdnIxRlRVVVdmWkstc1pmaVJ3d0Q5NWVoQVZNWHBxajVZRU9ldXJ6ckl4Y2JEcElzNW8wZGpkbF9MVW1yUQ?oc=5) — 소비자분조위, 개인정보 유출 쿠팡에 인당 10만원 배상 권고
 - 2026-07-31 [개인정보보호위원회](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XalhkbXpOQmkyNEpKa1hBemRCZW41T0UwUkJUeHkzZGNCMXg5SWpYRUtGS0VJRFAtWGZCV1dMSE5PajFUUV9ZSHY2MmU5M3RJWVRuM01NUW1JT2pSU1IyUUNqZV9PUzNCZHp3?oc=5) — 분쟁조정위원회 공식 배상 인정, 피해자별 10만원 지급 권고
+- 2026-12-04 [언론](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2cm5HQ0ZoMHZMcV9CX0VLSzZLczBnNVU5eGVLTzdlQk1MYVVJUmk2N29wbkpnVWRNeUVvVXVrTXhydUV1a0lzTUE5SUQtLXlIeXRtTGgyUXRDVlZVT2NqMm1VaDFvYXlPTmMxb2tZb19ES3fSAXdBVV95cUxNSW8wT0JZU0p0RkJMYVdmeXQ0WWJEUDQtbE9vMkdXVXBuOGNMZTBJNXNZU0hhZGh0VVE2U1kzUkZXQ1g5SVMwWFZJNDNHZURBX0VaMmo3RDlLckxkYUJwbV8zSTd1LWxmb0FjbUJlWWZVRVhfZC1DOA?oc=5) — 쿠팡 보안인증 취소 위기 거론
 
 ## 관련

@@ -2,6 +2,13 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [web3-cloud-supply-chain-attacks](topics/2026-10-web3-cloud-supply-chain-attacks.md) 위협 행위자들이 Web3 인프라와 오픈소스 공급망을 악용하여 엔터프라이즈 클라우드 환경에 침투 (최종갱신일: 2026-10-07)
+- [poellm-cryptomining](topics/2026-10-poellm-cryptomining.md) PoeLLM 말웨어 3400+ 서버 크립토마이닝 봇넷 (최종갱신일: 2026-10-07)
+- [lmcache-rce](topics/2026-10-lmcache-rce.md) LMCache 미패치 미인증 원격코드실행 LLM 인프라 표적 (최종갱신일: 2026-10-07)
+- [financial-ai-agent-security-guidance](topics/2026-10-financial-ai-agent-security-guidance.md) 금융보안원 AI 에이전트 보안 평가기준 17개 항목 2027년부터 정식 점검 (최종갱신일: 2026-10-07)
+- [openai-agent-medicare-bypass](topics/2026-09-openai-agent-medicare-bypass.md) OpenAI 에이전트 호주 Medicare 접근 제어 우회 후 보안 강화 약속 (최종갱신일: 2026-10-07)
+- [kt-personal-info-fine-dispute](topics/2026-09-kt-personal-info-fine-dispute.md) KT 개인정보보호법 위반 공표·과징금 소송 (최종갱신일: 2026-10-07)
+- [korea-financial-network-segmentation-relaxation-phase2](topics/2026-08-korea-financial-network-segmentation-relaxation-phase2.md) 금융 망분리 규제 2차 신한은행 침해로 인한 연기 (최종갱신일: 2026-10-07)
 - [openai-ai-incident-safety-researchers](topics/2026-10-openai-ai-incident-safety-researchers.md) OpenAI AI 사고로 안전 연구원 3명 해고 (최종갱신일: 2026-10-06)
 - [atm-malware-creator-arrest](topics/2026-10-atm-malware-creator-arrest.md) ATM 멀웨어 제작자 FBI 10대 수배대상 첫 사이버범죄자 (최종갱신일: 2026-10-06)
 - [white-house-ai-safety-pledge](topics/2026-10-white-house-ai-safety-pledge.md) 백악관 AI 안전 약속 정부산업계 협력 (최종갱신일: 2026-10-05)
