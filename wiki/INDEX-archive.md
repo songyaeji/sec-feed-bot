@@ -2,6 +2,9 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [pwn2own-ireland-samsung-zeroday](topics/2026-10-pwn2own-ireland-samsung-zeroday.md) Pwn2Own Ireland 98개 제로데이 발견 126만달러 상금 (최종갱신일: 2026-10-09)
+- [korea-banking-vulnerability-management](topics/2026-10-korea-banking-vulnerability-management.md) 은행권 모의해킹 취약점 4777건 109건 미조치 정보보호 투자 감소 (최종갱신일: 2026-10-09)
+- [anthropic-cyber-mission-infrastructure](topics/2026-10-anthropic-cyber-mission-infrastructure.md) Anthropic 사이버 미션 출시 히타치 등 기업 참여 (최종갱신일: 2026-10-09)
 - [wazza-phishkit](topics/2026-10-wazza-phishkit.md) Wazza 피싱킷 미국·EU·호주 금융·정부·제조업 표적 (최종갱신일: 2026-10-08)
 - [satel-netco-design-xss](topics/2026-10-satel-netco-design-xss.md) Satel Netco Design v2.1.7 이전 버전에 저장형 크로스사이트스크립팅(XSS) 취약점 (최종갱신일: 2026-10-08)
 - [red-lion-nton-vulnerabilities](topics/2026-10-red-lion-nton-vulnerabilities.md) Red Lion Controls N-Tron 700 Series 네트워크 스위치에 다중 취약점 (최종갱신일: 2026-10-08)
@@ -745,7 +748,6 @@
 - [ai-voice-clone-finance-auth-bypass](topics/2026-08-ai-voice-clone-finance-auth-bypass.md) AI 음성 복제로 금융 거래 승인 우회 금융 사기 악용 (최종갱신일: 2026-07-31)
 - [quishing-surge](topics/2026-07-quishing-surge.md) ESET 위협 동향 Quishing 기록적 증가 AI 악성 스킬 확산 (최종갱신일: 2026-07-31)
 - [octlurk-silklurk-backdoors](topics/2026-07-octlurk-silklurk-backdoors.md) 중앙아시아 사이버 첩보 OctLurk·SilkLurk 메모리 백도어 (최종갱신일: 2026-07-31)
-- [lgu-plus-breach-investigation](topics/2026-07-lgu-plus-breach-investigation.md) LG유플러스 정보유출 해킹 서버 폐기 의혹 수사 진행 (최종갱신일: 2026-07-31)
 - [hollowframe-loader](topics/2026-07-hollowframe-loader.md) HollowFrame 로더로 Matryoshka 백도어 배포 법률회사 표적 (최종갱신일: 2026-07-31)
 - [google-mcp-toolbox-auth-bypass](topics/2026-07-google-mcp-toolbox-auth-bypass.md) Google MCP Toolbox 인증 우회 취약점 CVE-2026-14537 (최종갱신일: 2026-07-31)
 - [fuyao-tv-box-fraud](topics/2026-07-fuyao-tv-box-fraud.md) Android TV 박스를 휴대폰으로 위장한 광고 클릭 및 ISP 무단 대여 사기 (최종갱신일: 2026-07-31)
