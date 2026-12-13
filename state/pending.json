@@ -16232,5 +16232,228 @@
     "tags": [],
     "title": "국민성장펀드 내년 40조 투자…피지컬AI·로봇·AI보안 3차 프로젝트",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92a2JfZWRBUmE5R19MdkNmWmR4OHE2ekdmYllWcVEtV1dJWDZFdlJlMnJyaE1KOHRxbjFEV1pYMjlITmJobm1qaGVSbUhkaDVsclhsWFhpcjFtNjliS21UZFRB?oc=5"
+  },
+  {
+    "category": "high",
+    "cvss": 10.0,
+    "id": "CVE-2026-150454",
+    "published": "2026-12-13T02:18:02.543",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-150454 (CVSS 10.0)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454"
+  },
+  {
+    "category": "high",
+    "cvss": 10.0,
+    "id": "CVE-2026-150458",
+    "published": "2026-12-13T02:18:03.613",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-150458 (CVSS 10.0)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-150457",
+    "published": "2026-12-13T02:18:03.357",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown processing of the file /mnt/nand/System/main_app. The manipulation of the argument sta_ssid leads to os command injection. An attack has to be approached locally. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-150457 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150457"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-111176",
+    "published": "2026-12-13T05:19:08.850",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a CLOCK_DESCRIPTION management TLV with CONTAINER_OF() applied to the TLV pointer itself rather than to the container's tlv member. The computed container->clock_desc therefore overlays the received message bytes, and clock_desc->protocol_addr is read directly from attacker-supplied data. tlv_htons() is then applied to protocol_addr->protocol and protocol_addr->addr_len, reading and writing back byte-swapped 16-bit values at an address chosen by the sender.\n\nThe path runs when a boundary clock (CONFIG_PTP_BOUNDARY_CLOCK, two or more ports) forwards a multicast-flagged management message with non-zero boundaryHops to its other ports: ptp_clock_management_msg_process() calls clock_forward_management_msg(), which calls ptp_msg_pre_send() and then ptp_tlv_pre_send(). The target clock identity may be all-ones, and forwarding occurs before the management ID is checked for support. PTP management messages are unauthenticated, and the UDP transport sockets are bound to INADDR_ANY, so any host able to deliver a PTP general message to the device can trigger it.\n\nAn unauthenticated remote attacker can make the device swap bytes at an arbitrary address. An invalid address crashes the device; a chosen address corrupts kernel data such as pointers or lengths, with potential for further compromise. On mainline releases the same defect is largely masked on 32-bit targets by an earlier bug in the re",
+    "tags": [],
+    "title": "CVE-2026-111176 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111176"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+    "published": "2026-12-13T11:49:52+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "인공지능 기업 보이저엑스가 운영하는 손글씨 글꼴 제작 서비스 온글잎(Ownglyph)의 개인정보 유출과 관련해 추가 피해 대상과 유출 항목이 확인됐다. 온글잎 홈페이지 이용자뿐 아니라 2023년 갤럭시 S23 출시 행사와 와디즈 펀딩을 통해 글꼴을 제작한 일부 이용자도 개인정보가 유출됐거나 유출됐을 가능성이 있는 것으로 파악됐다.보이저엑스는 지난 10일 최초 개인정보 유출 공지에 이어 12일 추가 안내문을 게시하고 새롭게 확인된 피해 사실을 공개했다.◆ 현금영수증 발급정보까지 유출 확인이번 사고로 유출됐거나 유출됐을 가능성이 있는",
+    "tags": [
+      "금융",
+      "AI"
+    ],
+    "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210211"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+    "published": "2026-12-13T10:44:05+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "식품의약품안전처(식약처)가 공공데이터 개방 과정에서 개인정보 118건을 유출한 사실이 확인됐다. 해당 개인정보는 오픈API(Open API)를 통해 민간 플랫폼으로 전달돼 외부에 공개됐다.식약처는 개인정보 유출 안내문을 통해 지난 8일 식의약데이터포털에서 오픈API 방식으로 제공하는 의료제품 행정처분 정보의 처분사유에 개인정보가 포함돼 민간 플랫폼에 공개된 사실을 발견했다고 밝혔다.유출된 개인정보는 성명과 소속 등 총 118건이다.식약처는 사고 인지 직후 의료제품 행정처분 정보에서 위반내용 항목을 삭제하고 해당 민간 플랫폼에 공개된",
+    "tags": [],
+    "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210210"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "published": "2026-12-13T06:14:43+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+    "tags": [
+      "피싱"
+    ],
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  },
+  {
+    "author": "Pierluigi Paganini",
+    "category": "high",
+    "id": "https://securityaffairs.com/?p=205379",
+    "published": "2026-12-13T00:46:59+00:00",
+    "severity": "info",
+    "source": "Security Affairs",
+    "summary": "Czech Interior Ministry shut down government systems after a serious cyberattack disrupted public services. Investigators have yet to identify the attackers. The Czech Interior Ministry took its information systems offline on December 10 after detecting a serious cyberattack. The decision disrupted several public services across the country, including systems used to issue identity cards, passports […]",
+    "tags": [],
+    "title": "Czech Interior Ministry shuts down systems after serious cyberattack",
+    "url": "https://securityaffairs.com/205379/hacking/czech-interior-ministry-shuts-down-systems-after-serious-cyberattack.html"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250480",
+    "published": "2026-12-13T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [],
+    "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250480&menuNo=200218"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250479",
+    "published": "2026-12-13T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [
+      "피싱"
+    ],
+    "title": "택배, 교통범칙금 사칭 스미싱 증가 소비자경보 발령",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250479&menuNo=200218"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiTkFVX3lxTE10aXRLTm42NGtRYjRsdHVpVHVtV1JUOHpETGctOUJseWt4d0JRYVJ6aEF1QzJDa3dZS0hoUTNMNjNuRUhIMnBhU2oyNUxPdw",
+    "published": "2026-12-13T07:00:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "[ET시론] 개인정보보호 책임 강화, 인재양성이 뒷받침돼야",
+    "tags": [],
+    "title": "[ET시론] 개인정보보호 책임 강화, 인재양성이 뒷받침돼야",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10aXRLTm42NGtRYjRsdHVpVHVtV1JUOHpETGctOUJseWt4d0JRYVJ6aEF1QzJDa3dZS0hoUTNMNjNuRUhIMnBhU2oyNUxPdw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMibkFVX3lxTE83R0lDTENNdzdGeTVjTFRXRWMxSm8ybmxBMmdIeURiRFUxMjdEN01VOFpubXRfNUNkVWpVVkl2UE9jcnoyVmNYbENfUXEzemRRM3hGdzVlbFc2eFFsVmU3bjZlam54ZXl2T0lzMUlB0gFzQVVfeXFMTXRuaUdsS2hLaWgyYmZpcEJSVmpWWEZlR0FheG1KdTJvZlBvbkxCTExDR2o2SDdodXVkc2dOVmk2OVk2UjdadENIMXc2aVhKRE9ZUndqZmhGbndqeDdBalZRQU9KZ3VHVERReWZJMXZBRHRDTQ",
+    "published": "2026-12-13T07:01:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보 유출 신고 2배 급증… 정부, 조사 인력 43% 늘린다",
+    "tags": [],
+    "title": "개인정보 유출 신고 2배 급증… 정부, 조사 인력 43% 늘린다",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83R0lDTENNdzdGeTVjTFRXRWMxSm8ybmxBMmdIeURiRFUxMjdEN01VOFpubXRfNUNkVWpVVkl2UE9jcnoyVmNYbENfUXEzemRRM3hGdzVlbFc2eFFsVmU3bjZlam54ZXl2T0lzMUlB0gFzQVVfeXFMTXRuaUdsS2hLaWgyYmZpcEJSVmpWWEZlR0FheG1KdTJvZlBvbkxCTExDR2o2SDdodXVkc2dOVmk2OVk2UjdadENIMXc2aVhKRE9ZUndqZmhGbndqeDdBalZRQU9KZ3VHVERReWZJMXZBRHRDTQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiUkFVX3lxTE9kMTJYOU5CUUdSbXNVSk5wcWpsNjdxUXByNldpOVg4bExtRkNvVk1BOFNJelNFVlRTNDl1WU53bUd6OHotMXkyVkw5YzBCck1sdVE",
+    "published": "2026-12-12T21:04:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보 유출 신고 2배로 급증…개인정보위 조사인력 43% 늘린다",
+    "tags": [],
+    "title": "개인정보 유출 신고 2배로 급증…개인정보위 조사인력 43% 늘린다",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kMTJYOU5CUUdSbXNVSk5wcWpsNjdxUXByNldpOVg4bExtRkNvVk1BOFNJelNFVlRTNDl1WU53bUd6OHotMXkyVkw5YzBCck1sdVE?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiXkFVX3lxTE5pNHlfclAtVWZNQVpkdm9fbUVqeFAxWmp0UlpPOFhnbXRCNzJ0UHZUcURPN1NjMnc1bnVWZm51OEl3TTNIcmtnRHFDNWYyUHZJLVZ2SWVHOTRuTDVSUWc",
+    "published": "2026-12-13T06:18:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "잇따르는 개인정보 유출 사고…개인정보위 조사 인력 43% 증원",
+    "tags": [],
+    "title": "잇따르는 개인정보 유출 사고…개인정보위 조사 인력 43% 증원",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNHlfclAtVWZNQVpkdm9fbUVqeFAxWmp0UlpPOFhnbXRCNzJ0UHZUcURPN1NjMnc1bnVWZm51OEl3TTNIcmtnRHFDNWYyUHZJLVZ2SWVHOTRuTDVSUWc?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMia0FVX3lxTE1nbUdaNHY0NGtSZGlzZ1FTSlBwQ1RYQURfMnR3NG5Jcnp2cnExSFpjTllRU0pRa0ZfTlFvYk5zaHVaT3VmOWQ1bEJCRXQtSUN6MzYtME9DVDBsbHloaGFtcXkzQkpuTFByWDdr0gFvQVVfeXFMTkoyd29fcWtGQkIxMUZpMXV5YjBpUzN6U3J5UVJDd0QxV2xNWHQzRVJXMWxLZjA4QWpzZ1E1SWlxSjNIWEVlWXpMMDVkcl9MZVFZcFdmRVB4OWhQMEpHRHhmdE5haHdWTzhWVGI5RnM4",
+    "published": "2026-12-13T01:05:29+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "정부, 개인정보위 유출 조사 인력 43.2% 증원···연내 직제 개정 추진",
+    "tags": [],
+    "title": "정부, 개인정보위 유출 조사 인력 43.2% 증원···연내 직제 개정 추진",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nbUdaNHY0NGtSZGlzZ1FTSlBwQ1RYQURfMnR3NG5Jcnp2cnExSFpjTllRU0pRa0ZfTlFvYk5zaHVaT3VmOWQ1bEJCRXQtSUN6MzYtME9DVDBsbHloaGFtcXkzQkpuTFByWDdr0gFvQVVfeXFMTkoyd29fcWtGQkIxMUZpMXV5YjBpUzN6U3J5UVJDd0QxV2xNWHQzRVJXMWxLZjA4QWpzZ1E1SWlxSjNIWEVlWXpMMDVkcl9MZVFZcFdmRVB4OWhQMEpHRHhmdE5haHdWTzhWVGI5RnM4?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiS0FVX3lxTFB1OTdtSGw0Q1ZidkFlWkFMV3lTWkYwVzNRWGpDMUt4bnd3RGRycWhIak9TUEs0X3RYdmRzN3FNcHhFX2wxMmZNM0FGNA",
+    "published": "2026-12-12T21:13:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보 유출 신고 폭증…조사 인력 37명서 53명으로",
+    "tags": [],
+    "title": "개인정보 유출 신고 폭증…조사 인력 37명서 53명으로",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1OTdtSGw0Q1ZidkFlWkFMV3lTWkYwVzNRWGpDMUt4bnd3RGRycWhIak9TUEs0X3RYdmRzN3FNcHhFX2wxMmZNM0FGNA?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiZ0FVX3lxTE52MFI2QkNpVGRJeDlPbVdXRE15VFd5a1l0ZUhCeHZ5cjEzdFJnaGFWbE40R2tFNjJVaDI3eXMtMlRFeFY5Uk5lSkxFVGUxNHMzMzJOZllhSWNmUjJfUk5MQjdfX3pNY1nSAWtBVV95cUxPUExfek5lQktIQm1oZGFqbTNWLXlTeGdnYUZ1T0xXMHJFWGJEYkdZZFpPZXIxdkgycjRVdndnNmQ3R0owVHFFdFAxYS10c3d6MnBSZE9IU0IxemVVTEpIaFRzZGZYSVYwajFXdw",
+    "published": "2026-12-11T23:50:00+00:00",
+    "severity": "info",
+    "source": "보안 법령 개정",
+    "summary": "[주간브리핑] 헌정사 첫 대법원장 탄핵안 국회 통과…美 금리 인상·물가 충격에 뉴욕증시 급락",
+    "tags": [],
+    "title": "[주간브리핑] 헌정사 첫 대법원장 탄핵안 국회 통과…美 금리 인상·물가 충격에 뉴욕증시 급락",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MFI2QkNpVGRJeDlPbVdXRE15VFd5a1l0ZUhCeHZ5cjEzdFJnaGFWbE40R2tFNjJVaDI3eXMtMlRFeFY5Uk5lSkxFVGUxNHMzMzJOZllhSWNmUjJfUk5MQjdfX3pNY1nSAWtBVV95cUxPUExfek5lQktIQm1oZGFqbTNWLXlTeGdnYUZ1T0xXMHJFWGJEYkdZZFpPZXIxdkgycjRVdndnNmQ3R0owVHFFdFAxYS10c3d6MnBSZE9IU0IxemVVTEpIaFRzZGZYSVYwajFXdw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiV0FVX3lxTE1DdWVUVFJGUzVnSmxyZEE2b3FURHlXUk9pSTY3WGs4SGNKUTdUYzNJNWhPUlh6bXpjSDdENVZGSnk1ZzRiRjI5N0MxNzFkRUNTMEVVSDBFSQ",
+    "published": "2026-12-09T04:42:48+00:00",
+    "severity": "info",
+    "source": "보안 법령 개정",
+    "summary": "해킹 아닌 전산 오류도 늑장 보고하면 과태료 1천만 원 : 전자금융거래법 개정 추진",
+    "tags": [
+      "금융"
+    ],
+    "title": "해킹 아닌 전산 오류도 늑장 보고하면 과태료 1천만 원 : 전자금융거래법 개정 추진",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DdWVUVFJGUzVnSmxyZEE2b3FURHlXUk9pSTY3WGs4SGNKUTdUYzNJNWhPUlh6bXpjSDdENVZGSnk1ZzRiRjI5N0MxNzFkRUNTMEVVSDBFSQ?oc=5"
   }
 ]
