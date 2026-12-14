@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-07 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210043) — 12월 4일 오후 8시 35분경 DB 서버 외부 비인가 접근 정황 인지
+- 2026-12-13 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210203) — 농가 대표자 개인정보 및 정산계좌 정보 실제 유출 공식 확인
 
 ## 관련

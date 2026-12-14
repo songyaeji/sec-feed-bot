@@ -25,6 +25,7 @@ cves: []
 - 2026-11-27 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=209789) — 수협은행 고객정보 유출, 54명 개인정보 외부 비인가 접근
 - 2026-11-27 [국가안보실](https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUJCMGh1OHNGSS1pLUVMQjZrRWMzX2dFRGlnX2Z5MXRueTBka3RqTmhuWkw1SGRYMzJYM0VKbU03bVBoeU5mYzVJUVd5YV9CdTJzTnhELWloSkgwQnp2NDJwV2Zwamt1aG9oZF9vYkd0cVhzY0JrUFYxbVFtcXpRNA?oc=5) — 긴급회의 개최, 2차 피해 점검·금융권 보안 강화 주문
 - 2026-11-26 [웰컴페이먼츠](https://www.dailysecu.com/news/articleView.html?idxno=209773) — 유출 규모 1,327명으로 최종 확정, 빌링키·거래내역 등 금융거래정보 포함
+- 2026-12-11 [금융위원회·금융보안원](https://www.dailysecu.com/news/articleView.html?idxno=210186) — 중소 금융사 추가 피해: 전자금융업체 35곳·온라인투자연계금융업체 5곳 총 **47건 침해사고**, **60억원 규모 무단이체** 피해, 관리자 계정 이중인증 의무화·침해 계좌 신속 동결 등 보안 강화 조치 추진
 
 ## 관련
 

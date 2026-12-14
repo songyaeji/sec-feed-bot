@@ -26,6 +26,7 @@ cves: []
 - 2026-11-05 [금융위원회](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGF1SjQ3SFk0UmRiWW4yZXpfX0ZDUTdkajhkamhFbVNVRkl3SkFJb1h2VmJqSFltblN1Tjk4QWhfVXU1Q0swenJwdEw2SFNIZnZ4UE1ZMURmejNJdFh1Z3FYVFI0Zm51YlJJUk5vWGRSd0ZGbkNuSkQtY19mWUJUZQ?oc=5) — 과실 없어도 **보이스피싱 피해 배상**하는 제도개편 추진
 - 2026-11-06 [금융위원회](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWY0YtVmhzSVI3UUxjTzEwM2lWeHRhMmZYN3ppTjJYSFY2NkduTVpOa2pnLTB6MFZ0WFVYV1lfODFiQkJfeGgwSGlJdnlueUFlMGh5aXQ0NkZPaVhRVFp1OFg5YmFTUdIBakFVX3lxTE9SNWRoOFo1TUdtT3E0LUwydkdqcXdXUl9taklTRFZITkxTcmY5RXlTQTdQMmlTQnJtSUJQMGdvNDZ5VnB5bFZ0clkwNGtLbTd3c1ZWejFGc3VoMGV1OHBJYzVjVURGaVFXVkE?oc=5) — 특별대응 연말까지 연장, 소비자경보 '주의' 유지, 2차 피해 현황 없음
 - 2026-11-07 [금융위원회](https://news.google.com/rss/articles/CBMiakFVX3lxTE9objF5UnhBZ1lkSG43ZjhCUDhjOVJIRC1zNDNYZXBPclFGUHBsSkxWR1JjajFFWHU5azRBd2psTVJrZXNyakVrU3Z0cGZ0NThjNlF0UmJlNHZFcTBDb0NteTl2TUhrQnF0Rmc?oc=5) — **미래에셋증권** 추가 피해 확인, 금융투자업 연쇄 침해 진행 중
+- 2026-12-11 [금융보안원·금융위원회](https://news.google.com/rss/articles/CBMia0FVX3lxTE1SSnpKaGw4b0hfS1ItLUVuLVZzQ29fSmFZSjdEWTdyLTRDN3BtLWk5OU1odWhkaHFXMnQzQjNvSXZTYTVxZzVSVVlCOTFQM2t0d1RLYlkwLW5uNXdocElyTGNpazlWUTlLWnJ30gFvQVVfeXFMUFhuZjFuazdrOWNkdndFWm5wYUE2bW5Ed2pjOXg2dGtsc0Rpd3RXRTcxRWUyRWVMdVVRY1BVdHNqcmpJWThoRHM2NjVOMThQdG5tdFBzSElJWkI1Y01EbzE0d1JJT0lkV2xCYlh6aU9N?oc=5) — 중소 금융사 40곳 추가 피해 확인, 60억원 규모 **자금 탈취**, 신고만으로 계좌 동결 추진
 
 ## 관련
 
