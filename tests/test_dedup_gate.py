@@ -141,6 +141,26 @@ def test_vuln_source_detection():
     assert not digest_select._is_vuln_source({"source": "CISA Advisories"}, {})
 
 
+def test_advisory_source_statement_follows_librarian():
+    """2026-12-16 NO.162: CISA 피드의 G7 공동성명이 CVE 코너에 실렸다."""
+    force = digest_select._advisory_forces_vuln
+    g7 = {"source": "CISA Advisories",
+          "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement",
+          "title": "G7 Cybersecurity Working Group Statement on SMEs",
+          "summary": "This joint statement recognizes the role SMEs play."}
+    assert not force(g7, CFG, "institution")
+    assert force(g7, CFG, "vuln")
+    assert force(g7, CFG, None)
+    ics = {"source": "CISA Advisories",
+           "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-350-01",
+           "title": "Siemens SIMATIC", "summary": ""}
+    assert force(ics, CFG, "institution")
+    cve = {"source": "CISA Advisories", "url": "https://x", "title": "Acme",
+           "summary": "fixes CVE-2026-1234"}
+    assert force(cve, CFG, "incident")
+    assert not force({"source": "보안뉴스", "summary": "CVE-2026-1234"}, CFG, "incident")
+
+
 def test_backfill_is_gone():
     """원문 그대로 카드를 채우던 백필은 폐지됐다 — 되살아나면 영어·원문
     카드가 다시 나간다(2026-11-20 사용자 보고 4·6번)."""

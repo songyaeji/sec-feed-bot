@@ -31,7 +31,7 @@ from collect import collect_all, dedup, max_items_per_run
 from common import STATE_DIR, _safe_exc_str
 from digest_select import (
     _apply_dedup_groups, _author_penalty, _dedup_by_topic,
-    _dedup_similar, _fallback_keywords, _is_vuln_source, _issue_no,
+    _advisory_forces_vuln, _dedup_similar, _fallback_keywords, _issue_no,
     _rank_score, _source_regions, _split_fresh, classify_kind_fallback,
     librarian_cut)
 from state_store import (append_pending, load_config, load_pending,
@@ -431,9 +431,9 @@ def main() -> None:
                     # 것만 후보로 둔다. 취약점과 무관 기사는 카드에 오르지 않는다
                     news_candidates = []
                     for it in lib_news:
-                        if _is_vuln_source(it, config):
-                            continue
                         kind = classify_kind_fallback(it, config)
+                        if _advisory_forces_vuln(it, config, kind):
+                            continue
                         if kind not in news_kinds:
                             continue
                         it["kind"] = kind
@@ -485,9 +485,10 @@ def main() -> None:
                         # 위키 기록과 같은 정규화를 쓴다(QA E2) — 목록 밖이나
                         # 문자열이 아닌 값은 None
                         kind = wiki_guard.normalize_kind(item_verdict.get("kind"))
-                        if _is_vuln_source(item, config):
-                            # 취약점 권고 전용 소스는 사서 판정과 무관하게
-                            # 취약점 기사 — 뉴스 카드에 오르지 않는다(사용자 결정)
+                        if _advisory_forces_vuln(item, config, kind):
+                            # 취약점 권고 전용 소스의 권고는 취약점 기사로
+                            # 뉴스 카드에 오르지 않는다(사용자 결정). 권고 번호도
+                            # CVE도 없는 성명, 가이드는 사서 판정을 따른다
                             kind = "vuln"
                         item["kind"] = kind
                         kind_counts[kind or "unknown"] = kind_counts.get(kind or "unknown", 0) + 1

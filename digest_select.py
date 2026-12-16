@@ -165,6 +165,19 @@ def _is_vuln_source(item: dict, config: dict) -> bool:
     return item.get("source") in set(config.get("vuln_advisory_sources") or [])
 
 
+def _advisory_forces_vuln(item: dict, config: dict, kind: str | None) -> bool:
+    """취약점 권고 소스 항목을 사서 판정과 무관하게 취약점으로 볼지.
+    사서가 취약점으로 봤거나 판정이 없을 때, 또는 CVE 번호나 권고 번호가
+    있을 때만 그렇다. 같은 피드에 섞여 오는 성명, 가이드 같은 글은 사서
+    판정을 따른다(2026-12-16 NO.162: CISA G7 공동성명이 CVE 코너에 실림)."""
+    if not _is_vuln_source(item, config):
+        return False
+    if kind in (None, "vuln"):
+        return True
+    text = " ".join(str(item.get(k) or "") for k in ("url", "title", "summary"))
+    return bool(cardgen.CVE_RE.search(text) or cardgen._ADVISORY_ID_RE.search(text))
+
+
 def is_news_proxy(item: dict) -> bool:
     """구글뉴스 쿼리로 기관 이름을 검색해 모은 언론 기사인지.
 
