@@ -1,7 +1,7 @@
 ---
 slug: coder-azure-identity-bypass
 first_seen: 2026-07-07
-tags: [development platform, certificate validation bypass, Azure]
+tags: [developmentplatform, certificatevalidationbypass, Azure]
 cves: [CVE-2026-46354]
 ---
 

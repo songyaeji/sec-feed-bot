@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-- [[utility-sector-breaches]]
+- utility-sector-breaches

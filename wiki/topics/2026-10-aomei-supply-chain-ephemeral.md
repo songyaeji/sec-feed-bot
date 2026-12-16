@@ -13,4 +13,4 @@ Google Threat Intelligence와 Mandiant가 2026년 4월~7월 AOMEI Technology 업
 
 ## 관련
 
-[[supply-chain-tampering]]
+supply-chain-tampering

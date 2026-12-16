@@ -13,5 +13,5 @@ AI 기반 멀웨어 배포 툴킷이 노출된 서버에서 전체 수집됨. 1,
 
 ## 관련
 
-[[ai-malware]]
-[[phishing-campaigns]]
+ai-malware
+phishing-campaigns

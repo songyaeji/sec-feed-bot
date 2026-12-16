@@ -13,4 +13,4 @@ Chaos 랜섬웨어 갱단이 msaRAT 백도어를 통해 Chrome/Edge 브라우저
 
 ## 관련
 
-- [[ransomware-trends]]
+- ransomware-trends

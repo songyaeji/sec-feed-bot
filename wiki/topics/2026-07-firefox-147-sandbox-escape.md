@@ -14,4 +14,4 @@ cves: [CVE-2026-0881]
 
 ## 관련
 
-[[mozilla-firefox-security]]
+mozilla-firefox-security

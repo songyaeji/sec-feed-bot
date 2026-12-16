@@ -1,7 +1,7 @@
 ---
 slug: vidar-stealer-campaign
 first_seen: 2026-07-07
-tags: [infostealer, malware, code signing abuse, Go loader]
+tags: [infostealer, malware, codesigningabuse, Goloader]
 cves: []
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: linux-idpf-double-free
 first_seen: 2026-07-08
-tags: [Linux kernel, 네트워크 드라이버, 메모리 안전성, 이중 해제]
+tags: [Linuxkernel, 네트워크드라이버, 메모리안전성, 이중해제]
 cves: [CVE-2026-53286]
 ---
 

@@ -13,5 +13,5 @@ cves: [CVE-2026-113678]
 
 ## 관련
 
-[[web-hosting-vulnerabilities]]
-[[privilege-escalation-symlink]]
+web-hosting-vulnerabilities
+privilege-escalation-symlink

@@ -1,7 +1,7 @@
 ---
 slug: localai-ssrf
 first_seen: 2026-07-07
-tags: [AI model server, SSRF, unauthenticated]
+tags: [AImodelserver, SSRF, unauthenticated]
 cves: [CVE-2026-59707]
 ---
 

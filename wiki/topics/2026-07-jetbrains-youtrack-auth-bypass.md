@@ -1,7 +1,7 @@
 ---
 slug: jetbrains-youtrack-auth-bypass
 first_seen: 2026-07-14
-tags: [제로데이, 인증우회, 데이터베이스접근, CVSS 10.0]
+tags: [제로데이, 인증우회, 데이터베이스접근, CVSS10_0]
 cves: [CVE-2026-62422]
 ---
 

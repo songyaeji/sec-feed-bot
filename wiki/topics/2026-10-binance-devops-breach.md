@@ -14,5 +14,7 @@ cves: []
 - 2026-11-01 [The Hacker News](https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html) — **FBI·USSS·IRS-CI** **북한 해킹 그룹 TraderTraitor(Jade Sleet·Pressure Chollima·PUKCHONG·Slow Pisces·UNC4899)**에 **$64.3억 도난 공식 귀속**, 보도 기준 최대 규모
 - 2026-11-02 — 국내 금융위 바이낸스 해킹 대응 긴급 소집 및 가상자산 거래소 보안 점검 실시, 콜드월렛 확대·준비금 추가 적립 주문
 - 2026-11-03 [금융보안원](https://news.google.com/rss/articles/CBMib0FVX3lxTE82V1B1T0NqdDR2SThjdnVGOUduZ2RVWW1FU2R2QW9lelRRbWhSVHFGdUFCZGVTS1VVT0xRb0JZSkxrQWY3WXlVNUJlNU1wZGxqaUJxOHg5cDBYY0lDLW41aUNpMXNKSDJxT0dScE5abw?oc=5) — 금융보안원, 국내 가상자산 거래소 보안 강화 기준 전달. 콜드월렛 확대 및 준비금 추가 적립 주문
+- 2026-11-03 [news.google.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mSW51MUpMYlJuQzN5UExLVk1oaWF4YU1wT2ZXd2NFdFJEU2hzeTlQS1VkMmhaNHNBSDdndmVLQmpOak5mcm4xZzlzeGlxUllJRHBzZmN2SlNCaHB6NUdieWVvYw?oc=5) — 금융위, 바이낸스 대응 콜드월렛 확대·준비금 적립 추진
+- 2026-11-05 [thehackernews.com](https://thehackernews.com/2026/11/binance-reveals-how-fake-job-interviews.html) — Binance 63억 달러 암호도난 위조 취업면접 공격
 
 ## 관련

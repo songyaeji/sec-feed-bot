@@ -1,7 +1,7 @@
 ---
 slug: adobe-connect-critical-flaws
 first_seen: 2026-11-10
-tags: [Adobe Connect, 화상회의, 다중취약점]
+tags: [AdobeConnect, 화상회의, 다중취약점]
 cves: [CVE-2026-121351, CVE-2026-121352, CVE-2026-121353, CVE-2026-121356, CVE-2026-121889]
 ---
 

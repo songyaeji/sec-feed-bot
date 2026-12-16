@@ -10,5 +10,6 @@ WebAssembly 런타임 Wasmtime의 Cranelift 컴파일러 aarch64 분기 조건 �
 ## 타임라인
 
 - 2026-10-23 [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-115893) — CVE-2026-115893 CVSS 9.9 샌드박스 이스케이프 36.0.19, 48.0.7, 49.0.4 이상에서 수정
+- 2026-10-27 [thehackernews.com](https://thehackernews.com/2026/10/two-critical-wasmtime-flaws-could-let.html) — Wasmtime — 웹어셈블리 샌드박스 탈출 취약점
 
 ## 관련

@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-[[ai-security]]
-[[sandbox-escape]]
+ai-security
+sandbox-escape

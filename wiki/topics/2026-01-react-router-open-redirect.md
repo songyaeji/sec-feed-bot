@@ -1,7 +1,7 @@
 ---
 slug: react-router-open-redirect
 first_seen: 2026-01-10
-tags: [React Router, 오픈리디렉션, 웹프레임워크]
+tags: [ReactRouter, 오픈리디렉션, 웹프레임워크]
 cves: [CVE-2026-22029]
 ---
 

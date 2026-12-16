@@ -1,7 +1,7 @@
 ---
 slug: linux-ice-vf
 first_seen: 2026-07-08
-tags: [Linux kernel, 네트워크 드라이버, NULL 포인터]
+tags: [Linuxkernel, 네트워크드라이버, NULL포인터]
 cves: [CVE-2026-53289]
 ---
 

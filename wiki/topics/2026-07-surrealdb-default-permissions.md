@@ -13,4 +13,4 @@ SurrealDB 1.0.1 이전 버전에서 신규 테이블의 기본 권한이 NONE �
 
 ## 관련
 
-[[surrealdb-security]]
+surrealdb-security

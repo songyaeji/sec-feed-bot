@@ -1,7 +1,7 @@
 ---
 slug: windows-vmswitch-privesc
 first_seen: 2026-07-14
-tags: [권한상향, Windows 커널, Hyper-V, 인증필요, CVSS 9.9]
+tags: [권한상향, Windows커널, Hyper-V, 인증필요, CVSS9_9]
 cves: [CVE-2026-57092]
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: microsoft-entra-id-max-severity
 first_seen: 2026-08-21
-tags: [Entra ID취약점, 클라우드보안, 활발한악용]
+tags: [EntraID취약점, 클라우드보안, 활발한악용]
 cves: []
 ---
 

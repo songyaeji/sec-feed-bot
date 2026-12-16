@@ -14,5 +14,5 @@ cves: []
 
 ## 관련
 
-- [[development-tool-exploits]]
-- [[rce-vulnerabilities]]
+- development-tool-exploits
+- rce-vulnerabilities

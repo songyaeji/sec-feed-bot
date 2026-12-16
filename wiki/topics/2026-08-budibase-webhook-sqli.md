@@ -1,7 +1,7 @@
 ---
 slug: budibase-webhook-sqli
 first_seen: 2026-08-13
-tags: [SQL인젝션, 자동화플랫폼, 데이터베이스, CVSS10.0]
+tags: [SQL인젝션, 자동화플랫폼, 데이터베이스, CVSS10_0]
 cves: [CVE-2026-72851]
 ---
 

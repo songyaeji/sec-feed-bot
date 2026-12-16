@@ -1,7 +1,7 @@
 ---
 slug: linux-kernel-tls-receive-improper-check
 first_seen: 2026-09-18
-tags: [Linux Kernel, TLS, 암호화통신, CVE-2025-39682]
+tags: [LinuxKernel, TLS, 암호화통신, CVE-2025-39682]
 cves: [CVE-2025-39682]
 ---
 

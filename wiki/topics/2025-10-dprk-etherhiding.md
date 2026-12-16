@@ -1,7 +1,7 @@
 ---
 slug: dprk-etherhiding
 first_seen: 2025-10-16
-tags: [국가 집단, 블록체인 기법, 암호화폐 탈취]
+tags: [국가집단, 블록체인기법, 암호화폐탈취]
 cves: []
 ---
 

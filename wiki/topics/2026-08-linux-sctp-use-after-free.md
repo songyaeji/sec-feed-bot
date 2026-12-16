@@ -1,7 +1,7 @@
 ---
 slug: linux-sctp-use-after-free
 first_seen: 2026-08-07
-tags: [Linux kernel, SCTP, 사용후해제, 컨테이너탈출]
+tags: [Linuxkernel, SCTP, 사용후해제, 컨테이너탈출]
 cves: []
 ---
 

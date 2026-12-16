@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-11-01 [공식 공지] — 개인정보 유출 사고 최초 통보
+- 2026-11-18 [dailysecu.com](https://www.dailysecu.com/news/articleView.html?idxno=209568) — 레고랜드, 티켓팅 시스템 해킹으로 고객정보 유출
 - 2026-12-07 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210047) — 11월 22일 추가 비인가 접근 확인, 입장권 바코드 노출
 
 ## 관련

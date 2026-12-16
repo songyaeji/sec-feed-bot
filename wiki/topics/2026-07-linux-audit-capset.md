@@ -1,7 +1,7 @@
 ---
 slug: linux-audit-capset
 first_seen: 2026-07-08
-tags: [Linux kernel, 감시, 권한 관리]
+tags: [Linuxkernel, 감시, 권한관리]
 cves: [CVE-2026-53287]
 ---
 

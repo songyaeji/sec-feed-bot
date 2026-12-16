@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[opencode-api-abuse]]
+opencode-api-abuse

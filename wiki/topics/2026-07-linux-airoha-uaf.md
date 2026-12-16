@@ -1,7 +1,7 @@
 ---
 slug: linux-airoha-uaf
 first_seen: 2026-07-07
-tags: [Linux kernel, network driver, use-after-free, RCE]
+tags: [Linuxkernel, networkdriver, use-after-free, RCE]
 cves: [CVE-2026-53248]
 ---
 

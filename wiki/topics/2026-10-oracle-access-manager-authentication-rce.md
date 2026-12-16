@@ -1,7 +1,7 @@
 ---
 slug: oracle-access-manager-authentication-rce
 first_seen: 2026-10-20
-tags: [Oracle, Access Manager, 인증시스템, 원격코드실행]
+tags: [Oracle, AccessManager, 인증시스템, 원격코드실행]
 cves: [CVE-2026-87337]
 ---
 

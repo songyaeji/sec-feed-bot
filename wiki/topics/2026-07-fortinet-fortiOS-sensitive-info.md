@@ -1,5 +1,5 @@
 ---
-slug: fortinet-fortiOS-sensitive-info
+slug: fortinet-fortios-sensitive-info
 first_seen: 2026-07-27
 tags: [Fortinet, 방화벽, 정보유출]
 cves: [CVE-2025-68686]

@@ -1,7 +1,7 @@
 ---
 slug: abb-tmac-plus-vulnerabilities
 first_seen: 2026-07-14
-tags: [산업제어시스템, ABB, 고위험취약점, CVSS9.9, 제로데이]
+tags: [산업제어시스템, ABB, 고위험취약점, CVSS9_9, 제로데이]
 cves: [CVE-2025-14771, CVE-2025-14772, CVE-2025-14773, CVE-2025-14774]
 ---
 

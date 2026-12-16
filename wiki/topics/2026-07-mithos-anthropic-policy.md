@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[ai-policy]]
-- [[model-security]]
+- ai-policy
+- model-security

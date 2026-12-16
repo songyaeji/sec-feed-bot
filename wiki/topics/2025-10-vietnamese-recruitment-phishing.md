@@ -1,7 +1,7 @@
 ---
 slug: vietnamese-recruitment-phishing
 first_seen: 2025-10-23
-tags: [피싱 캠페인, 광고 계정 탈취, 원격근로자 표적]
+tags: [피싱캠페인, 광고계정탈취, 원격근로자표적]
 cves: []
 ---
 

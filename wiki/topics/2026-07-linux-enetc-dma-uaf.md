@@ -1,7 +1,7 @@
 ---
 slug: linux-enetc-dma-uaf
 first_seen: 2026-07-08
-tags: [Linux kernel, 네트워크 드라이버, DMA, 해제 후 사용]
+tags: [Linuxkernel, 네트워크드라이버, DMA, 해제후사용]
 cves: [CVE-2026-53300]
 ---
 

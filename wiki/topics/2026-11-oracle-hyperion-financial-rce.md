@@ -13,4 +13,4 @@ cves: [CVE-2026-114978]
 
 ## 관련
 
-- [[oracle-november-2026-critical-patch]]
+- oracle-november-2026-critical-patch

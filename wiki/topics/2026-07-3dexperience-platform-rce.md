@@ -13,4 +13,4 @@ cves: [CVE-2026-11756]
 
 ## 관련
 
-- [[serialization-vulnerabilities]]
+- serialization-vulnerabilities

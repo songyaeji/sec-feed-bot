@@ -1,7 +1,7 @@
 ---
 slug: chainscript-blockchain-rat
 first_seen: 2026-09-21
-tags: [신종멀웨어, 원격접근트로잔, 블록체인악용, Node.js]
+tags: [신종멀웨어, 원격접근트로잔, 블록체인악용, Nodejs]
 cves: []
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: mindsdb-ai-agent-rce
 first_seen: 2026-08-14
-tags: [AI에이전트, 미인증접근, 원격코드실행, CVSS10.0]
+tags: [AI에이전트, 미인증접근, 원격코드실행, CVSS10_0]
 cves: [CVE-2026-73678]
 ---
 

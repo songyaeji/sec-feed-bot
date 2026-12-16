@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-- [[supply-chain-breaches]]
+- supply-chain-breaches

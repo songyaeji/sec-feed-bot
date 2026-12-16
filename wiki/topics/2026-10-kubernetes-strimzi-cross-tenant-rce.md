@@ -13,5 +13,5 @@ cves: [CVE-2026-105312]
 
 ## 관련
 
-[[kubernetes-security]]
-[[cloud-multi-tenant-risks]]
+kubernetes-security
+cloud-multi-tenant-risks

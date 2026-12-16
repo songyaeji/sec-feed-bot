@@ -1,7 +1,7 @@
 ---
 slug: broadcom-vmware-vcenter-path-traversal
 first_seen: 2026-08-18
-tags: [Broadcom, VMware vCenter, 경로조작, 원격코드실행]
+tags: [Broadcom, VMwarevCenter, 경로조작, 원격코드실행]
 cves: [CVE-2026-59310]
 ---
 

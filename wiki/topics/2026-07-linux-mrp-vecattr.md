@@ -1,7 +1,7 @@
 ---
 slug: linux-mrp-vecattr
 first_seen: 2026-07-07
-tags: [Linux kernel, network, MRP protocol]
+tags: [Linuxkernel, network, MRPprotocol]
 cves: [CVE-2026-53245]
 ---
 

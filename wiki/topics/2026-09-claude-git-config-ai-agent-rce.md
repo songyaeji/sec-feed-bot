@@ -1,7 +1,7 @@
 ---
 slug: claude-git-config-ai-agent-rce
 first_seen: 2026-09-02
-tags: [AI에이전트보안, .git취약점, 코드실행]
+tags: [AI에이전트보안, git취약점, 코드실행]
 cves: []
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: kestra-oss-rce
 first_seen: 2026-09-02
-tags: [CISA KEV, Kestra, 워크플로우엔진, 미인증RCE]
+tags: [CISAKEV, Kestra, 워크플로우엔진, 미인증RCE]
 cves: [CVE-2026-49869]
 ---
 

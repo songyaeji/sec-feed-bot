@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[ad-security]]
-- [[privilege-escalation]]
+- ad-security
+- privilege-escalation

@@ -1,7 +1,7 @@
 ---
 slug: cognee-llm-provider-override
 first_seen: 2026-07-07
-tags: [AI security, improper access control, LLM]
+tags: [AIsecurity, improperaccesscontrol, LLM]
 cves: [CVE-2026-58473]
 ---
 

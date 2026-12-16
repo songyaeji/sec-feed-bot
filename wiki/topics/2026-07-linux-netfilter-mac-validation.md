@@ -1,7 +1,7 @@
 ---
 slug: linux-netfilter-mac-validation
 first_seen: 2026-07-07
-tags: [Linux kernel, DoS]
+tags: [Linuxkernel, DoS]
 cves: [CVE-2026-52942]
 ---
 

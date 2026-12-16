@@ -13,4 +13,4 @@ Google Cloud의 런던 지역 다중 서비스 장애로 **Revolut**, **ING Germ
 
 ## 관련
 
-[[financial-service-outages]]
+financial-service-outages

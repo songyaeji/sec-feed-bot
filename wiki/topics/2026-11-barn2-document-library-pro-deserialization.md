@@ -13,5 +13,5 @@ cves: [CVE-2026-122662]
 
 ## 관련
 
-[[wordpress-plugin-vulnerabilities]]
-[[object-injection-exploits]]
+wordpress-plugin-vulnerabilities
+object-injection-exploits

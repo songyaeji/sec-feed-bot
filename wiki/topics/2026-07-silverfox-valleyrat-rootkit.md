@@ -1,7 +1,7 @@
 ---
 slug: silverfox-valleyrat-rootkit
 first_seen: 2026-07-07
-tags: [apt, 멀웨어, rootkit, 후 침투, 다단계]
+tags: [apt, 멀웨어, rootkit, 후침투, 다단계]
 cves: []
 ---
 

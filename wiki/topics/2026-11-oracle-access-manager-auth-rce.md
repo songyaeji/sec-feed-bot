@@ -13,4 +13,4 @@ cves: [CVE-2026-91500]
 
 ## 관련
 
-- [[oracle-november-2026-critical-patch]]
+- oracle-november-2026-critical-patch

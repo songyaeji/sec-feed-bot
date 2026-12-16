@@ -1,7 +1,7 @@
 ---
 slug: pacsgear-mediawriter-rce
 first_seen: 2026-07-01
-tags: [RCE, 의료기기, .NET원격처리, 역직렬화, 무인증]
+tags: [RCE, 의료기기, NET원격처리, 역직렬화, 무인증]
 cves: [CVE-2026-58127]
 ---
 

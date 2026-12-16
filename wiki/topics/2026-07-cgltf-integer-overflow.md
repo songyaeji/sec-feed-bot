@@ -1,7 +1,7 @@
 ---
 slug: cgltf-integer-overflow
 first_seen: 2026-07-07
-tags: [parsing, integer overflow, graphics]
+tags: [parsing, integeroverflow, graphics]
 cves: [CVE-2026-32845]
 ---
 

@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[ai-agent-security]]
-- [[government-breaches]]
+- ai-agent-security
+- government-breaches

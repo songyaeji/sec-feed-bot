@@ -15,4 +15,4 @@ Shibby Tomato 1.28 RT-N5x MIPSR2 Build 124에서 3개의 버퍼 오버플로우 
 
 ## 관련
 
-[[router-firmware-vulnerabilities]]
+router-firmware-vulnerabilities

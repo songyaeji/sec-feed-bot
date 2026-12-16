@@ -1,7 +1,7 @@
 ---
 slug: cisco-seg-sqli
 first_seen: 2026-09-14
-tags: [CVE-2026-76461, SQL 인젝션, 이메일보안]
+tags: [CVE-2026-76461, SQL인젝션, 이메일보안]
 cves: [CVE-2026-76461]
 ---
 

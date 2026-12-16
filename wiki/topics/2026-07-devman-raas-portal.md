@@ -13,4 +13,4 @@ DevMan 랜섬웨어 서비스의 운영자가 제휴사에게 페이로드 생�
 
 ## 관련
 
-- [[ransomware-as-service]]
+- ransomware-as-service

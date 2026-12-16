@@ -1,7 +1,7 @@
 ---
 slug: ubiquiti-unifi-os-vulnerabilities
 first_seen: 2026-06-23
-tags: [Network Management, Command Injection, Access Control]
+tags: [NetworkManagement, CommandInjection, AccessControl]
 cves: [CVE-2026-34910, CVE-2026-34909, CVE-2026-34908]
 ---
 
@@ -15,4 +15,4 @@ Ubiquiti의 네트워크 관리 플랫폼 **UniFi OS**에서 3개의 심각한 �
 
 ## 관련
 
-[[network-device-vulnerabilities]]
+network-device-vulnerabilities

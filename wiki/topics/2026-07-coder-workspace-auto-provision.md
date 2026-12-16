@@ -1,7 +1,7 @@
 ---
 slug: coder-workspace-auto-provision
 first_seen: 2026-07-07
-tags: [development platform, insufficient verification]
+tags: [developmentplatform, insufficientverification]
 cves: [CVE-2026-44454]
 ---
 

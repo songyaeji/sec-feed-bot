@@ -1,7 +1,7 @@
 ---
 slug: apache-thrift-heap-overflow
 first_seen: 2026-07-27
-tags: [Apache Thrift, RPC, 힙오버플로우, C++]
+tags: [ApacheThrift, RPC, 힙오버플로우, Cpp]
 cves: [CVE-2026-55971]
 ---
 

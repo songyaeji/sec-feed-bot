@@ -17,5 +17,5 @@ Clop 랜섬웨어 집단이 인터넷 노출 PTC Windchill 및 FlexPLM 인스턴
 
 ## 관련
 
-- [[ransomware-campaigns]]
-- [[ptc-product-attacks]]
+- ransomware-campaigns
+- ptc-product-attacks

@@ -18,4 +18,4 @@ cves: [CVE-2026-2760, CVE-2026-2761, CVE-2026-2768, CVE-2026-2776, CVE-2026-2778
 
 ## 관련
 
-[[mozilla-firefox-security]]
+mozilla-firefox-security

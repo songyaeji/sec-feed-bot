@@ -1,7 +1,7 @@
 ---
 slug: linux-alsa-pcm-wait-queue
 first_seen: 2026-07-07
-tags: [Linux kernel, audio subsystem, wait queue, DoS]
+tags: [Linuxkernel, audiosubsystem, waitqueue, DoS]
 cves: [CVE-2026-53242]
 ---
 

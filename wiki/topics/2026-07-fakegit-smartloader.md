@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-[[github-supply-chain]]
-[[ai-tool-impersonation]]
+github-supply-chain
+ai-tool-impersonation

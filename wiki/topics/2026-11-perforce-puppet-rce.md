@@ -13,4 +13,4 @@ cves: [CVE-2026-115731]
 
 ## 관련
 
-- [[puppet-infrastructure]]
+- puppet-infrastructure

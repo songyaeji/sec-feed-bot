@@ -1,7 +1,7 @@
 ---
 slug: linux-xe-eustall-resource
 first_seen: 2026-07-08
-tags: [Linux kernel, 그래픽 드라이버, 자원 정리, RCE]
+tags: [Linuxkernel, 그래픽드라이버, 자원정리, RCE]
 cves: [CVE-2026-53290]
 ---
 

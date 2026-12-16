@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[teams-phishing]]
-- [[rmm-abuse]]
+- teams-phishing
+- rmm-abuse

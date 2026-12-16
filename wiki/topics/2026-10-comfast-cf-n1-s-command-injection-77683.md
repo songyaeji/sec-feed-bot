@@ -1,7 +1,7 @@
 ---
-slug: comfast-cf-n1-s-command-injection
+slug: comfast-cf-n1-s-command-injection-77683
 first_seen: 2026-10-16
-tags: [IoT, router, command injection, RCE]
+tags: [IoT, router, commandinjection, RCE]
 cves: [CVE-2026-77683]
 ---
 

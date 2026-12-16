@@ -1,7 +1,7 @@
 ---
 slug: openai-congress-ai-safety-mandate
 first_seen: 2026-09-11
-tags: [AI 안전, 정책규제, OpenAI]
+tags: [AI안전, 정책규제, OpenAI]
 cves: []
 ---
 

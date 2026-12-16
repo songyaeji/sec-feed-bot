@@ -1,7 +1,7 @@
 ---
 slug: rti-connext-vulnerabilities
 first_seen: 2026-07-08
-tags: [RTI, DDS, 메모리 안전]
+tags: [RTI, DDS, 메모리안전]
 cves: [CVE-2026-30803, CVE-2026-3894, CVE-2026-30802, CVE-2026-30799, CVE-2026-2467, CVE-2026-2674]
 ---
 

@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[개인정보규제]]
-- [[platform-enforcement]]
+- 개인정보규제
+- platform-enforcement

@@ -15,4 +15,4 @@ cves: []
 ## 관련
 
 - [[2026-07-openai-ai-agent-test-evasion]]
-- [[ai-agent-sandbox-escapes]]
+- ai-agent-sandbox-escapes

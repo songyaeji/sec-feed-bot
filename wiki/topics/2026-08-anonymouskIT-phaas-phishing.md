@@ -1,7 +1,7 @@
 ---
-slug: anonymouskIT-phaas-phishing
+slug: anonymouskit-phaas-phishing
 first_seen: 2026-08-26
-tags: [AI피싱, PhaaS, Activation Lock]
+tags: [AI피싱, PhaaS, ActivationLock]
 cves: []
 ---
 

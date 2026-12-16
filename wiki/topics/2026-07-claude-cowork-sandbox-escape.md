@@ -13,4 +13,4 @@ Anthropic Claude Cowork의 Linux VM 샌드박스 탈출 취약점으로 약 50�
 
 ## 관련
 
-- [[ai-agent-sandbox-escapes]]
+- ai-agent-sandbox-escapes

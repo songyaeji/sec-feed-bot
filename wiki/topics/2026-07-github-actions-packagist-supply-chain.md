@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[npm-supply-chain-attacks]]
-- [[cPanel-vulnerabilities]]
+- npm-supply-chain-attacks
+- cPanel-vulnerabilities

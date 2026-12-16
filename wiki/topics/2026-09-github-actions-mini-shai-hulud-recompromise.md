@@ -1,7 +1,7 @@
 ---
 slug: github-actions-mini-shai-hulud-recompromise
 first_seen: 2026-09-25
-tags: [공급망공격, GitHub Actions, 멀웨어재배포]
+tags: [공급망공격, GitHubActions, 멀웨어재배포]
 cves: []
 ---
 

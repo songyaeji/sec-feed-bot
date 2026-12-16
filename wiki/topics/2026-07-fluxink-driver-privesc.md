@@ -1,7 +1,7 @@
 ---
 slug: fluxink-driver-privesc
 first_seen: 2026-07-07
-tags: [Windows driver, privilege escalation, device driver]
+tags: [Windowsdriver, privilegeescalation, devicedriver]
 cves: [CVE-2026-58583]
 ---
 

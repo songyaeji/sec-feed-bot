@@ -1,5 +1,5 @@
 ---
-slug: npm-redC2-supply-chain-attack
+slug: npm-redc2-supply-chain-attack
 first_seen: 2026-08-21
 tags: [공급망공격, npm패키지, 백도어, AI보안, Linux악성코드]
 cves: []

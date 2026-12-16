@@ -13,5 +13,5 @@ cves: [CVE-2025-62593]
 
 ## 관련
 
-[[supply-chain-attacks]]
-[[development-tool-security]]
+supply-chain-attacks
+development-tool-security

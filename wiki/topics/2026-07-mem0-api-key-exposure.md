@@ -1,7 +1,7 @@
 ---
 slug: mem0-api-key-exposure
 first_seen: 2026-07-07
-tags: [AI memory platform, API key exposure, SSRF, unauthenticated, memory access]
+tags: [AImemoryplatform, APIkeyexposure, SSRF, unauthenticated, memoryaccess]
 cves: [CVE-2026-59705, CVE-2026-59706]
 ---
 

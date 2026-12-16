@@ -13,6 +13,6 @@ cves: []
 
 ## 관련
 
-- [[crypter-services]]
-- [[byovd-exploits]]
-- [[process-ghosting]]
+- crypter-services
+- byovd-exploits
+- process-ghosting

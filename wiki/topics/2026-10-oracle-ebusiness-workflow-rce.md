@@ -13,4 +13,4 @@ cves: [CVE-2026-101809]
 
 ## 관련
 
-[[oracle-security-updates]]
+oracle-security-updates

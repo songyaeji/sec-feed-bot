@@ -1,7 +1,7 @@
 ---
 slug: traefik-k8s-gateway-filter
 first_seen: 2026-07-08
-tags: [Traefik, 로드밸런서, Kubernetes, Gateway API, RCE]
+tags: [Traefik, 로드밸런서, Kubernetes, GatewayAPI, RCE]
 cves: [CVE-2026-54765]
 ---
 

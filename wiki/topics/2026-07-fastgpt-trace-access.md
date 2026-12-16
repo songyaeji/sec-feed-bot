@@ -1,7 +1,7 @@
 ---
 slug: fastgpt-trace-access
 first_seen: 2026-07-07
-tags: [AI platform, access control, information disclosure]
+tags: [AIplatform, accesscontrol, informationdisclosure]
 cves: [CVE-2026-54602, CVE-2026-55418]
 ---
 

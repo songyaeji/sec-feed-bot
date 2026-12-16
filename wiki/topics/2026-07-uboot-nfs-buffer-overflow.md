@@ -1,7 +1,7 @@
 ---
 slug: uboot-nfs-buffer-overflow
 first_seen: 2026-07-08
-tags: [부트로더, NFS, 메모리 안전]
+tags: [부트로더, NFS, 메모리안전]
 cves: [CVE-2026-29009]
 ---
 

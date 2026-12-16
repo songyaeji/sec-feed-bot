@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[north-korea-threats]]
-- [[clickfix-campaigns]]
+- north-korea-threats
+- clickfix-campaigns

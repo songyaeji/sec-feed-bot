@@ -1,5 +1,5 @@
 ---
-slug: recruitTrap-phishing-bitb
+slug: recruittrap-phishing-bitb
 first_seen: 2026-08-14
 tags: [피싱, 채용사칭, BitB, MFA우회]
 cves: []

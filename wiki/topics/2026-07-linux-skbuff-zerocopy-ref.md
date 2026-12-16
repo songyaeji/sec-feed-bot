@@ -1,7 +1,7 @@
 ---
 slug: linux-skbuff-zerocopy-ref
 first_seen: 2026-07-07
-tags: [Linux kernel, memory safety]
+tags: [Linuxkernel, memorysafety]
 cves: [CVE-2026-52943]
 ---
 

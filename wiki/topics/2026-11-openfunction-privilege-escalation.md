@@ -13,4 +13,4 @@ cves: [CVE-2026-130587]
 
 ## 관련
 
-- [[kubernetes-security-vulnerabilities]]
+- kubernetes-security-vulnerabilities

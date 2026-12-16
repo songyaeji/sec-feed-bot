@@ -1,5 +1,5 @@
 ---
-slug: fortinet-fortiOS-bufoverflow-2023
+slug: fortinet-fortios-bufoverflow-2023
 first_seen: 2026-07-08
 tags: [방화벽, 하드웨어]
 cves: [CVE-2023-42789, CVE-2023-42790]

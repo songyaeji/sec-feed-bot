@@ -1,7 +1,7 @@
 ---
 slug: widget-factory-joomla-editor-rce
 first_seen: 2026-06-16
-tags: [Joomla, Plugin, RCE, Web Application]
+tags: [Joomla, Plugin, RCE, WebApplication]
 cves: [CVE-2026-48907]
 ---
 
@@ -13,4 +13,4 @@ Widget Factory의 Joomla 플러그인 **'Joomla Content Editor'**에서 접근 �
 
 ## 관련
 
-[[wordpress-joomla-vulnerabilities]]
+wordpress-joomla-vulnerabilities

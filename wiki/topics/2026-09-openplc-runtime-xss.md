@@ -1,7 +1,7 @@
 ---
 slug: openplc-runtime-xss
 first_seen: 2026-09-22
-tags: [산업제어시스템, OpenPLC, XSS, 세션쿠키탈취, CVSS-6.1]
+tags: [산업제어시스템, OpenPLC, XSS, 세션쿠키탈취, CVSS-6_1]
 cves: [CVE-2026-88020]
 ---
 

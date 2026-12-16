@@ -1,7 +1,7 @@
 ---
 slug: linux-rseq-infoleak
 first_seen: 2026-07-07
-tags: [Linux kernel, concurrency, information leak]
+tags: [Linuxkernel, concurrency, informationleak]
 cves: [CVE-2026-53243]
 ---
 

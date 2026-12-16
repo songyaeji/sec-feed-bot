@@ -1,7 +1,7 @@
 ---
 slug: linux-phonet-rcu-grace
 first_seen: 2026-07-07
-tags: [Linux kernel, concurrency, RCU]
+tags: [Linuxkernel, concurrency, RCU]
 cves: [CVE-2026-53157]
 ---
 

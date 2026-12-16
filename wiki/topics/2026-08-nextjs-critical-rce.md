@@ -1,7 +1,7 @@
 ---
 slug: nextjs-critical-rce
 first_seen: 2026-08-27
-tags: [Next.js, RCE, 웹프레임워크, 미인증취약점]
+tags: [Nextjs, RCE, 웹프레임워크, 미인증취약점]
 cves: [CVE-2026-75604]
 ---
 

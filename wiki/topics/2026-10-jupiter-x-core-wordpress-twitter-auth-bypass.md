@@ -1,7 +1,7 @@
 ---
 slug: jupiter-x-core-wordpress-twitter-auth-bypass
 first_seen: 2026-10-28
-tags: [Jupiter X Core, WordPress, 소셜로그인, 인증우회]
+tags: [JupiterXCore, WordPress, 소셜로그인, 인증우회]
 cves: [CVE-2026-106013]
 ---
 

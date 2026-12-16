@@ -1,7 +1,7 @@
 ---
 slug: the-grid-code-injection
 first_seen: 2026-10-16
-tags: [WordPress plugin, code injection, command injection, RCE]
+tags: [WordPressplugin, codeinjection, commandinjection, RCE]
 cves: [CVE-2026-94169]
 ---
 

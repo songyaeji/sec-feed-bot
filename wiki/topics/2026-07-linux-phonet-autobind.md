@@ -1,7 +1,7 @@
 ---
 slug: linux-phonet-autobind
 first_seen: 2026-07-08
-tags: [Linux kernel, 네트워크 프로토콜]
+tags: [Linuxkernel, 네트워크프로토콜]
 cves: [CVE-2026-53292]
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: zephyr-websocket-memory
 first_seen: 2026-07-08
-tags: [Zephyr, RTOS, IoT, 메모리 손상]
+tags: [Zephyr, RTOS, IoT, 메모리손상]
 cves: [CVE-2026-5067]
 ---
 

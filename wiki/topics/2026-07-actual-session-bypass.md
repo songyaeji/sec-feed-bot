@@ -1,7 +1,7 @@
 ---
 slug: actual-session-bypass
 first_seen: 2026-07-07
-tags: [session management, OpenID, multi-user]
+tags: [sessionmanagement, OpenID, multi-user]
 cves: [CVE-2026-49229]
 ---
 

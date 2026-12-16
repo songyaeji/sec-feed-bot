@@ -1,7 +1,7 @@
 ---
 slug: xworm-evolution
 first_seen: 2026-10-14
-tags: [RAT, 감시, 빌더 공개]
+tags: [RAT, 감시, 빌더공개]
 cves: []
 ---
 

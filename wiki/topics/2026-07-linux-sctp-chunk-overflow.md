@@ -1,7 +1,7 @@
 ---
 slug: linux-sctp-chunk-overflow
 first_seen: 2026-07-07
-tags: [Linux kernel, buffer overflow, SCTP protocol, RCE]
+tags: [Linuxkernel, bufferoverflow, SCTPprotocol, RCE]
 cves: [CVE-2026-53246]
 ---
 

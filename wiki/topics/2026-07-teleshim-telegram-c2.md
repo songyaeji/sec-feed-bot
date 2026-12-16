@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[government-targeting]]
-- [[telegram-abuse]]
+- government-targeting
+- telegram-abuse

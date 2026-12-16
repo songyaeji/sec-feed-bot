@@ -1,7 +1,7 @@
 ---
 slug: notepad-plugin-uac0099
 first_seen: 2026-07-23
-tags: [멀웨어배포, Notepad++, UAC-0099, 우크라이나표적]
+tags: [멀웨어배포, Notepadpp, UAC-0099, 우크라이나표적]
 cves: []
 ---
 
@@ -14,4 +14,4 @@ cves: []
 
 ## 관련
 
-- [[uac-0099-clickfix-ukraine]]
+- uac-0099-clickfix-ukraine

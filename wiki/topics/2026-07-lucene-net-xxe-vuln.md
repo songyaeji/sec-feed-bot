@@ -1,7 +1,7 @@
 ---
 slug: lucene-net-xxe-vuln
 first_seen: 2026-07-08
-tags: [XML, XXE, .NET라이브러리]
+tags: [XML, XXE, NET라이브러리]
 cves: [CVE-2026-47898]
 ---
 

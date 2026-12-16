@@ -13,4 +13,4 @@ cves: [CVE-2026-43730]
 
 ## 관련
 
-- [[apple-platform-vulnerabilities]]
+- apple-platform-vulnerabilities

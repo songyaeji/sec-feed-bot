@@ -1,7 +1,7 @@
 ---
 slug: opcenter-x-jwt-validation
 first_seen: 2026-07-14
-tags: [제로데이, JWT, 인증우회, CVSS 10.0]
+tags: [제로데이, JWT, 인증우회, CVSS10_0]
 cves: [CVE-2026-56451]
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: apache-cxf-xxe
 first_seen: 2026-06-12
-tags: [Apache CXF, XML, XXE, 웹서비스]
+tags: [ApacheCXF, XML, XXE, 웹서비스]
 cves: [CVE-2026-49875]
 ---
 

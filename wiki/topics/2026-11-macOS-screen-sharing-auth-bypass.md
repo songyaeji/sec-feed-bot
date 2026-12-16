@@ -1,5 +1,5 @@
 ---
-slug: macOS-screen-sharing-auth-bypass
+slug: macos-screen-sharing-auth-bypass
 first_seen: 2026-08-18
 tags: [macOS, 원격접속, 인증우회, 네트워크공격]
 cves: [CVE-2026-65400]

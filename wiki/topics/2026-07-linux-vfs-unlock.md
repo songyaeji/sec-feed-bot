@@ -1,7 +1,7 @@
 ---
 slug: linux-vfs-unlock
 first_seen: 2026-07-07
-tags: [Linux kernel, VFS, NFS, locking]
+tags: [Linuxkernel, VFS, NFS, locking]
 cves: [CVE-2026-53244]
 ---
 

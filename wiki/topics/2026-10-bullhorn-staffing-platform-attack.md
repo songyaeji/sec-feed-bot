@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[saas-supply-chain-security]]
+saas-supply-chain-security

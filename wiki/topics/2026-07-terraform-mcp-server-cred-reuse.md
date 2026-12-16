@@ -13,4 +13,4 @@ cves: [CVE-2026-16498]
 
 ## 관련
 
-- [[mcp-protocol-security]]
+- mcp-protocol-security

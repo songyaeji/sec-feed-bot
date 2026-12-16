@@ -1,7 +1,7 @@
 ---
 slug: deepseek-harness-rce
 first_seen: 2026-10-16
-tags: [code execution, untrusted path, RCE]
+tags: [codeexecution, untrustedpath, RCE]
 cves: [CVE-2026-95182]
 ---
 

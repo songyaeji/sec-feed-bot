@@ -1,7 +1,7 @@
 ---
 slug: linux-mailbox-channel-free
 first_seen: 2026-07-08
-tags: [Linux kernel, 메일박스 드라이버, 이중 해제]
+tags: [Linuxkernel, 메일박스드라이버, 이중해제]
 cves: [CVE-2026-53294]
 ---
 

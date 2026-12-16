@@ -13,4 +13,4 @@ Cisco Unified Communications Manager(Unified CM)와 Session Management Edition(U
 
 ## 관련
 
-[[cisco-vulnerabilities]]
+cisco-vulnerabilities

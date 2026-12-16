@@ -1,7 +1,7 @@
 ---
 slug: arc-informatique-pcvue-rce
 first_seen: 2020-10-12
-tags: [ARC Informatique, PcVue, 역직렬화, RCE, 원격관리도구]
+tags: [ARCInformatique, PcVue, 역직렬화, RCE, 원격관리도구]
 cves: [CVE-2020-26867]
 ---
 

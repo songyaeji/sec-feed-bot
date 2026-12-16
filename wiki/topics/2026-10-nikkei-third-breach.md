@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[japan-data-breaches]]
+japan-data-breaches

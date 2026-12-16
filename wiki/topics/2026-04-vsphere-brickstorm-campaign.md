@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[vmware-vsphere-security]]
-- [[hypervisor-attacks]]
+- vmware-vsphere-security
+- hypervisor-attacks

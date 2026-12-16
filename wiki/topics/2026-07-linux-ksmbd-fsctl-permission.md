@@ -1,7 +1,7 @@
 ---
 slug: linux-ksmbd-fsctl-permission
 first_seen: 2026-07-07
-tags: [Linux kernel, privilege escalation, file server]
+tags: [Linuxkernel, privilegeescalation, fileserver]
 cves: [CVE-2026-52944]
 ---
 

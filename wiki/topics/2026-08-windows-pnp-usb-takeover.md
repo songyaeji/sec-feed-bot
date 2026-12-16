@@ -1,7 +1,7 @@
 ---
 slug: windows-pnp-usb-takeover
 first_seen: 2026-08-11
-tags: [Windows, 취약점, 권한상향, RCE, USB, Plug and Play]
+tags: [Windows, 취약점, 권한상향, RCE, USB, PlugandPlay]
 cves: []
 ---
 

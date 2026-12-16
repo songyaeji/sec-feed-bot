@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-- [[shadow-banking-hacking-incidents]] (동구권 금융권 표적화)
+- shadow-banking-hacking-incidents (동구권 금융권 표적화)

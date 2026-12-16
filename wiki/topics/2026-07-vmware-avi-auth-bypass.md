@@ -14,4 +14,4 @@ VMware Avi 로드밸런서의 제어 평면(Control Plane)에서 인증 메커�
 
 ## 관련
 
-[[vmware-infrastructure-security]]
+vmware-infrastructure-security

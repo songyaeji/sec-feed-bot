@@ -1,7 +1,7 @@
 ---
 slug: linux-mtk-eth-uaf
 first_seen: 2026-07-07
-tags: [Linux kernel, use-after-free, network driver, RCE]
+tags: [Linuxkernel, use-after-free, networkdriver, RCE]
 cves: [CVE-2026-53247]
 ---
 

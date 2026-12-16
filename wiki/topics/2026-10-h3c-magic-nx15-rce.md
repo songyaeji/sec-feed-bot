@@ -14,4 +14,4 @@ cves: [CVE-2026-112370, CVE-2026-112371]
 
 ## 관련
 
-[[network-device-vulnerabilities]]
+network-device-vulnerabilities

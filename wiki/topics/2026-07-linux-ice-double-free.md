@@ -1,7 +1,7 @@
 ---
 slug: linux-ice-double-free
 first_seen: 2026-07-08
-tags: [Linux, 드라이버, 메모리 안전]
+tags: [Linux, 드라이버, 메모리안전]
 cves: [CVE-2026-53009]
 ---
 

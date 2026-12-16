@@ -1,7 +1,7 @@
 ---
 slug: siemens-desigo-cc-code-injection
 first_seen: 2026-09-22
-tags: [OT시스템, 빌딩자동화, 코드인젝션, 클라이언트위협, CVSS8.2]
+tags: [OT시스템, 빌딩자동화, 코드인젝션, 클라이언트위협, CVSS8_2]
 cves:
   - CVE-2026-34223
 ---

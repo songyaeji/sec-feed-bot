@@ -1,7 +1,7 @@
 ---
 slug: oracle-ebusiness-zero-day-campaign
 first_seen: 2025-10-09
-tags: [제로데이, ERP 침해, 기금 탈취 캠페인]
+tags: [제로데이, ERP침해, 기금탈취캠페인]
 cves: [CVE-2025-61882, CVE-2025-61884]
 ---
 

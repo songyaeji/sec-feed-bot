@@ -1,7 +1,7 @@
 ---
 slug: vscode-java-javadoc-rce
 first_seen: 2026-07-08
-tags: [개발도구, 마크다운 신뢰, RCE]
+tags: [개발도구, 마크다운신뢰, RCE]
 cves: [CVE-2026-12856]
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: sap-netweaver-memory-corruption
 first_seen: 2026-07-14
-tags: [메모리손상, SAP 엔터프라이즈, 인증필요, CVSS 9.9]
+tags: [메모리손상, SAP엔터프라이즈, 인증필요, CVSS9_9]
 cves: [CVE-2026-44747]
 ---
 

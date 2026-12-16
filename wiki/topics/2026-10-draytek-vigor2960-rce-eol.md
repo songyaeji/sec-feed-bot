@@ -19,5 +19,5 @@ cves: [CVE-2026-113389, CVE-2026-113390, CVE-2026-113391, CVE-2026-129449, CVE-2
 
 ## 관련
 
-[[network-device-eol-vulnerabilities]]
-[[router-security]]
+network-device-eol-vulnerabilities
+router-security

@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-- [[kisa-pentool-axios-breach]]
+- kisa-pentool-axios-breach

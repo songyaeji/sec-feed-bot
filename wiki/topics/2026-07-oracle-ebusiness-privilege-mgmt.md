@@ -14,4 +14,4 @@ Oracle E-Business Suite의 권한 관리 취약점으로 미인증 공격자가 
 
 ## 관련
 
-[[oracle-vulnerabilities]]
+oracle-vulnerabilities

@@ -1,7 +1,7 @@
 ---
 slug: linux-alsa-hda-jackdetect
 first_seen: 2026-07-08
-tags: [Linux kernel, 오디오 드라이버, 에러 처리]
+tags: [Linuxkernel, 오디오드라이버, 에러처리]
 cves: [CVE-2026-53291]
 ---
 

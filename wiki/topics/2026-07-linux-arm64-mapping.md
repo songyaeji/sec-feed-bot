@@ -1,7 +1,7 @@
 ---
 slug: linux-arm64-mapping
 first_seen: 2026-07-08
-tags: [Linux kernel, ARM64, 메모리 매핑]
+tags: [Linuxkernel, ARM64, 메모리매핑]
 cves: [CVE-2026-53288]
 ---
 

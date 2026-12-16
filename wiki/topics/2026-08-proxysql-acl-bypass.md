@@ -1,7 +1,7 @@
 ---
 slug: proxysql-acl-bypass
 first_seen: 2026-08-10
-tags: [프로토콜우회, 데이터베이스프록시, ACL우회, CVSS10.0]
+tags: [프로토콜우회, 데이터베이스프록시, ACL우회, CVSS10_0]
 cves: [CVE-2026-48772]
 ---
 

@@ -1,5 +1,5 @@
 ---
-slug: nAble-4everable2shell-zeroday
+slug: nable-4everable2shell-zeroday
 first_seen: 2026-11-12
 tags: [제로데이, N-able, 암호화폐채굴, RCE]
 cves: []
@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-- [[2026-11-nAble-n-central-auth-bypass|N-able N-central 인증 우회 취약점]]
+- [[2026-08-n-central-auth-bypass|N-able N-central 인증 우회 취약점]]

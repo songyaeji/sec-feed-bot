@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-- [[apt28-lsb-steganography]] - APT 고급 은폐 기법
+- apt28-lsb-steganography - APT 고급 은폐 기법

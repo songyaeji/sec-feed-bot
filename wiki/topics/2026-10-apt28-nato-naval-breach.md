@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[nato-strategic-infrastructure]]
+nato-strategic-infrastructure

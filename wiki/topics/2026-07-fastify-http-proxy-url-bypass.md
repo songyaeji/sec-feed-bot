@@ -13,4 +13,4 @@ cves: [CVE-2026-16117]
 
 ## 관련
 
-[[fastify-framework-security]]
+fastify-framework-security

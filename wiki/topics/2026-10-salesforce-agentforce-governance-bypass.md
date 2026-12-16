@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[salesforce-ai-security]]
+salesforce-ai-security

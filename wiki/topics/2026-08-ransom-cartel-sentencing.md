@@ -1,7 +1,7 @@
 ---
 slug: ransom-cartel-sentencing
 first_seen: 2026-08-06
-tags: [랜섬웨어, RaaS, 사이버범죄자, 벨라루스, 미국 판결]
+tags: [랜섬웨어, RaaS, 사이버범죄자, 벨라루스, 미국판결]
 cves: []
 ---
 

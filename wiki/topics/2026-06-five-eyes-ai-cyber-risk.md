@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[ai-security-testing-evasion]]
+ai-security-testing-evasion

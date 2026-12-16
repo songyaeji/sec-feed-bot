@@ -13,5 +13,5 @@ cves: [CVE-2026-41050]
 
 ## 관련
 
-[[gitops-security]]
-[[kubernetes-rbac-flaws]]
+gitops-security
+kubernetes-rbac-flaws

@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-[[crypto-exchange-breach]]
-[[infrastructure-compromise]]
+crypto-exchange-breach
+infrastructure-compromise

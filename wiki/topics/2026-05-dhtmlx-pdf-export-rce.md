@@ -1,7 +1,7 @@
 ---
 slug: dhtmlx-pdf-export-rce
 first_seen: 2026-05-15
-tags: [DHTMLX, RCE, PDFExport, Node.js]
+tags: [DHTMLX, RCE, PDFExport, Nodejs]
 cves: [CVE-2026-41553]
 ---
 

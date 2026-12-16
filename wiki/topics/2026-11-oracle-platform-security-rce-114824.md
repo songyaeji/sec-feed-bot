@@ -1,5 +1,5 @@
 ---
-slug: oracle-platform-security-rce
+slug: oracle-platform-security-rce-114824
 first_seen: 2026-11-17
 tags: [RCE, 오라클, 의존성보안]
 cves: [CVE-2026-114824]
@@ -13,4 +13,4 @@ cves: [CVE-2026-114824]
 
 ## 관련
 
-- [[oracle-november-2026-critical-patch]]
+- oracle-november-2026-critical-patch

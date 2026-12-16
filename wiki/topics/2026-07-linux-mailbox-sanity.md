@@ -1,7 +1,7 @@
 ---
 slug: linux-mailbox-sanity
 first_seen: 2026-07-08
-tags: [Linux kernel, 메일박스 드라이버, 입력 검증]
+tags: [Linuxkernel, 메일박스드라이버, 입력검증]
 cves: [CVE-2026-53295]
 ---
 

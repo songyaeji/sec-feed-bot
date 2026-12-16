@@ -13,4 +13,4 @@ Bing 검색 광고를 통해 가짜 Claude 데스크톱 앱 설치 프로그램�
 
 ## 관련
 
-- [[malware-distribution-campaigns]]
+- malware-distribution-campaigns

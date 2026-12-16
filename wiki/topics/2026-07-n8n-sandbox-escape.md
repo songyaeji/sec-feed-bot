@@ -13,5 +13,5 @@ cves: [CVE-2026-27577]
 
 ## 관련
 
-- [[n8n-vulnerabilities]]
-- [[sandbox-escapes]]
+- n8n-vulnerabilities
+- sandbox-escapes

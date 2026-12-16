@@ -13,4 +13,4 @@ cves: [CVE-2026-15014]
 
 ## 관련
 
-- [[wordpress-authentication-vulnerabilities]]
+- wordpress-authentication-vulnerabilities

@@ -1,7 +1,7 @@
 ---
 slug: entra-device-registration-auth-bypass
 first_seen: 2026-11-06
-tags: [Entra ID, 클라우드보안, 인증우회, CVE-2026-109469]
+tags: [EntraID, 클라우드보안, 인증우회, CVE-2026-109469]
 cves: [CVE-2026-109469]
 ---
 

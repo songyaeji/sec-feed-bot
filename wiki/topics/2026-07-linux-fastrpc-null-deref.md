@@ -1,7 +1,7 @@
 ---
 slug: linux-fastrpc-null-deref
 first_seen: 2026-07-07
-tags: [Linux kernel, NULL pointer dereference]
+tags: [Linuxkernel, NULLpointerdereference]
 cves: [CVE-2026-53158]
 ---
 

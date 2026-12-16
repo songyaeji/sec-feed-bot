@@ -1,7 +1,7 @@
 ---
 slug: sonicwall-sma1000-vulnerabilities
 first_seen: 2026-07-14
-tags: [CISA KEV, SonicWall, 원격접근, 보안 어플라이언스]
+tags: [CISAKEV, SonicWall, 원격접근, 보안어플라이언스]
 cves: [CVE-2026-15409, CVE-2026-15410]
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: rdc-use-after-free-rce
 first_seen: 2026-06-09
-tags: [RCE, Windows, Remote Desktop, Network]
+tags: [RCE, Windows, RemoteDesktop, Network]
 cves: [CVE-2026-47653]
 ---
 

@@ -15,4 +15,4 @@ cves: []
 
 ## 관련
 
-[[midnight-privacy-blockchain]]
+midnight-privacy-blockchain

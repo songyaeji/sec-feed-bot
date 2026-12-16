@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-10-17 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=208916) — 에베레스트, 태광네트웍정보 263GB 탈취 다크웹 유출, 75개 기관·기업 관련 자료 노출 확인
+- 2026-10-26 [dailysecu.com](https://www.dailysecu.com/news/articleView.html?idxno=209013) — 태광네트웍정보 에베레스트 랜섬웨어 공격 확인
 
 ## 관련
 

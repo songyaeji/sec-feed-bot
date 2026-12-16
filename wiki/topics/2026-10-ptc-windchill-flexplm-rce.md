@@ -13,4 +13,4 @@ PTC의 엔지니어링 데이터 관리 플랫폼인 **Windchill**과 **FlexPLM*
 
 ## 관련
 
-[[supply-chain-attacks]]
+supply-chain-attacks

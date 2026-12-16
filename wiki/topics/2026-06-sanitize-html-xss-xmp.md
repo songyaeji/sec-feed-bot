@@ -1,7 +1,7 @@
 ---
 slug: sanitize-html-xss-xmp
 first_seen: 2026-06-12
-tags: [sanitize-html, XSS, HTML, Node.js]
+tags: [sanitize-html, XSS, HTML, Nodejs]
 cves: [CVE-2026-44990]
 ---
 

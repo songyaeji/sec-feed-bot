@@ -1,7 +1,7 @@
 ---
 slug: linux-hugetlb-reservation
 first_seen: 2026-07-07
-tags: [Linux kernel, memory management]
+tags: [Linuxkernel, memorymanagement]
 cves: [CVE-2026-53154]
 ---
 

@@ -13,4 +13,4 @@ OpenPLC_v3의 getData() 함수에서 경계 검사 없이 데이터를 버퍼에
 
 ## 관련
 
-[[ics-ot-vulnerabilities]]
+ics-ot-vulnerabilities

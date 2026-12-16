@@ -1,7 +1,7 @@
 ---
 slug: geoserver-sqli-rce-zerodday
 first_seen: 2026-08-15
-tags: [제로데이, SQL injection, RCE]
+tags: [제로데이, SQLinjection, RCE]
 cves: []
 ---
 

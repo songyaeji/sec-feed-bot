@@ -1,7 +1,7 @@
 ---
 slug: linux-amd-display-phantom
 first_seen: 2026-07-08
-tags: [Linux kernel, 디스플레이 드라이버, 부동소수점 상태]
+tags: [Linuxkernel, 디스플레이드라이버, 부동소수점상태]
 cves: [CVE-2026-53285]
 ---
 

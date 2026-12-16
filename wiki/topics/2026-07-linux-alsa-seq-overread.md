@@ -1,7 +1,7 @@
 ---
 slug: linux-alsa-seq-overread
 first_seen: 2026-07-07
-tags: [Linux kernel, audio subsystem, stack buffer]
+tags: [Linuxkernel, audiosubsystem, stackbuffer]
 cves: [CVE-2026-53241]
 ---
 

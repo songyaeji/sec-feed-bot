@@ -1,7 +1,7 @@
 ---
 slug: linux-airoha-tx-init
 first_seen: 2026-07-08
-tags: [Linux kernel, 네트워크 드라이버, 초기화 순서]
+tags: [Linuxkernel, 네트워크드라이버, 초기화순서]
 cves: [CVE-2026-53299]
 ---
 

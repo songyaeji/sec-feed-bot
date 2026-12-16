@@ -1,7 +1,7 @@
 ---
 slug: lantronix-eds5000-code-injection
 first_seen: 2026-06-23
-tags: [ICS, Network Device, RCE]
+tags: [ICS, NetworkDevice, RCE]
 cves: [CVE-2025-67038]
 ---
 
@@ -13,4 +13,4 @@ Lantronix의 산업용 네트워크 기기 **EDS5000**에서 username 매개변�
 
 ## 관련
 
-[[ics-vulnerabilities]]
+ics-vulnerabilities

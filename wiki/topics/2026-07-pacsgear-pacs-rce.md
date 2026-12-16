@@ -1,7 +1,7 @@
 ---
 slug: pacsgear-pacs-rce
 first_seen: 2026-07-01
-tags: [RCE, 의료기기, DICOM, .NET원격처리, 무인증]
+tags: [RCE, 의료기기, DICOM, NET원격처리, 무인증]
 cves: [CVE-2026-58126]
 ---
 

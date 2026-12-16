@@ -1,7 +1,7 @@
 ---
 slug: ai-research-institute-security
 first_seen: 2026-07-19
-tags: [AI 정책, 국내 보안 규제, 데이터 보호]
+tags: [AI정책, 국내보안규제, 데이터보호]
 cves: []
 ---
 

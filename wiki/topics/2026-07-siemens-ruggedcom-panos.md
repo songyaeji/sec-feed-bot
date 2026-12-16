@@ -1,7 +1,7 @@
 ---
 slug: siemens-ruggedcom-panos
 first_seen: 2026-07-21
-tags: [산업제어, Siemens, Palo Alto, XSS, 명령인젝션]
+tags: [산업제어, Siemens, PaloAlto, XSS, 명령인젝션]
 cves: [CVE-2026-0266]
 ---
 

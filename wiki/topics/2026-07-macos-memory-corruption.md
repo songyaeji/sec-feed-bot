@@ -13,4 +13,4 @@ cves: [CVE-2026-64697]
 
 ## 관련
 
-- [[apple-platform-vulnerabilities]]
+- apple-platform-vulnerabilities

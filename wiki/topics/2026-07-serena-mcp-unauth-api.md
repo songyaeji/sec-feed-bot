@@ -1,7 +1,7 @@
 ---
 slug: serena-mcp-unauth-api
 first_seen: 2026-07-07
-tags: [code editing tool, unauthenticated API, Flask]
+tags: [codeeditingtool, unauthenticatedAPI, Flask]
 cves: [CVE-2026-49471]
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: perl-dbi-sql-preparse
 first_seen: 2026-07-08
-tags: [Perl, 데이터베이스, SQL preparse]
+tags: [Perl, 데이터베이스, SQLpreparse]
 cves: [CVE-2026-14739, CVE-2026-14740]
 ---
 

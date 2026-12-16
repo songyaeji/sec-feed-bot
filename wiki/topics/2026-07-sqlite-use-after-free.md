@@ -13,4 +13,4 @@ cves: [CVE-2026-51302]
 
 ## 관련
 
-- [[sqlite-vulnerabilities]]
+- sqlite-vulnerabilities

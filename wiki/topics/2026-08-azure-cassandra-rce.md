@@ -1,7 +1,7 @@
 ---
 slug: azure-cassandra-rce
 first_seen: 2026-08-20
-tags: [Azure, Cassandra, RCE, argument injection]
+tags: [Azure, Cassandra, RCE, argumentinjection]
 cves: [CVE-2026-65770]
 ---
 

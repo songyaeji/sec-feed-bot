@@ -1,7 +1,7 @@
 ---
 slug: apache-thrift-oob-read
 first_seen: 2026-04-28
-tags: [Apache Thrift, RPC, 범위초과, 메모리]
+tags: [ApacheThrift, RPC, 범위초과, 메모리]
 cves: [CVE-2026-41604]
 ---
 

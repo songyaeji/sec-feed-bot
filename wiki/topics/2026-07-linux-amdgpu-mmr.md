@@ -1,7 +1,7 @@
 ---
 slug: linux-amdgpu-mmr
 first_seen: 2026-07-08
-tags: [Linux kernel, 그래픽 드라이버, 동시성]
+tags: [Linuxkernel, 그래픽드라이버, 동시성]
 cves: [CVE-2026-53293]
 ---
 

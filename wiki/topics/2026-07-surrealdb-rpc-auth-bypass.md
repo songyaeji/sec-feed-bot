@@ -13,4 +13,4 @@ SurrealDB 1.5.5 (2.0.0-beta.3) 이전 버전의 RPC API signin/signup 메서드�
 
 ## 관련
 
-[[surrealdb-security]]
+surrealdb-security

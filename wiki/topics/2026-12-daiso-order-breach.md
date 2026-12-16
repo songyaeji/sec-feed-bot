@@ -1,7 +1,7 @@
 ---
 slug: daiso-order-breach
 first_seen: 2026-11-30
-tags: [개인정보유출사고, 소매·유통, 주문정보, 266만건]
+tags: [개인정보유출사고, 소매-유통, 주문정보, 266만건]
 cves: []
 ---
 

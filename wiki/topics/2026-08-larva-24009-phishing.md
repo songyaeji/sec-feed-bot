@@ -14,4 +14,4 @@ cves: []
 
 ## 관련
 
-[[larva-mssql-gotohttttp-sofether-vpn]] — Larva-26009 MS-SQL 서버 공격
+larva-mssql-gotohttttp-sofether-vpn — Larva-26009 MS-SQL 서버 공격

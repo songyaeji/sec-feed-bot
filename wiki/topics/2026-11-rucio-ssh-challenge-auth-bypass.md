@@ -13,4 +13,4 @@ cves: [CVE-2026-100397]
 
 ## 관련
 
-- [[api-security-vulnerabilities]]
+- api-security-vulnerabilities

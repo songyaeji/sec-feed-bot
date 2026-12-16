@@ -1,7 +1,7 @@
 ---
 slug: vm2-sandbox-breakout
 first_seen: 2026-05-04
-tags: [VM2, 샌드박스, RCE, Node.js]
+tags: [VM2, 샌드박스, RCE, Nodejs]
 cves: [CVE-2026-24781, CVE-2026-43997, CVE-2026-44005, CVE-2026-44006, CVE-2026-43999, CVE-2026-47131, CVE-2026-47137, CVE-2026-47140, CVE-2026-47208, CVE-2026-47686]
 ---
 

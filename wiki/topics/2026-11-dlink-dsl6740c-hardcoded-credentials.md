@@ -13,5 +13,5 @@ cves: [CVE-2026-129444]
 
 ## 관련
 
-[[network-device-vulnerabilities]]
-[[dlink-router-security]]
+network-device-vulnerabilities
+dlink-router-security

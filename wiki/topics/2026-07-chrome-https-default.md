@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[device-bound-cookies]]
+device-bound-cookies

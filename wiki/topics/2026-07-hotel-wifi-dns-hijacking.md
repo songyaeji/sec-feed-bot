@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[wifi-security]]
-- [[phishing-campaigns]]
+- wifi-security
+- phishing-campaigns

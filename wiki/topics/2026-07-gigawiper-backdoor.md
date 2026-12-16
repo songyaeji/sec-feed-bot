@@ -13,5 +13,5 @@ cves: []
 
 ## 관련
 
-- [[destructive-malware]]
-- [[backdoor-campaigns]]
+- destructive-malware
+- backdoor-campaigns

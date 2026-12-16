@@ -13,4 +13,4 @@ cves: [CVE-2026-85083]
 
 ## 관련
 
-[[carecam-security]]
+carecam-security

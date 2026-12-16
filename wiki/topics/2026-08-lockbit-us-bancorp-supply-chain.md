@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-[[lockbit-ransomware-campaign]]
+lockbit-ransomware-campaign

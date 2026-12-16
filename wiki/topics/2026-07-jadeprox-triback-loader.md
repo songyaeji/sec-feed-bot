@@ -13,4 +13,4 @@ cves: []
 
 ## 관련
 
-- [[apt-campaigns]]
+- apt-campaigns

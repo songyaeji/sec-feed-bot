@@ -13,5 +13,5 @@ cves: [CVE-2026-125769]
 
 ## 관련
 
-[[wordpress-plugin-vulnerabilities]]
-[[privilege-escalation-exploits]]
+wordpress-plugin-vulnerabilities
+privilege-escalation-exploits

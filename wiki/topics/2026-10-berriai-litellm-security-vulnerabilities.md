@@ -14,4 +14,4 @@ BerriAI LiteLLM은 다양한 LLM API 통합 프록시 서비스다. 저권한 �
 
 ## 관련
 
-[[ai-security-threats]]
+ai-security-threats

@@ -1,7 +1,7 @@
 ---
 slug: broadcom-vmware-esx-insufficient-logging
 first_seen: 2026-10-28
-tags: [Broadcom, VMware ESX, 감시기능, 로깅]
+tags: [Broadcom, VMwareESX, 감시기능, 로깅]
 cves: [CVE-2026-41709]
 ---
 

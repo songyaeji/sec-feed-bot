@@ -15,4 +15,4 @@ cves: []
 
 ## 관련
 
-- [[mirage-kitten]]
+- mirage-kitten

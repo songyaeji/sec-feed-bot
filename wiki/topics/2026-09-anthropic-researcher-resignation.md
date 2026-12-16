@@ -1,7 +1,7 @@
 ---
 slug: anthropic-researcher-resignation
 first_seen: 2026-09-11
-tags: [AI 안전, Anthropic, 인력]
+tags: [AI안전, Anthropic, 인력]
 cves: []
 ---
 

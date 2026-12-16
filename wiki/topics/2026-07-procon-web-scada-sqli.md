@@ -13,4 +13,4 @@ cves: [CVE-2026-16462]
 
 ## 관련
 
-- [[scada-sql-injection]]
+- scada-sql-injection

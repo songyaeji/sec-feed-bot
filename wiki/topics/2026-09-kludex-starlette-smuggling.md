@@ -1,7 +1,7 @@
 ---
 slug: kludex-starlette-smuggling
 first_seen: 2026-09-02
-tags: [CISA KEV, Starlette, 웹프레임워크, 인증우회]
+tags: [CISAKEV, Starlette, 웹프레임워크, 인증우회]
 cves: [CVE-2026-48710]
 ---
 

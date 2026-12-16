@@ -1,7 +1,7 @@
 ---
 slug: linux-ipv4-ssrr
 first_seen: 2026-07-07
-tags: [Linux kernel, IPv4, IP options, privilege escalation]
+tags: [Linuxkernel, IPv4, IPoptions, privilegeescalation]
 cves: [CVE-2026-53249]
 ---
 
