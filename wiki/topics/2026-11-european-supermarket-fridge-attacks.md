@@ -18,5 +18,6 @@ cves: []
 - 2026-11-11 [과기정통부](https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187953) — 과기정통부, 유럽 냉장·냉동설비 제어시스템 해킹 사고를 계기로 국내 사물인터넷 제품 보안관리 중요성 강조
 - 2026-11-11 [과기정통부](https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187954) — 과기정통부, 유럽 저온 유통 체계 해킹사고에 따른 국내 실태 점검 및 긴급조치 권고
 - 2026-11-17 [Security Affairs](https://securityaffairs.com/203324/security/fridge-controller-attacks-researchers-find-six-zero-days-in-an-hour.html) — Midnight Blue 연구자 Danfoss AK-SM800A·Copeland 냉동고 컨트롤러 1시간 내 6개 미패치 제로데이 발견, 대수억 유로 식품 손실
+- 2026-12-14 [The Record](https://therecord.media/iran-cyberattacks-france-eu) — EU가 이란군 사이버부대와 3명 장교에 제재 조치, 프랑스 슈퍼마켓 700개 냉동고 공격 귀속
 
 ## 관련

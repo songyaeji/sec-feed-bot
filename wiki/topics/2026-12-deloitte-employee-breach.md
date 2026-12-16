@@ -1,0 +1,14 @@
+---
+slug: deloitte-employee-breach
+first_seen: 2026-12-14
+tags: [개인정보유출, 대형컨설팅사, 직원정보, 국제사고]
+cves: []
+---
+
+글로벌 컨설팅 거대 기업 **Deloitte**가 직원 급여·개인정보 유출 사건을 공식 공시했다. 9월 무단 접근으로 직원의 계좌번호, 주민등록번호 등 금융 민감정보가 외부 노출됐다.
+
+## 타임라인
+
+- 2026-12-14 [BleepingComputer](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/) — Deloitte 9월 침해 사건 공식 공표, 직원 급여 기록 및 개인정보 유출
+
+## 관련

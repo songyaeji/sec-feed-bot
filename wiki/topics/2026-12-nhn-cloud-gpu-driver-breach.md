@@ -11,6 +11,7 @@ NHN클라우드 광주 데이터센터가 NVIDIA GPU 드라이버 취약점을 �
 
 - 2026-12-07 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210050) — NHN클라우드 광주 데이터센터 GPU 드라이버 취약점 악용 침해, KISA 엔비디아 GPU 드라이버 보안 취약점 3건 업데이트 권고
 - 2026-12-11 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210161) — 숭실대 31,718명 학생·교직원·졸업생 개인정보 유출, 추가 피해 조사 중
+- 2026-12-14 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=147991) — NHN클라우드 침해 도미노 확산, 기아샵·SK텔레콤 등 협력사 추가 피해 확인, NHN페이코 570만여명 개인정보 유출
 
 ## 관련
 

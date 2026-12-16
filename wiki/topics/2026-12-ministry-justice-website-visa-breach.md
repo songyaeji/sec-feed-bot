@@ -1,0 +1,14 @@
+---
+slug: ministry-justice-website-visa-breach
+first_seen: 2026-12-14
+tags: [한국사고, 정부기관, 개인정보유출, 외국인, 비자]
+cves: []
+---
+
+**법무부** 홈페이지에서 외국인 여행허가(단기방문) 신청자의 개인정보가 해킹으로 유출되었다. 약 1만2천 명의 신청 정보가 외부에 노출된 것으로 확인됐다.
+
+## 타임라인
+
+- 2026-12-14 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YWE5QaGt0Zm5PRGhNUTZ1VG9nZ0JJbjMzQnVhRmgxTVl1a2Q0c3liMzBuWXRRZWZHLUJmRTUtUzFDaWZleXloWVNCbHdIUDM0QVZEY2x1WFQ5SzQyZ2g4Slln?oc=5) — 법무부 홈페이지 해킹, 외국인 여행허가 신청자 1만2천 명 개인정보 유출
+
+## 관련

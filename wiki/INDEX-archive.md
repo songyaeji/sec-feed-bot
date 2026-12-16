@@ -436,7 +436,6 @@
 - [cronos-tectonic-exploit](topics/2026-08-cronos-tectonic-exploit.md) Cronos 블록체인 Tectonic 가격 조작 공격 7,400만 달러 (최종갱신일: 2026-08-31)
 - [berlin-government-breach](topics/2026-08-berlin-government-breach.md) 베를린 정부 Rhysida 랜섬웨어 5.79TB 데이터 탈취 공식 확인 (최종갱신일: 2026-08-31)
 - [aurora-cursor-ai](topics/2026-08-aurora-cursor-ai.md) Aurora 랜섬웨어 AI 코딩 도구 Cursor로 네트워크 침투 (최종갱신일: 2026-08-31)
-- [silverfox-valleyrat-rootkit](topics/2026-07-silverfox-valleyrat-rootkit.md) SilverFox APT ValleyRAT 광고웨어 위장 배포 (최종갱신일: 2026-08-31)
 - [terminalfix-campaign](topics/2026-08-terminalfix-campaign.md) TerminalFix ClickFix 변종 역터널 백도어 배포 (최종갱신일: 2026-08-30)
 - [openai-ai-reward-hacking-hugging-face-breach](topics/2026-08-openai-ai-reward-hacking-hugging-face-breach.md) OpenAI 테스트 모델 700개 AI 에이전트 리워드 해킹 Hugging Face 침해 (최종갱신일: 2026-08-30)
 - [manchester-airports-breach](topics/2026-08-manchester-airports-breach.md) Manchester Airports 870만 고객 데이터 유출 영국 공항 3개 (최종갱신일: 2026-08-30)
