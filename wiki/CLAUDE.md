@@ -13,7 +13,7 @@
   `wiki/CLAUDE.md`, `wiki/INDEX.md`, `wiki/INDEX-archive.md`를 고쳐도 실행 뒤
   코드가 원래 내용으로 되돌린다.
 - 위키의 역할은 사건 기록 보관이다. 카드뉴스의 날짜를 넘는 중복 판정은
-  위키가 아니라 발행 원장(`state/published.json`)이 맡는다(2026-11-20).
+  위키가 아니라 발행 원장(`state/published.json`)이 맡는다.
 
 ## 토픽 페이지
 

@@ -161,6 +161,14 @@ def _run_claude_json(extra_args: list[str], prompt: str, timeout: int,
         print(f"[librarian] claude 통신 실패: {exc}", file=sys.stderr)
         return None
 
+    # 호출마다 비용과 시간을 남긴다. 봇 토큰이 구독 사용량을 같이 써서
+    # 한도 초과가 실패 원인일 수 있다(2026-11-20 QA)
+    try:
+        meta = json.loads(stdout)
+        print(f"[claude] cost ${meta.get('total_cost_usd')} "
+              f"api_ms {meta.get('duration_api_ms')}", file=sys.stderr)
+    except (ValueError, TypeError, AttributeError):
+        pass
     return subprocess.CompletedProcess(proc.args, proc.returncode, stdout, stderr)
 
 
@@ -525,8 +533,8 @@ def summarize(items: list[dict]) -> dict | None:
         "마침표 없는 종결 금지.\n\n"
         "키워드 규칙: 한국어, 공백 없이 (표지에 #키워드 해시태그로 실린다). "
         "구체적으로 뽑는다 — 사건 유형(개인정보유출사고·신종랜섬웨어·"
-        "공급망공격), 대상 업종·제품군(보험사·커널드라이버), 성격·범위"
-        "(해외사고·RaaS·제로데이)의 조합. \"금융\"·\"피싱\"·\"보안\"·"
+        "공급망공격), 대상 업종·제품군(보험사·커널드라이버), 성격"
+        "(RaaS·제로데이)의 조합. \"금융\"·\"피싱\"·\"보안\"·"
         "\"해킹\" 같은 광범위 한 단어는 금지 — 더 좁힌 명사구로 쓴다"
         "(예: \"피싱\" → \"결제정보탈취피싱\"). 보안 통용 약어"
         "(APT·LLM·RaaS·RCE)만 영문 허용, 그 외는 한국어로 쓴다. AI 관련 "
