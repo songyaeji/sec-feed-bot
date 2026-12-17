@@ -2,6 +2,7 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [seoul-ttareungyi-personal-data-breach](topics/2026-10-seoul-ttareungyi-personal-data-breach.md) 따릉이 462만 명 개인정보 유출 보상 부실 국정감사 지적 (최종갱신일: 2026-10-18)
 - [uat-11985-taiwan-aithm](topics/2026-10-uat-11985-taiwan-aithm.md) UAT-11985 대만 연구기관 Google AitM 피싱 캠페인 자격증명 탈취 (최종갱신일: 2026-10-16)
 - [the-grid-code-injection](topics/2026-10-the-grid-code-injection.md) The Grid WordPress 플러그인 명령 인젝션 CVSS 10.0 (최종갱신일: 2026-10-16)
 - [sookyeongja-media-email-breach](topics/2026-10-sookyeongja-media-email-breach.md) 시청자미디어센터 메일 오발송 개인정보·내부자료 유출 (최종갱신일: 2026-10-16)
@@ -845,7 +846,6 @@
 - [cisco-fmc-hardcoded-password](topics/2026-07-cisco-fmc-hardcoded-password.md) Cisco FMC 하드코드 패스워드 미인증 로그인 (최종갱신일: 2026-07-29)
 - [cisa-sbom-2026-minimum-elements](topics/2026-07-cisa-sbom-2026-minimum-elements.md) CISA 소프트웨어 부품목록(SBOM) 2026 최소 요소 기준 발표 (최종갱신일: 2026-07-29)
 - [broadcom-vmware-esxi-vm-escape](topics/2026-07-broadcom-vmware-esxi-vm-escape.md) Broadcom VMware 3가지 중대 취약점 인증우회·VM escape·RCE (최종갱신일: 2026-07-29)
-- [apache-traffic-server-multi-vulns](topics/2026-07-apache-traffic-server-multi-vulns.md) Apache Traffic Server 4개 중대 취약점 CVSS 10.0 (최종갱신일: 2026-07-29)
 - [wordpress-sms-alert-auth-bypass](topics/2026-07-wordpress-sms-alert-auth-bypass.md) WordPress SMS Alert 플러그인 미인증 인증 우회 계정 탈취 CVSS 9.8 (최종갱신일: 2026-07-28)
 - [vbulletin-pre-auth-rce](topics/2026-07-vbulletin-pre-auth-rce.md) vBulletin 포럼 미인증 RCE 공개 exploit 공시 (최종갱신일: 2026-07-28)
 - [terraform-mcp-server-cred-reuse](topics/2026-07-terraform-mcp-server-cred-reuse.md) terraform-mcp-server 스트림 HTTP 모드 크로스 테넌트 자격증명 재사용 CVSS 10.0 (최종갱신일: 2026-07-28)

@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-04 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=209967) — 11월 28일 오전 외부 연동 프로그램 접근정보 노출로 내부 시스템 비인가 접근 발생, 개인정보·계좌번호·카드번호 일부 유출
+- 2026-12-16 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210284) — 테이블오더 서비스 메뉴잇 등 효성FMS 고객사에서도 개인정보 유출, 2차 피해 확산
 
 ## 관련
