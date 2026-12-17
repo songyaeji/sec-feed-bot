@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-15 [금융감독원 보도자료](https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250503&menuNo=200218) — PG업 정산자금 보호·경영건전성 확보 위한 전자금융거래법 시행령 개정안 국무회의 의결
+- 2026-12-15 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210260) — 대형 전자금융업자 내부통제·FDS 운영 현황 공시 의무화, 자본금 요건 2배 상향, 2026년 12월 17일 시행
 
 ## 관련

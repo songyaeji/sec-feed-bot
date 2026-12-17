@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-15 [BleepingComputer](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/) — Barnes & Noble이 고객 개인정보 유출 사건 공시
 - 2026-12-16 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148034) — 반스앤노블 고객정보 유출, Yotpo 외부업체 해킹
 
 ## 관련

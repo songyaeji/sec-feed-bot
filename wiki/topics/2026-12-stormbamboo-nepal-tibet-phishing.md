@@ -1,7 +1,7 @@
 ---
 slug: stormbamboo-nepal-tibet-phishing
 first_seen: 2026-12-13
-tags: [피�싱캠페인, APT활동, 첩보작전, 중국연계]
+tags: [피싱캠페인, APT활동, 첩보작전, 중국연계]
 cves: []
 ---
 

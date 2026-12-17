@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-14 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YWE5QaGt0Zm5PRGhNUTZ1VG9nZ0JJbjMzQnVhRmgxTVl1a2Q0c3liMzBuWXRRZWZHLUJmRTUtUzFDaWZleXloWVNCbHdIUDM0QVZEY2x1WFQ5SzQyZ2g4Slln?oc=5) — 법무부 홈페이지 해킹, 외국인 여행허가 신청자 1만2천 명 개인정보 유출
+- 2026-12-15 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=147996) — 법무부 K-ETA, 비자포털, 하이코리아 등 하위 홈페이지 보안 취약점 악용 해킹, 외국인 1.2만 명 개인정보 유출
 
 ## 관련

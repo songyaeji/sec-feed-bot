@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-15 [금융보안원](https://news.google.com/rss/articles/CBMiakFVX3lxTE05UXF4NmtrVkg4Z0NEVGJrb3RmZHkzOVk2cE1KbElFVnltSkpqbTZJZy03ZW1WbFZybmdnYU51UlFkUDZWakNfTDJMRWVCeGlpdkpQbFh3WGlpRVNOSVp1WUp3Y2VQM0ZTMGc?oc=5) — 금융권 연쇄 해킹에 디지털금융보안국 신설 추진
 - 2026-12-15 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210257) — 금융위원회·금융감독원이 연말 조직개편을 통해 디지털금융보안국(가칭) 신설 추진, IT검사국·전자금융검사국을 디지털금융검사 1·2국으로 재편 계획
 
 ## 관련

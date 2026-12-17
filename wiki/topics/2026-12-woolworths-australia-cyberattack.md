@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-14 [Security Affairs](https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html) — Woolworths 슈퍼마켓 연쇄 사이버공격 1주일 A$180M 손실, 온라인 쇼핑·내부 시스템 마비
+- 2026-12-15 [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/) — Woolworths 공식 발표, 사이버공격으로 A$180M 판매 손실 확인
 
 ## 관련
