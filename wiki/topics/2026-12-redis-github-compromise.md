@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-16 [The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html) — Redis 엔지니어 2명 GitHub 계정 해킹, 리눅스 패키지 서명 키 타겟팅
+- 2026-12-17 [BleepingComputer](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/) — Redis 고객 데이터베이스 백업 노출, 개발·릴리스 인프라 무단 접근
 
 ## 관련

@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-17 [The Hacker News](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html) — TA393 위협 클러스터 중동 전략 부문 표적 피싱 활동 공개
+- 2026-12-18 [The Hacker News](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html) — 가짜 Atlantic Council·CBS News 사이트로 macOS·Windows 백도어 배포
 
 ## 관련

@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-12-17 [금융위원회](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yX3JaaVJVam54MDZhYkxwc0g3Y0NYYWx5Ml9pX0VzeTRDUlJHLWdYWmFRNU01YTgwbzBBQVVDRzBLWHBZZms2ODNHMlByWVF3M2FnMWI3d0xES0JHTXlQelpn?oc=5) — 우리은행 해킹 적발, 금융위 5대 금융사 소집해 보안대책 점검
+- 2026-12-18 [금융위원회](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NNllKdktGS3pfOEVSUC1EOWpVRVNKTFNpUTVKaVhNUms2aFJpOUphZ296ZGlIOVJhM0xFYU82M0FmRVo3Zi1XX25FZkxRMHpnLThUVU85ZjNvdmIwR01iRXduZDk1Q2NBYkJjcUNXa9IBc0FVX3lxTE01cUZRSXNmN0xrYVViakQyY3htTGtXVDRpMHBELW9KRFRjdVZXQ2dXY0xDWHZuYlZFaTZRN29BaUR2RHA3OGNLdW4xTWNfMDlaSDJTS213aVdKblRQaWNCNGRGM184amgxU2JsdGhBSFlvTUU?oc=5) — 보안 강화에도 뚫린 4대 은행, 금융위 5대 지주·은행 긴급 보안 점검
 
 ## 관련
 

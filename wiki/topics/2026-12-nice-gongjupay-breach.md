@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-12-12 [나이스정보통신](https://www.nice.or.kr) — AI 기반 공격으로 추정되는 비정상 접근 확인, 계정 및 접근 경로 차단
+- 2026-12-16 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210272) — 전국 7개 지자체 1만3516건 카드정보 유출 확인, 일부 카드에 CVC까지 포함
 - 2026-12-17 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210298) — 공주페이 이용자 622명 카드정보 유출 의심 보도
 
 ## 관련

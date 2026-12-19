@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-12-04 [금융보안원](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUk9ob0ZJbmpsUmtUeUdIY21WSEpKZ3plSzZyX2hCWTV4MDVTX2g4cmpsZEM1MllTeUJyMHRfc2MxZW5aM1ZhZm5UYXdnck5UazBidC1ZdUxxSW1VUy0zdTB3YnpLY0FwZ19XdFdlX0otdVNMRVJ1WU50ckp6c1ViddIBlAFBVV95cUxPX1JjMmtBWFhYN3IxR2pMUURaWmc2bEkxMllMZ1BUMnh5bUlKRkRVdUtHU3ZhTXdXNEJZT2FheE1KX1ZwU19FUVF5SzNDMWR3VWZsREJIUGNhUldGZjNSaHM4T1JLN3lhS1E4SkhPNldOU2d4ZmlOcTk5N19STThxcTBmQ3ZHYzJ0SFJJdkxoSG9JNDIz?oc=5) — 비회원사 대상 상시 보안관제 서비스 도입 검토
+- 2026-12-16 [금융보안원](https://news.google.com/rss/articles/CBMiS0FVX3lxTE83ZDRoOXEzbFhpMGpRd3NPZ2Z2VDFGSllNZkpUOVpCd0wwbFQ5Nm4ybmdFRGV4SXRpYjhpQ1BnWUwtRklpRDN1RTh3RQ?oc=5) — AI 해킹 대응으로 중소 금융사 20곳에 24시간 관제 서비스 실시
 
 ## 관련
 

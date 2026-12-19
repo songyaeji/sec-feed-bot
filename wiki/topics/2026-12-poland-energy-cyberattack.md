@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-17 [Security Affairs](https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html) — Orlen 플로츠크 정유소 사이버공격, IT 시스템 차단 및 가스 거래 중단
+- 2026-12-18 [The Record](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions) — Tauron도 데이터 침해 가능성 포함 사이버공격 조사, 폴란드 에너지 기업 연쇄 공격
 
 ## 관련

@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
-- 2026-12-16 [금융보안원](https://news.google.com/rss/articles/CBMicEFVX3lxTFBidTJ2a1luSVBwTlhKUEQ4a3MyR01GUkFleXdjN0dneDRlbGlrVWYxT3dhWk5mamtDMU5Hdm5vTGR3QmVzUjliSjdKRWFIZHVjZmhsMWdEcHdnMENodzV1N1pHUFE4ekd6Q3RRNDlVTzg?oc=5) — 금융보안원, 중소금융사 380곳 보안 지원 프로그램 발표
+- 2026-12-16 [금융보안원](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pS0h2YzBVMDRCM2RqcTJVQU5zYWFMNW82LW9QVlNDbmlRcGZCRGpCYzFDR2Vnc2ZpNTM3OTRnb3kyLXpwMWRHaGdGYXFxQm11QnFFeXYwRFRtRDRsOTRKM3RR?oc=5) — 금보원 "해킹 취약 중소금융사 보안 지원" 본격화, 업권 설명회 개최
+- 2026-12-16 [금융보안원](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWRqLXA4ekFIVFl0ZDNHNjAyZ3RsNm43azllc0w3YUpyajM0dWVNR1Ixem11LVk2M0ZIUnJOMzYtNC02Y3FqYzhPdy1hbk11d1AxRFRHdTlQN2xCbENVTllmOUIxem5NZ3pKS0FhaF8xcGkwZC1LSjBWOExldjFmdw?oc=5) — 금융보안원, 중소금융사 380곳 보안지원 프로그램 추진, 24시간 보안관제도 제공
 
 ## 관련
