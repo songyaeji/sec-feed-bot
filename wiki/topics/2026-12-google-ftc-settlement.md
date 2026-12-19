@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-17 [The Hacker News](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html) — 구글, $1억 과징금, Gemini 아동 개인정보 보호 위반으로 FTC 합의
+- 2026-12-20 [Security Affairs](https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html) — Google, Gemini 아동 개인정보 위반으로 10억 달러 벌금
 
 ## 관련

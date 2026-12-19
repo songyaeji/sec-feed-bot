@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-19 [Security Affairs](https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html) — Russian hacker sentenced to 100 months for attacks on energy infrastructure
 - 2026-12-18 [The Record](https://therecord.media/russian-hacker-artem-revenskii-sentenced) — 러시아 국적 해커 Artem Revenskii 100개월 징역 선고, 미국·유럽 에너지·호텔 공격 혐의
 
 ## 관련

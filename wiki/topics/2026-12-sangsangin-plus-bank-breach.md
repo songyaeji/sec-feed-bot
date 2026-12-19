@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-18 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210349) — 상상인플러스저축은행 추가 조사에서 고객 통장비밀번호 유출 발견
 - 2026-12-16 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148100) — 상상인플러스저축은행 개인신용정보 유출, 계좌번호·통장비밀번호 포함
 
 ## 관련

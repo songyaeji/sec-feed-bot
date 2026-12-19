@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-08 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210058) — 계정 인증·접근통제 취약점 악용으로 6,694명 금융정보 유출
+- 2026-12-20 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210352) — 에듀클릭 개인정보 유출, 페이소프트 사건 연쇄 영향
 
 ## 관련

@@ -27,6 +27,7 @@ cves: []
 - 2026-11-08 [금융감독원](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FeGlLRHZGTFVXaHFzWkxMdGJiaHZFZ0NzZmE1WTV5X1pwRzd6bDRNU0Z0T1BCNzhTYjdOV2hZLVdNVDcycnpIR3BaYw?oc=5) — 19일 가상자산사업자 보안회의 개최, 금융권 보안강화 방침 수립
 - 2026-11-12 [금융위원회](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzZ18zRmZOSnNxZEt3WENqbl9aUjh5NTdVd01VLU1uVWJkTkxwMXd1RWJmQmFDWUFURXk3TGdPdGZFbHB2d21FM3NSdlNTN28?oc=5) — 가상자산업권 보안 대책회의 개최, 거래소 침해사고 대응 점검
 - 2026-11-12 [금융위원회](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSVlEeXhXLWZaMVlVTHRqcXI4cmtZOXpVbVMtVXNncnVfV3lnLU5FN3VjSDRlUW1KV3lLbGg1czRubjFDQ0Mtb21NeUI5SFZWQ0dYVlFybW16M1lVMkdnSG9WVWhUcDZESmJNZzZFamgyYUUzdjRiN3RCSGQyLU5jNA?oc=5) — 디지털자산법에 보안관리·해킹책임 규정 추가 추진
+- 2026-12-17 [개인정보보호위원회](https://news.google.com/rss/articles/CBMidEFVX3lxTE1yVlh2YU11dWhHWmg0ckZadktLQU9WQ0k1Nlo0Zm9wRmZzLUN1bnRXbDFrd3hHam9KNHhqQkRiWlYzR1dWNU9WY3ptc3JveTdUc1VzNDNBUmZ1LUdLRVpzS0FvS0dMUEZ4YTA0c0ZZcm1Dd1N4?oc=5) — 빗썸 과징금 2억1000만원 취소 소송, 집행정지 기각
 
 ## 관련
 
