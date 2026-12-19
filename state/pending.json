@@ -5500,5 +5500,297 @@
     "tags": [],
     "title": "잇단 해킹·개인정보 유출에 정부 종합대책…CEO 책임 강화·해킹 처벌 최대 징역 20년 추진",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LdmRBQ00wQXhabjJwSEVSQ2czdmFKZ2l3dTliZ3EzMEhZNHBLRnNNV19QYld3Q3pnLXdDbVZjZmJ6NUxzX3dkOWlLak5HNFJydnFwUENSNFVRcjBtcVBZaVhUamI?oc=5"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-80138",
+    "published": "2026-08-25T23:17:59.860",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "ClipBucket V5's web installer fails to properly validate or escape the php_cli_filepath parameter before passing it to shell execution. Unauthenticated attackers can submit a crafted POST request to the installer with a malicious php_cli_filepath value to execute arbitrary commands as the web server user.",
+    "tags": [],
+    "title": "CVE-2026-80138 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80138"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-80235",
+    "published": "2026-08-26T09:16:49.027",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "EFence developed by Thinking Software Technology has an Arbitrary File Upload vulnerability. Unauthenticated remote attackers can upload and execute web shell backdoors, thereby enabling arbitrary code execution on the server.",
+    "tags": [],
+    "title": "CVE-2026-80235 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80235"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-80203",
+    "published": "2026-08-26T11:16:39.647",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "The getgrav/grav-plugin-api plugin before 1.0.18 does not enforce API-key scope in the requireNotSuperTarget() function in UsersController.php across seven sensitive user-management endpoints. The check uses isSuperAdmin() on the acting account rather than verifying whether the specific API key carries super authority (via isSuperWithinScope()). As a result, an API key scoped below full super authority but belonging to a super-admin account can act against other super-admin accounts—disabling their 2FA, deleting their avatar, minting new API keys under their identity, or deleting their existing API keys.",
+    "tags": [],
+    "title": "CVE-2026-80203 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80203"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-155716",
+    "published": "2026-12-19T06:41:31.747",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "A vulnerability in HPE Integrated\nLights-Out 7 (iLO 7) Firmware Update Manager (FUM)  may allow an\nauthenticated privileged user  to cause memory corruption, potentially\nleading to arbitrary code\nexecution or denial of service through a specially crafted firmware\npackage.",
+    "tags": [],
+    "title": "CVE-2026-155716 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155716"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-80348",
+    "published": "2026-08-26T10:16:42.947",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "TarsWeb enforces its per-application roles by calling AuthService from individual controller methods, and four methods in app/controller/patch/PatchController.js make no such call. uploadAndPublish accepts a package upload and then builds and dispatches a deployment task to every server matching the supplied application and module name, while its sibling uploadPatchPackage, which only stores the package, does check developer authorization first. The only precondition uploadAndPublish enforces is that the named server is registered, and any registered server in the installation satisfies it. downloadPackage and deletePatchPackage select a package by an unscoped sequential primary key covering every application's uploads, and setPatchPackageDefault changes which package a given application deploys by default. Any authenticated account, including one holding a role scoped to a single unrelated application, can therefore push a package to and trigger its deployment on any server the console manages, retrieve or delete any other application's package, and change which package is deployed by default.",
+    "tags": [],
+    "title": "CVE-2026-80348 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80348"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-155714",
+    "published": "2026-12-19T06:41:31.410",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) SSH configuration access controls may allow to potentially execute code\nwith elevated permissions.",
+    "tags": [],
+    "title": "CVE-2026-155714 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155714"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-155715",
+    "published": "2026-12-19T06:41:31.583",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) in webserver privilege management may allow to potentially execute code with\nelevated permissions.",
+    "tags": [],
+    "title": "CVE-2026-155715 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155715"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148080",
+    "published": "2026-12-19T07:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "캐나다 앨버타주 정부가 사이버 공격으로 일부 주민의 개인정보가 노출됐다고 인정했다. 주정부는 16일(현지시각) 저녁 주민 500만여명에게 개인정보 노출 사고를 알리는 경고를 보냈다.네이트 글러비시(Nate Glubish) 앨버타주 기술혁신부 장관은 엑스(X)에 성명을 올려 주정부 IT 시스템 보안 사고를 조사하며 대응하고 있다고 밝혔다. 그는 일부 주민의 개인정보에 누군가 접근했다며, 사고의 전체 범위와 영향을 파악하는 중이고 피해를 본 주민에게 연락하겠다고 말했다. 다만 사고가 어떤 성격인지는 설명하지 않았고, 장관실은 추가 질의",
+    "tags": [],
+    "title": "사고 부인 이틀 만에... 캐나다 앨버타주 정부, 주민 개인정보 노출 인정",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148080"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+    "published": "2026-12-19T22:13:46+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "딜로이트(Deloitte) 미국 법인의 급여자료 침해로 영향을 받은 인원이 38만9,450명으로 집계됐다. 12월 18일 블리핑컴퓨터가 보도한 텍사스주 법무장관실 신고 내역에 따르면 이 가운데 텍사스 주민은 3만7,296명이다. 직원 통지 당시 공개되지 않았던 전체 규모가 주정부 신고를 통해 드러났다.딜로이트는 9월 21일 외부인이 내부 급여 기록에 무단 접근한 사실을 탐지해 접근을 차단하고 외부 보안 전문가와 조사에 착수했다. 11월 12일 개인·금융정보가 영향을 받았을 가능성을 확인했으며, 12월 11일 대상자에게 사고를 통지했",
+    "tags": [
+      "금융"
+    ],
+    "title": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210370"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
+    "published": "2026-12-19T22:09:10+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "미국 진단검사기업 퀘스트 다이애그노스틱스(Quest Diagnostics)가 검사 의뢰·결과조회 시스템 침해로 영향을 받은 약 245만 명에게 개별 우편 통지를 진행한다고 12월 18일 미국 증권거래위원회(SEC) 공시를 통해 밝혔다. 지난 10월 처음 공개한 사고의 통지 대상과 노출 정보가 이번 공시에서 구체화됐다.회사가 무단 접근을 확인한 날은 10월 21일이다. 침해된 ‘콰넘 랩 서비스 매니저(Quanum Lab Services Manager)’는 의료기관이 환자의 검사를 의뢰하고 결과를 조회하는 시스템이다. 회사는 조사 결과",
+    "tags": [
+      "금융"
+    ],
+    "title": "미국 퀘스트 다이애그노스틱스, 검사정보 침해로 환자 약 245만 명에 통지",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210368"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+    "published": "2026-12-19T21:55:12+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "게임업체 웹젠이 모바일 게임 ‘뮤 모나크’의 운영관리 서버에서 외부 불법 접근으로 의심되는 정황을 확인하고 고객 개인정보 유출 가능성에 대한 조사에 착수했다. 해당 서버는 외부 수탁업체가 관리하는 시스템으로, 실제 개인정보 유출 여부와 피해 규모는 아직 확인되지 않았다.웹젠은 18일 오후 8시 16분 뮤 모나크 공식 홈페이지를 통해 개인정보 유출 가능성을 공지하고 고객들에게 피해 예방을 위한 비밀번호 변경 등을 당부했다.웹젠에 따르면 지난 17일 외부의 불법적인 접근으로 의심되는 정황을 발견했으며, 18일 오후 2시경 개인정보 유출",
+    "tags": [],
+    "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210367"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+    "published": "2026-12-19T21:32:58+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "교보문고가 운영하는 학술논문 서비스의 학회 홈페이지 시스템이 해킹당해 한국고고학회 등 해당 서비스를 이용하는 학회 회원들의 개인정보가 유출됐다. 유출 정보에는 이름과 전화번호, 이메일 등 기본적인 개인정보뿐 아니라 일부 평문 상태의 비밀번호와 온라인논문투고서비스 아이디까지 포함됐다.교보문고 학술논문 측은 19일 오후 12시 19분 한국고고학회 등 학회 홈페이지를 통해 개인정보 유출 관련 공지를 게시하고 사고 경위와 유출 항목, 피해 예방을 위한 대응 방안을 안내했다.■ 비인가 접근 탐지 일주일 만에 유출 확인…개인정보 11개 항목",
+    "tags": [],
+    "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210366"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
+    "published": "2026-12-19T19:17:09+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "한국수자원공사(K-water)가 고객과 임직원의 개인정보 유출 사실을 발표한 다음 날, 공사의 전자조달 문서와 설계도면 등 파일 20만여 개를 보유하고 있다는 글이 다크웹에 올라왔다. 게시자가 거론한 자료에는 공사가 개인정보 유출을 확인한 전자조달 업무와 관련된 서류뿐 아니라 수자원 시설의 설계·안전관리 문서도 포함됐다. 게시자가 실제 파일을 확보했는지, 해당 자료가 이번 사고로 유출됐는지는 확인되지 않았다.데일리시큐가 입수한 게시 화면을 보면, 12월 19일 해외 해킹 포럼 다크포럼스(DarkForums)에 ‘Noiem’이라는 계",
+    "tags": [],
+    "title": "[단독] 한국수자원공사 정보유출 발표 하루 뒤…다크웹에 해커 “조달·설계 파일 20만여 개 보유” 주장",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210365"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+    "published": "2026-12-19T19:01:11+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "한국수자원공사(K-water)는 전자조달시스템과 인사시스템에서 기업 고객과 임직원의 개인정보가 유출됐다고 18일 밝혔다. 전자조달시스템에서는 7,173명, 인사시스템에서는 8,429명의 정보가 유출됐다. 주민등록번호가 유출된 사람은 85명이다. 지방상수도 요금 조회·납부에 쓰이는 시스템에서도 고객 1,000명의 정보가 유출된 정황이 발견됐다.전자조달 계약 자료에 도장·서명 포함…상수도 고객은 수용가번호·주소 등 4개 항목공사에 따르면 구매·공사·용역 계약을 처리하는 전자조달시스템에서 유출된 정보는 11개 항목이다. 일부 기업 고객의",
+    "tags": [],
+    "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210364"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210362",
+    "published": "2026-12-19T16:23:43+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "금융감독원이 인공지능을 활용한 사이버 공격이 금융권 전반으로 확산하는 가운데 금융회사에 기본적인 보안 통제 강화와 고강도 실전 대응훈련 정례화를 주문했다. 해킹을 완벽하게 차단하기 어려운 환경에서 사고 발생 이후 금융서비스를 신속하게 정상화할 수 있는 사이버 복원력 확보도 강조했다.이세훈 금융감독원 수석부원장은 지난 18일 금융회사 최고정보보호책임자(CISO) 등 150여 명이 참석한 제24차 금융정보보호협의회 정기총회에서 최근 금융권 사이버 위협의 변화와 금융회사가 중점적으로 추진해야 할 정보보호 과제를 제시했다.■ 금융권 침해사",
+    "tags": [
+      "금융",
+      "AI"
+    ],
+    "title": "금감원, 금융권 해킹 일상화 경고…“고강도 실전훈련 정례화해야”",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210362"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "published": "2026-12-19T07:23:54+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+    "tags": [],
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "published": "2026-12-19T06:57:04+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+    "tags": [],
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "published": "2026-12-19T06:49:06+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+    "tags": [],
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+  },
+  {
+    "author": "Pierluigi Paganini",
+    "category": "high",
+    "id": "https://securityaffairs.com/?p=205921",
+    "published": "2026-12-19T11:00:15+00:00",
+    "severity": "info",
+    "source": "Security Affairs",
+    "summary": "Hunt.io shows how defenders can track AI-powered attack tools by hunting exposed infrastructure, agent logs and behavioral clues, not just names. ARTEX, CyberStrikeAI, PentAGI, HexStrike AI and other AI-powered tools are changing how attackers operate. In 2026, AI has moved beyond writing phishing emails and can now help carry out entire cyberattacks. These tools are […]",
+    "tags": [
+      "피싱"
+    ],
+    "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks",
+    "url": "https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMipwFBVV95cUxPQ09mTDY5bnpMRjMyQmZfMGo0Y1B0ZHU0bDRmaE9md3NEUTl3X201cmtlYUlmYTRKQ2Y1TWpITl9zRm1GcFlzMS1udTF5cWdOd3dpZVd1cnFXUWVQRkRqZmlqQThIbXFnWmExb3o0YXVNdk9DUlVpZmRrRnZLYmxubTZfOGktMlFWZmRGZ0dmRGZxTlJ6NDJydFQ5SjJLdVZpdnRQS3F1VQ",
+    "outlet": "OrcaRouter",
+    "published": "2026-12-17T05:46:21+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "Gemini Titanium: 제한된 사이버 모델의 Wiz 루트",
+    "tags": [],
+    "title": "Gemini Titanium: 제한된 사이버 모델의 Wiz 루트",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ09mTDY5bnpMRjMyQmZfMGo0Y1B0ZHU0bDRmaE9md3NEUTl3X201cmtlYUlmYTRKQ2Y1TWpITl9zRm1GcFlzMS1udTF5cWdOd3dpZVd1cnFXUWVQRkRqZmlqQThIbXFnWmExb3o0YXVNdk9DUlVpZmRrRnZLYmxubTZfOGktMlFWZmRGZ0dmRGZxTlJ6NDJydFQ5SjJLdVZpdnRQS3F1VQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMie0FVX3lxTE9HUnNIbzg2T1FMbzl6blRXdklpSFQzS3hSZktqWDNGd2RJRXJYUnpqdWdXeGVoSV9SdGZSU1pHZkdCT1hlLWxibzdJUE9jbURwM195eWFDZVBtblJGQ3ZXQXNvbmJrMk44dnpWNlF5WHh2bTVEWU50V0dOZw",
+    "outlet": "서울Pn",
+    "published": "2026-12-18T07:36:55+00:00",
+    "severity": "info",
+    "source": "금융결제원",
+    "summary": "경찰대학 치안정책연구소, 금융결제원과 인공지능 기술로 신종 금융사기 범죄에 맞서",
+    "tags": [
+      "금융",
+      "AI"
+    ],
+    "title": "경찰대학 치안정책연구소, 금융결제원과 인공지능 기술로 신종 금융사기 범죄에 맞서",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HUnNIbzg2T1FMbzl6blRXdklpSFQzS3hSZktqWDNGd2RJRXJYUnpqdWdXeGVoSV9SdGZSU1pHZkdCT1hlLWxibzdJUE9jbURwM195eWFDZVBtblJGQ3ZXQXNvbmJrMk44dnpWNlF5WHh2bTVEWU50V0dOZw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMinApBVV95cUxPTmV1X2ZmbGdxeVFQUFIzbktUTXVwVnlJQzQyZmpUbmRnTGRmWDNOa3hKZVpmblI2VnhFZ19RVjZuT0VUbEljNUpXT29BdUxvTTJJaG1jQWpubzF0RlZ0SExId0Q1S24zcmpmWTdOWjhNeGNoSHVxNnkzYXYyOEdkRVJ1MjBOejBYUFdaSE1raE95Q1Zid2ZESW5EUVZieVFWTFRpOGxlRk9IUkUyNVlTUlJlNndIeUV3MTBJY1RfVW1HSThIRDNhcDNVOEp3d3NTTGt4a1BCaEpnQUtvWnU0ekFFNnFMTEhXajNqa3V2N1ZscmVDaHk0QWlubXUyalUyVDJieGhoLXJKNlk3NENGR3pobmlKUzliajF1YVl5X0E4TTJINXM3V0FPb0NCQUI5ODNhTW9UcWc5RjJkQmRxM0sxaDI1WWlYT3pIVWxzV3NDZnk5ZzY4TU85d3k2dm9XcXZXN1dtRGg3SnFuOUtrSkZqeXdZendJbnZLTnNYaU9jU0hGN1hqUlllM1RVejZ5VjFoaHI2Wkp1VU1iSlNiX0hMaTFxTUNKd2NCMnJKOXZ4alZpYVdJMlhMT0VuYk9XTEI4WmJ6VmUzODM0cWNXTXBQd0k1eThfRlJFRFFIME1PTHRDTjJBWlg3emRwMmFRTVNRZ254T2lCMzFFTkpfcFh1VXRLZC1YNGs1UVJjWG8zT2ZoamlUTVFrblZRN2JuczVHdVBCMGZkVWJiSzc3TFJIOE41cUk0SC1fd0NZWEo2dkFZZWhlTkVud2JrTVpVanNkZTdJUl9uWnhOQUtKMHBaTkMwRjRQNjFmUHZOSml3UzB1VnhkRGVtanpicXE4MnphREpVeTBURFVxajJsYzJVMVBLYVlkbGg0dmtzeWMtVzh1MTlJamN1WVRjRno5QzQ3dmVpZi11Y29maEcxNnE0U3JiYzBRdnhhVEUtV2pITXZzbDN6ZEcxSHNSeDB2LXk5RmNZdnJkSUh3X1FSNVVCVFRjVFdDUVZVYnljNmJPbjdmTlBNZEI1WXNubmNQRlQ2TlV5am1vS3J3ZGxyclc3VVdWUkZKaHB2Mld5MUhXc19HQTRrcmhVcXFja0xVQXRxOHBhSTRKNDNPcS1aNGdBQ2M5ZWxIVWg4b1pzb2pCQ3lsbFQ4Znh4R29CX091c0hrSzVBWFdxbGdnRzBRc3YydXhsUmpKZW1PR0hIZGxDNUd5RFpXVDI4N3VwTXlHY3VVajVTSG12RDMzb1R6WmRfb2NQTXZ2SzJDYnA4QlJ6bG1mMzNzRXA4V2luRTFzQVNVZWdmTXVfY0RIa2JlYm8wZlFkRDRwSUJyVVZUb2tQbHNKc0N2LVZkWldMVF96NXBXa3FNWDdmSDJtOHA5S3BuNVVzZlRTRmtaZlRDeUNiUEFoQnhXWE5jbzBGaUJRMl92NFc1WTRMTVhfcFpjbmJHVWVVbFktYkZlZHhkbUhvalE4NmIxYWNySzhuUlFrLUJWWVRqdzNEZE43eUpJYkxDMldqbE1ZbnJIcW1oQXR4Q21TYW45TTc5QzJRX2huNVRzUlo2QnZSSXI0V3hHMERsT1BxcWxacHdJQ2VDdTh6eW1fN09HZjBocFlPRmYwWGxyOFV0eThRVXhQY3pCV2UyX3IwblNybE1iODNOeXM3X0tac21pamJmb3ZDajl0QzI4LVFxajNYblJPTUwtWXdsSmdvRFNCLVl6RjZELUM5MzRxWDYyWEItMDc",
+    "outlet": "전자신문",
+    "published": "2026-12-19T07:31:10+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "송경희 개인정보보호위원회 위원장이 정부서울청사에서 개최된 제21회 위원회 전체회의에서 모두발언을 하고 있다. (사진=개인정보보호위원회)",
+    "tags": [],
+    "title": "송경희 개인정보보호위원회 위원장이 정부서울청사에서 개최된 제21회 위원회 전체회의에서 모두발언을 하고 있다. (사진=개인정보보호위원회)",
+    "url": "https://news.google.com/rss/articles/CBMinApBVV95cUxPTmV1X2ZmbGdxeVFQUFIzbktUTXVwVnlJQzQyZmpUbmRnTGRmWDNOa3hKZVpmblI2VnhFZ19RVjZuT0VUbEljNUpXT29BdUxvTTJJaG1jQWpubzF0RlZ0SExId0Q1S24zcmpmWTdOWjhNeGNoSHVxNnkzYXYyOEdkRVJ1MjBOejBYUFdaSE1raE95Q1Zid2ZESW5EUVZieVFWTFRpOGxlRk9IUkUyNVlTUlJlNndIeUV3MTBJY1RfVW1HSThIRDNhcDNVOEp3d3NTTGt4a1BCaEpnQUtvWnU0ekFFNnFMTEhXajNqa3V2N1ZscmVDaHk0QWlubXUyalUyVDJieGhoLXJKNlk3NENGR3pobmlKUzliajF1YVl5X0E4TTJINXM3V0FPb0NCQUI5ODNhTW9UcWc5RjJkQmRxM0sxaDI1WWlYT3pIVWxzV3NDZnk5ZzY4TU85d3k2dm9XcXZXN1dtRGg3SnFuOUtrSkZqeXdZendJbnZLTnNYaU9jU0hGN1hqUlllM1RVejZ5VjFoaHI2Wkp1VU1iSlNiX0hMaTFxTUNKd2NCMnJKOXZ4alZpYVdJMlhMT0VuYk9XTEI4WmJ6VmUzODM0cWNXTXBQd0k1eThfRlJFRFFIME1PTHRDTjJBWlg3emRwMmFRTVNRZ254T2lCMzFFTkpfcFh1VXRLZC1YNGs1UVJjWG8zT2ZoamlUTVFrblZRN2JuczVHdVBCMGZkVWJiSzc3TFJIOE41cUk0SC1fd0NZWEo2dkFZZWhlTkVud2JrTVpVanNkZTdJUl9uWnhOQUtKMHBaTkMwRjRQNjFmUHZOSml3UzB1VnhkRGVtanpicXE4MnphREpVeTBURFVxajJsYzJVMVBLYVlkbGg0dmtzeWMtVzh1MTlJamN1WVRjRno5QzQ3dmVpZi11Y29maEcxNnE0U3JiYzBRdnhhVEUtV2pITXZzbDN6ZEcxSHNSeDB2LXk5RmNZdnJkSUh3X1FSNVVCVFRjVFdDUVZVYnljNmJPbjdmTlBNZEI1WXNubmNQRlQ2TlV5am1vS3J3ZGxyclc3VVdWUkZKaHB2Mld5MUhXc19HQTRrcmhVcXFja0xVQXRxOHBhSTRKNDNPcS1aNGdBQ2M5ZWxIVWg4b1pzb2pCQ3lsbFQ4Znh4R29CX091c0hrSzVBWFdxbGdnRzBRc3YydXhsUmpKZW1PR0hIZGxDNUd5RFpXVDI4N3VwTXlHY3VVajVTSG12RDMzb1R6WmRfb2NQTXZ2SzJDYnA4QlJ6bG1mMzNzRXA4V2luRTFzQVNVZWdmTXVfY0RIa2JlYm8wZlFkRDRwSUJyVVZUb2tQbHNKc0N2LVZkWldMVF96NXBXa3FNWDdmSDJtOHA5S3BuNVVzZlRTRmtaZlRDeUNiUEFoQnhXWE5jbzBGaUJRMl92NFc1WTRMTVhfcFpjbmJHVWVVbFktYkZlZHhkbUhvalE4NmIxYWNySzhuUlFrLUJWWVRqdzNEZE43eUpJYkxDMldqbE1ZbnJIcW1oQXR4Q21TYW45TTc5QzJRX2huNVRzUlo2QnZSSXI0V3hHMERsT1BxcWxacHdJQ2VDdTh6eW1fN09HZjBocFlPRmYwWGxyOFV0eThRVXhQY3pCV2UyX3IwblNybE1iODNOeXM3X0tac21pamJmb3ZDajl0QzI4LVFxajNYblJPTUwtWXdsSmdvRFNCLVl6RjZELUM5MzRxWDYyWEItMDc?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ",
+    "outlet": "전자신문",
+    "published": "2026-12-19T11:35:45+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
+    "tags": [],
+    "title": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5"
   }
 ]
