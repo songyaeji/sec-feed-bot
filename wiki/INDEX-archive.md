@@ -2,6 +2,15 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [teamupdraft-wordpress-backdoor](topics/2026-10-teamupdraft-wordpress-backdoor.md) TeamUpdraft 침해로 WordPress 백도어 배포 공급망 공격 (최종갱신일: 2026-10-21)
+- [russia-kosmos-2612-iceye-satellite](topics/2026-10-russia-kosmos-2612-iceye-satellite.md) 러시아 위성 우크라이나 지원 위성에 근접 접근 (최종갱신일: 2026-10-21)
+- [php-warns-admins-of-two-critical](topics/2026-10-php-warns-admins-of-two-critical.md) PHP 2건 치명적 결함 긴급 패치 내일 배포 (최종갱신일: 2026-10-21)
+- [onamae-desktop-cloud-breach](topics/2026-10-onamae-desktop-cloud-breach.md) Onamae 클라우드 VPS 2만7천 서버 악성코드 감염 (최종갱신일: 2026-10-21)
+- [lazarus-post-quantum-cryptography](topics/2026-10-lazarus-post-quantum-cryptography.md) Lazarus 양자 내성 암호화 악성코드 배포 신규 작전 (최종갱신일: 2026-10-21)
+- [hackers-use-autonomous-ai-agents-to](topics/2026-10-hackers-use-autonomous-ai-agents-to.md) 자율형 AI 에이전트 대규모 공격 1200여 사이트 표적 (최종갱신일: 2026-10-21)
+- [gitlab-unauthenticated-rce](topics/2026-10-gitlab-unauthenticated-rce.md) GitLab 미인증 원격코드실행 CVSS 10.0 12년 버전 영향 (최종갱신일: 2026-10-21)
+- [chrome-gemini-scam-detection](topics/2026-10-chrome-gemini-scam-detection.md) Chrome Gemini ClickFix 사기 탐지 경고 기능 추가 (최종갱신일: 2026-10-21)
+- [ai-assisted-cybercrime-threat-actor](topics/2026-10-ai-assisted-cybercrime-threat-actor.md) 위협 행위자 AI 안전 우회 자격증명탈취·VoIP사기·DB유출 계획 (최종갱신일: 2026-10-21)
 - [whatsapp-chatbot-privacy-instruction-hiding](topics/2026-10-whatsapp-chatbot-privacy-instruction-hiding.md) WhatsApp 헬프 페이지 숨겨진 챗봇 지시 유럽 규제 회피 (최종갱신일: 2026-10-20)
 - [wago-os-privilege-bypass](topics/2026-10-wago-os-privilege-bypass.md) WAGO OS Linux 웹 관리 인터페이스 권한 경계 우회 2건 (최종갱신일: 2026-10-20)
 - [siemens-software-center-dll-sideload](topics/2026-10-siemens-software-center-dll-sideload.md) Siemens Software Center DLL 사이드로딩 취약점 ClickFix 실제 악용 CVE-2026-110936 (최종갱신일: 2026-10-20)

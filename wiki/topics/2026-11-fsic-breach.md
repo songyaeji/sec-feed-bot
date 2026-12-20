@@ -38,6 +38,7 @@ cves: []
 - 2026-12-04 [금융위원회](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQN281TjdzMC1SZVlqeVFSWlpfbENtbV9FVUpNY01PMmJXWVkzdWd6UmpLYUUwdFlSNldiQmNhRUFPQjlNVGdIM2RwSzE?oc=5) — 금융사 직원 개인정보 수백 건 추가 유출 확인
 - 2026-12-04 [금융위원회](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQN281TjdzMC1SZVlqeVFSWlpfbENtbV9FVUpNY01PMmJXWVkzdWd6UmpLYUUwdFlSNldiQmNhRUFPQjlNVGdIM2RwSzE?oc=5) — 금융사 직원 개인정보 수백 건 추가 유출 확인
 - 2026-12-05 [금융보안원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mQlBDUm9DLXMybWFVU05LbVZURTNPaXJQeEYtVGVwYlJIb0N0aFh1Qk9VTFluXzEyQ0dvSkxiLUZMSWdTelVaa2tydTNOQ1NJZ3ViRW1sQnE0Skp1MkFtbFdrSGJuZ3FL?oc=5) — 상시평가 지원시스템 침해 관련 추가 조사
+- 2026-12-19 [금융보안원](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aMUVKNkROUzRnVHVuY1dlX1FXdXQyQmJ3bVhLZ1lHSUE2cWJRU2lfb1BRNVFJSVhOdzlrY09vLUF0RzFXeFhmX2NxYXZDUFBQU094VmY1Ylp6dktSSWpNdmRjSlBSUDJqRzhESzJkSTFOUk1V?oc=5) — 금융보안원 침해로 금융권 신뢰 훼손
 
 ## 관련
 

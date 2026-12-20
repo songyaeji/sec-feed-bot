@@ -4323,5 +4323,152 @@
    "CVE-2026-80203"
   ],
   "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "news",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQMU9iclU2b0lPdC1yUEc1d19sMDFGWjhmQnJHdVBzQmthTDctWm80UktHSEM1eUs2YWh3eFJHb0NkNW9IRHdEZno5cnIxYnZZQnlTQlBfU2xDaXBLNnRSTNIBeEFVX3lxTE5NOEczb3Z6aUMxbzZ1ZzFuQjF5VmtMb1ktUElMbF94b2ZIc18zUERhYzZKMVFmRG4yMmVXbDFKejhNWmtjVmtfakR1Y1dhVEYtNHlYUzZtOW9sZVB6MWh3bVI0aEdMMHQwWmxFajk1NEg3VWVraXBFVA?oc=5",
+  "title": "금융위, 양자컴퓨터 보안 위협에 금융권 공동 대응 추진",
+  "title_ko": "금융위 양자컴퓨터 위협 금융권 공동대응 추진",
+  "summary": "금융위, 양자컴퓨터 보안 위협에 금융권 공동 대응 추진",
+  "summary_ko": "금융위원회가 양자컴퓨터 발전에 따른 보안 위협에 대응하기 위해 금융권 공동 대응 체계를 추진한다. 양자내성 암호 등 차세대 보안 기술을 금융권에 단계적으로 도입할 계획이다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "news",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xUXV5aXFzclh2cTR6c3FUY095d2NNaC0xX05yM2E3MjdQeEthek9nY0RUbFpDWkJZM0VvT1NSTDVZQl9DN1g4c1o3cVpUMjhXZUcxNFpzZmMzdk1XUlpNX2tB?oc=5",
+  "title": "AI 위협, 금융권 `약한 고리` 파고든다…당국 `보안은 생존 자원, 기본기·복원력 갖춰야`",
+  "title_ko": "금융보안원 AI공격 금융권 약한 고리 집중공략",
+  "summary": "AI 위협, 금융권 `약한 고리` 파고든다…당국 `보안은 생존 자원, 기본기·복원력 갖춰야`",
+  "summary_ko": "금융보안원이 AI 시대 금융권 보안 위협을 분석한 결과를 발표했다. AI 기반 사이버공격이 금융권의 보안 취약점을 집중적으로 노리고 있다고 분석했다. 기본 보안 통제 강화와 복원력 중심 대응 체계 구축이 필요하다고 강조했다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "news",
+  "url": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+  "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+  "title_ko": "일본 돈키호테 majica 해킹 개인정보 75만건 유출",
+  "summary": "일본 대형 할인점 돈키호테(Don Quijote)를 운영하는 팬퍼시픽 인터내셔널 홀딩스(PPIH)의 전자결제 서비스가 해킹을 당해 대규모 개인정보가 유출됐다. 유출 정보에는 고객의 이름과 연락처뿐만 아니라 여권번호, 신용카드 번호, 은행 계좌번호 등도 포함됐다.PPIH와 금융서비스 계열사는 12월 18일 공식 공지를 통해 전자화폐 서비스 마지카(majica)의 서버가 외부 공격을 받아 고객 상담 기록과 회원정보, 거래업체 정보 일부가 유출됐다고 밝혔다. 고객 상담 기록과 관련한 피해 규모는 총 74만8,515건으로 파악됐다. ◆ 여",
+  "summary_ko": "일본 대형 할인점 돈키호테를 운영하는 팬퍼시픽 인터내셔널 홀딩스(PPIH)의 전자화폐 서비스 majica 서버가 외부 공격을 받았다. 12월 16일 비인가 접근이 탐지됐으며 고객 상담 기록 등 74만8515건의 개인정보가 유출됐다. 유출 정보에는 전화번호, 이름, 이메일 외에 여권번호, 신용카드 번호, 은행 계좌번호 등 금융 정보도 포함됐다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+  "title_ko": "Node.js JSON.parse 원격코드실행",
+  "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed t",
+  "summary_ko": "Node.js 26의 JSON.parse() 함수에 로그인 없이 JSON을 보낼 수 있는 공격자가 애플리케이션을 충돌시킬 수 있으며, Node.js 보안팀은 서버 코드 실행까지 가능함을 확인했다. 버전 26.15.1 이상으로 업그레이드할 것을 권장한다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+  "title_ko": "ServiceNow AI 샌드박스 우회 RCE",
+  "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an",
+  "summary_ko": "ServiceNow AI Platform의 샌드박스 우회 취약점(CVE-2026-138442, CVSS 9.3)으로 인증 없이 임의 코드를 실행할 수 있다. 현재 공격에 악용 중이다.",
+  "cves": [
+   "CVE-2026-138442"
+  ],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357",
+  "title": "[단독] AI 비서 ‘피클’, 이용자 금융거래 문서 평문 저장 의혹…개인정보 보호체계 검증 필요",
+  "title_ko": "AI 비서 피클 금융문서 평문저장",
+  "summary": "국내에서 빠르게 이용자를 늘리고 있는 인공지능 비서 서비스 피클(Pickle)이 이용자의 카드 사용내역과 금융거래 관련 문서를 개별 파일 단위로 암호화하지 않은 채 서버 내 작업 공간에 보관하고 있다는 제보가 데일리시큐에 접수됐다.AI 비서가 이용자를 대신해 각종 업무를 수행하는 과정에서 수집한 금융 관련 문서가 어떤 보안체계 아래 저장·관리되고 있는지에 대한 의문이 제기된 것이다. 특히 로그인 비밀번호나 카드번호 등 인증정보뿐 아니라 AI가 업무 수행 과정에서 내려받은 금융거래 명세서와 임시 파일까지 충분한 보호조치가 적용되고 있",
+  "summary_ko": "국내 AI 비서 피클이 카드 사용 내역과 금융거래 문서를 개별 파일 단위로 암호화하지 않은 채 서버에 저장하고 있다. 로그인 정보를 포함한 민감 정보가 미흡한 보안체계 아래 관리 중이다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+  "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
+  "title_ko": "라이트LLM 프록시 다중 고위험 취약점",
+  "summary": "기업이 여러 인공지능(AI) 서비스를 연결할 때 사용하는 라이트LLM(LiteLLM) 프록시에서 취약점 5건이 공개됐다. 이 가운데 2건은 국제 취약점 평가 기준(CVSS)에서 각각 9.9점과 9.8점을 받은 치명적 결함이다. 라이트LLM 프로젝트는 12월 18일 보안 권고를 발표했고, 보안업체 OX시큐리티는 19일 영향 범위와 대응 방법을 공개했다. 실제 공격이나 피해 사례는 확인되지 않았다.라이트LLM은 기업의 애플리케이션과 AI 서비스 사이에서 요청을 전달하는 소프트웨어다. 기업은 오픈AI나 앤트로픽에 접속할 때 쓰는 API",
+  "summary_ko": "AI 서비스 연동 프록시 소프트웨어 라이트LLM에서 CVSS 9.8·9.9 치명적 취약점 5건이 공개됐다. 기업이 여러 AI 서비스를 연결할 때 쓰는 이 프록시의 API 키가 노출될 수 있다. 현재까지 실제 공격은 확인되지 않았다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+  "title": "How Project Hyenas found a missing reference in ksmbd",
+  "title_ko": "Linux ksmbd 메모리 UAF",
+  "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+  "summary_ko": "Microsoft 연구팀이 Project Hyenas를 활용해 Linux 커널의 SMB 서버(ksmbd)에서 사용 후 해제(use-after-free) 취약점을 발견하고 검증했다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+  "title_ko": "Acronis cPanel 권한상승",
+  "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an af",
+  "summary_ko": "Acronis Backup cPanel 플러그인의 권한 상승 취약점 2건이 제한적 공격에 악용 중이다. 낮은 권한 계정으로도 더 높은 접근 권한을 획득할 수 있다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+  "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+  "title_ko": "SonicWall SMA1000 인증우회",
+  "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+  "summary_ko": "SonicWall SMA1000에서 중요도 높은 인증 우회 취약점이 공격에 악용 중이다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+  "title_ko": "Candiru WeChat 제로클릭 익스플로잇",
+  "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+  "summary_ko": "스파이웨어 제작사 Candiru가 WeChat 사용자 대상 제로클릭 익스플로잇을 개발했다. 이스라엘, 핀란드, 중국, 예멘에 배포된 기록이 발견됐다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+  "title_ko": "LiteLLM 프록시 관리자 권한 탈취",
+  "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t",
+  "summary_ko": "오픈소스 AI 게이트웨이 LiteLLM Proxy에서 5개의 중대 보안 취약점이 발견되었다. 모든 유효한 키를 가진 호출자가 게이트웨이의 완전한 관리자 권한을 탈취하고 AI 공급자 API 키 등 민감한 정보를 읽을 수 있다.",
+  "cves": [],
+  "followup": false
+ },
+ {
+  "date": "2026-12-21",
+  "lane": "cve",
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980",
+  "title": "CVE-2026-155980 (CVSS 10.0)",
+  "title_ko": "TRENDnet TEW-921DAP — 원격코드실행 취약점",
+  "summary": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The exploit has been pub",
+  "summary_ko": "TRENDnet 무선 라우터 TEW-921DAP의 JSON 메시 연결 처리 함수에서 명령어 주입이 발생해 원격에서 임의 코드를 실행할 수 있다. 2.13B02·2.18B03 버전이 영향을 받으며 익스플로잇이 공개되고 벤더가 조기 보안 공시에 응하지 않았다.",
+  "cves": [
+   "CVE-2026-155980"
+  ],
+  "followup": false
  }
 ]

@@ -9,7 +9,9 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-18 [금융위원회](https://news.google.com/rss/articles/CBMibkFVX3lxTE9vSHNDcjh0UFA1Vk1kbGtHNWpuc1FoWHpXODhmUzVNVnc3SnkzeE5XVm53SGVxWWpJU2plT01lOGxzY2VITEd6X2t3ci0tVEt4c3Zyc2tDYzZIRDdnSzZ3cFZ3TENwNDBKbXV6dUxR?oc=5) — 4대 은행 AI 공격 비상, 금융위가 5대 금융지주·은행 소집해 긴급 점검
 - 2026-12-17 [금융보안원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wamM0M2kzTUIyTHYtZmFQWVNERF80SWlXY1BBRlk5SlEwU1EwQ25WZ1NLcUx3aFhFY0d3Q1ZCblRyNUs2VVladDUwb0s1b2NRT0ctdWFpOGZZUzY3NlpydVlkVEhTSEdM?oc=5) — KB·신한·하나·우리은행 모두 AI 공격 대상 적발, 금융권 보안 비상
+- 2026-12-18 [금융보안원](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbmhGMjF0Wk5ZWXlISDBYVkhSbkdKa0FFSklFcVoyWEh5U1h2RExaQVVXbGNPTWNFUW5DUUVzUzlkcnFTR0ZFenozZFlqMUtHRzkw?oc=5) — 우리은행 직원 정보 1.4만 건 추가 유출 확인, 4대 은행 AI 해킹 피해 대형화
 
 ## 관련
 

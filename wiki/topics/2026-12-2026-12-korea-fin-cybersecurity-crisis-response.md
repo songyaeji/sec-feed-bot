@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-18 [금융보안원](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DYm84eVNTd1hKUHgwNjVsTkZVSlYzV1E5bkxpLXhkejFNR1R4RDdFX3BET2lkM2VYWjgxcWFHak9mYzJ0SnRiQ3ZaMA?oc=5) — 금융권 AI 해킹 위협 확산, 금감원 기본기 강화 주문
 - 2026-12-20 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210362) — 금감원, 금융권 연쇄 해킹에 고강도 보안 훈련 정례화 주문
 
 ## 관련

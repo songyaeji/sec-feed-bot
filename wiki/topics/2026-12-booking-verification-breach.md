@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-17 [BleepingComputer](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/) — Booking.com 신원 확인 서비스 제3자 공급업체 침해, ID 검증 데이터 유출
+- 2026-12-18 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148083) — 부킹닷컴, 이용자 신분증 정보 노출 가능성 통지
 
 ## 관련
