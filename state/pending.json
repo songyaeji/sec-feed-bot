@@ -2178,5 +2178,305 @@
     "tags": [],
     "title": "개보위, 정부혁신 TF 구성...국민제안 창구도 운영",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjdU10UHRYcXZxSlR1UFlWOHRWbzlRcld0cm9weWcxWW8yN0xXYVR1b1N3VjlBUThMbG9SVG5UUHhTZHlOWGEyNXk5TVJqN1dLMDFmQy1B?oc=5"
+  },
+  {
+    "category": "critical",
+    "id": "CVE-2026-7273",
+    "kev": true,
+    "published": "2026-09-21T00:00:00+00:00",
+    "severity": "critical",
+    "source": "CISA KEV",
+    "summary": "Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
+    "tags": [],
+    "title": "CVE-2026-7273: Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability (Zyxel GS1900 Series Switches)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7273"
+  },
+  {
+    "category": "high",
+    "cvss": 10.0,
+    "id": "CVE-2026-86036",
+    "published": "2026-12-20T23:05:27.320",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched.",
+    "tags": [],
+    "title": "CVE-2026-86036 (CVSS 10.0)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86036"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-91974",
+    "published": "2026-12-20T23:16:05.313",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root.",
+    "tags": [],
+    "title": "CVE-2026-91974 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-93799",
+    "published": "2026-09-24T17:17:12.720",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: iwlwifi: mvm: validate sta_id in BA window status notif\n\nBA_WINDOW_STATUS_NOTIFICATION_ID extracts a 5-bit sta_id from the\nfirmware notification and uses it to index fw_id_to_mac_id[] without\nbounds checking. Validate sta_id before array access to prevent\nout-of-bounds indexing.",
+    "tags": [],
+    "title": "CVE-2026-93799 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93799"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-98960",
+    "published": "2026-10-23T13:17:17.390",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: don't stash io_uring encoded data across -EAGAIN\n\nReturning -EAGAIN while leaving btrfs_uring_encoded_data in the cmd PDU\nleaks if the request is cancelled or the ring exits before reissue.\nio_uring does not free driver PDU allocations on cleanup.\n\nWrite: io_queue_sqe() always issues with IO_URING_F_NONBLOCK first, so\nreturn -EAGAIN before allocating and free data on every exit.\n\nRead: free on nowait -EAGAIN too; only -EIOCBQUEUED keeps the allocation\nfor btrfs_uring_read_finished().",
+    "tags": [],
+    "title": "CVE-2026-98960 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-98960"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-98972",
+    "published": "2026-10-23T13:17:18.783",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ncgroup/cpuset: Don't access cpuset_cgrp_subsys.root in is_in_v2_mode()\n\nAfter seeing the patch [1] to guard is_in_v2_mode() with RCU, it makes\nme realize that is_in_v2_mode() may be called in a context where a new\ncgroup filesystem is being rebound with stale cpuset_cgrp_subsys.root\npointer. Avoid this potential UaF situation by adding a new cpuset_v2_mode\nflag which is set when the cpuset_v2_mode mount option is used. This\nflag is written into only when cpuset_bind() is being called with a\nstable cpuset_cgrp_subsys.root value. The is_in_v2_mode() helper is\nmodified to read the new cpuset_v2_mode flag instead of accessing\ncpuset_cgrp_subsys.root directly.\n\n[1] https://lore.kernel.org/lkml/20260929084124.626693-2-arighi@nvidia.com",
+    "tags": [],
+    "title": "CVE-2026-98972 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-98972"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2027-20593",
+    "published": "2026-12-18T11:17:58.457",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00560215; Issue ID: MSV-14607.",
+    "tags": [],
+    "title": "CVE-2027-20593 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-20593"
+  },
+  {
+    "category": "high",
+    "cvss": 8.7,
+    "id": "CVE-2026-85462",
+    "published": "2026-12-20T23:04:31.480",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes.",
+    "tags": [],
+    "title": "CVE-2026-85462 (CVSS 8.7)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85462"
+  },
+  {
+    "category": "high",
+    "cvss": 8.6,
+    "id": "CVE-2026-85472",
+    "published": "2026-12-20T23:04:32.673",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials.",
+    "tags": [],
+    "title": "CVE-2026-85472 (CVSS 8.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85472"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-91975",
+    "published": "2026-12-20T23:16:05.507",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools.",
+    "tags": [],
+    "title": "CVE-2026-91975 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91975"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-91976",
+    "published": "2026-12-20T23:16:05.690",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges.",
+    "tags": [],
+    "title": "CVE-2026-91976 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91976"
+  },
+  {
+    "author": "",
+    "category": "critical",
+    "id": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=&nttId=73340",
+    "published": "2026-12-21T00:00:00+00:00",
+    "severity": "info",
+    "source": "KISA 보안공지 (보호나라)",
+    "summary": "",
+    "tags": [],
+    "title": "F5 제품 보안 업데이트 권고",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340"
+  },
+  {
+    "author": "",
+    "category": "critical",
+    "id": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=&nttId=73339",
+    "published": "2026-12-21T00:00:00+00:00",
+    "severity": "info",
+    "source": "KISA 보안공지 (보호나라)",
+    "summary": "",
+    "tags": [],
+    "title": "Ascensio System 제품 보안 업데이트 권고",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339"
+  },
+  {
+    "author": "",
+    "category": "research",
+    "id": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=&nttId=73338",
+    "published": "2026-12-21T00:00:00+00:00",
+    "severity": "info",
+    "source": "KISA 보고서/가이드",
+    "summary": "",
+    "tags": [
+      "랜섬웨어"
+    ],
+    "title": "Obsoft 랜섬웨어 분석 보고서",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=73338"
+  },
+  {
+    "author": "강현주 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148109",
+    "published": "2026-12-20T23:10:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "국내 사이버 위협 인텔리전스(CTI) 업계가 속속 ‘모의해킹’ 서비스를 출시하며 CTI와의 연동 시너지 전략을 펼치고 있다. CTI의 정보 수집 능력과, 수집된 정보를 활용하는 모의해킹을 더해 유의미한 실존 위협을 정교하게 가려내 차별력을 더한다는 전략이다.늘 보안 자원 부족에 시달리는 조직들이 쏟아지는 정보 속에 노이즈를 거둬내 실질적 위협을 선명하게 볼 수 있게 해준다는 게 CTI 기업들의 제안이다. 단순 위협 정보 대시보드 넘어 ‘CTI+알파’ 속속18일 SOC레이더(SOCRadar) 관계자에 따르면, 이 회사는 오는 1월 A",
+    "tags": [],
+    "title": "CTI 업계, 모의해킹 속속 출시 왜?... “노이즈 거른 알맹이 보안”",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148109"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210388",
+    "published": "2026-12-21T11:09:57+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "AI 생체인식 보안 전문기업 유니온바이오메트릭스(대표 신요식)는 물리보안과 정보보안을 통합한 융합보안 솔루션 ‘오피스가드(OfficeGuard)’를 2027년 1월부터 상용화하고 기업·기관 대상 시장 공략에 나선다고 21일 밝혔다.최근 AI를 활용한 사이버 공격이 고도화되면서 외부 웹서비스와 서버뿐만 아니라 업무용 PC, 사용자 계정 등 다양한 접근 경로에 대한 보안 강화가 중요해지고 있다. 특히 건물 출입에는 생체인증을 적용하면서 업무용 PC는 ID와 비밀번호로 관리하는 환경의 경우 계정정보 탈취 및 도용에 따른 보안 사각지대가",
+    "tags": [],
+    "title": "유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 1월 상용화",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210388"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210387",
+    "published": "2026-12-21T11:07:17+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "2026년 한 해가 저물어가고 있다. 올해 대한민국 보안 업계는 연초부터 연말까지 쉴 새 없이 터져 나온 대형 보안사고들로 그 어느 때보다 가혹한 시간을 보냈다. 민간 대기업과 금융권은 물론, 국가 핵심 기반시설인 공기업까지 뚫리면서 감독기관의 규제와 처벌 수위는 역대 최고치로 치솟았다. 2026년을 돌아본 실제 보안 사고 통계와 최근 이슈, 그리고 한층 촘촘해진 제도 변화를 되짚어보며 다가올 새해 기업과 경영진이 반드시 갖춰야 할 생존 전략을 짚어본다.■ 통계와 최신 사고로 보는 2026년 보안 잔혹사: 민간에 이어 한전 152만",
+    "tags": [
+      "금융"
+    ],
+    "title": "[연재기획 8회] 2026년 보안 잔혹사… 한전 152만 명 유출과 공시·규제 강화까지, 기업을 지키는 확실한 명분 ‘제이탑스(J-TOPS)’",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210387"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+    "published": "2026-12-21T09:05:48+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "최근 AI를 활용한 소프트웨어 취약점 탐색 및 공격 기술이 빠르게 발전하면서 기존 사이버보안 방식의 근본적인 변화가 요구되고 있다. 취약점을 발견하고 보안 패치를 적용하는 기존의 사후 대응 방식만으로는 AI의 공격 속도를 감당하기 어려워지고 있기 때문이다. 이제는 취약점을 얼마나 빨리 찾아내느냐뿐만 아니라, 애초에 취약점이 발생하지 않도록 시스템을 설계하는 것이 중요해지고 있다.이러한 관점에서 주목할 만한 것이 프로그래밍 언어인 러스트(Rust)다.Rust는 C/C++에 버금가는 실행 성능을 제공하면서도 메모리 안전성(Memory",
+    "tags": [],
+    "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210386"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+    "published": "2026-12-21T08:39:42+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "한국수력원자력(한수원)과 한국산업인력공단이 잇따라 사이버 공격을 받아 대규모 개인정보가 유출된 사실이 확인됐다. 두 공공기관이 20일 밝힌 피해 인원은 각각 1만6,993명과 8만839명으로, 단순 합산하면 9만7,832명에 달한다.한수원은 외부 인터넷망에 위치한 시스템의 인증 취약점이 악용됐으며, 한국산업인력공단은 정상적인 인증 절차를 거치지 않은 외부 접근으로 고객 개인정보가 유출된 것으로 파악했다.■ 한수원, 전·현직 임직원 1만6,993명 개인정보 유출…원전 제어망 영향 없어한수원은 지난 12월 12일 오전 8시 43분경 외",
+    "tags": [],
+    "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210385"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMia0FVX3lxTE9Majh3VnlEeW1ib3NVT2RrXy00eDJqbjRnRHJyQ3VjX0NrMFd6Z210d1plOFRGcVNSZzlCbmxuRTBMSTV5bEM4aExwMFlRVHloVjVpTXJXc2U2WHR6Mmt5MDVsVGNja1cyWllF",
+    "outlet": "내외경제TV",
+    "published": "2026-12-20T23:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "[기획① 뚫린 K금융 보안] 석 달 새 은행 10곳 ‘도미노 피격’… 코어 밖 주변부·2차 인증 뚫은 AI 해킹",
+    "tags": [
+      "금융"
+    ],
+    "title": "[기획① 뚫린 K금융 보안] 석 달 새 은행 10곳 ‘도미노 피격’… 코어 밖 주변부·2차 인증 뚫은 AI 해킹",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Majh3VnlEeW1ib3NVT2RrXy00eDJqbjRnRHJyQ3VjX0NrMFd6Z210d1plOFRGcVNSZzlCbmxuRTBMSTV5bEM4aExwMFlRVHloVjVpTXJXc2U2WHR6Mmt5MDVsVGNja1cyWllF?oc=5"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250566",
+    "published": "2026-12-21T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [],
+    "title": "복잡한 고민은 한 곳에, 든든한 지원은 한 번에",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250566&menuNo=200218"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMi1gZBVV95cUxNRDlaZVM1aHN5Wm9nbEZlWDZJYlh2YVFuZmthQ0pvWTVJWkltTVpIOFc2NlV5Tzc5NnVLYkVpV19QVnMzaFRpZ2I3NlVMc3FlVE1wTEFmSmwzaWU2ZW9PV29MX0Q0TDVBMDl4NEY0czE3dWdzbVdMcGYyMGtzblptNV9LRHJiaUh1WGN3QkRSZ25kb3pERlVRWmRlQTZreERvWksyZURqVWVwUUhjSGM1Q2V0ZkNOSnZNSmJ4cVBGR082LTN6SXlmUm9rTkREcWRGUHhPYnU4YU43ZE1DXzNkNHh0c3kxTjVmc0NuamlWekdrMTZZUUxfdGNZY0ZpbVhpX2ZfMVdrWkMwT2FjbWdNNGt1aDZ5VjRTSmh1NDE3cmJ3aXJwTkNOMFZacjBPN0ZLNE5xQmE2djBKQUNxS1J2SUVoNk0tYjM1bEU1RVVvZWRuTkU4ZHBoenQ0VzNqcHdCVGhSeVNTQ1d2bjlrRC1pOV8xcC1Cd3lRTjJXQTFxSnVvOVpBUUtKVFRtSG4zbHROX2FpcHVGNzFfZXRKUm1QQkxCTzJNSldLZWRmWmdISTFuUFlPdnZHN3E5TTJIaEhrNWJZdlNEN3UxYjFIZlRUbEJKTXRoRnVNRGRhb0trMzJyeTlleEl6QTZLMkhnM2dkcXZITl91RzFQUG9BVXRnUlNDQ2paMHpabWR4WkstQlRLTmdHSXlINnRFV0oweWpObU5VNDd6OVJUZEU2Zzh5b2EtbnhnZFdKbkprd0tJYnJYYVpRdjk0RVR2ZEllNUM4T1V6Z1diNFZ3ZEVWdzV1d2VHcVpBb19NbDRjUHpPRERnMGFxOUdQeW5RRjRiMUg5QWJzUjBzMlotVzM4aEVLRTgzSXFvRDhGWGVUUWtfY250dnNiUlo1MGQzUzRiTWdtWmt3NU15aGFrcEFJVXhyanVldHhyS3BfZVdhVDR0QWlySENuR3BuUVZvOTZuT2VaamJCbVJGVlJVdHMxSGhFOVJVVlB4VlozYjdLSWVHZWU0cms1QUlDZHl3NnM3QXotaXB3SHpJaWFTRmNsU0oxVHlIVm11bHNyMmo2Y3pwZXVPbFZ6S3FVOWhiYmxaWHE2N1VSQTd6M0RCcHhPR0J5Z2VjM0IyUQ",
+    "outlet": "전자신문",
+    "published": "2026-12-20T14:30:48+00:00",
+    "severity": "info",
+    "source": "금융결제원",
+    "summary": "(왼쪽부터)채병득 금융결제원 원장, 박윤규 정보통신산업진흥원 원장",
+    "tags": [
+      "금융"
+    ],
+    "title": "(왼쪽부터)채병득 금융결제원 원장, 박윤규 정보통신산업진흥원 원장",
+    "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxNRDlaZVM1aHN5Wm9nbEZlWDZJYlh2YVFuZmthQ0pvWTVJWkltTVpIOFc2NlV5Tzc5NnVLYkVpV19QVnMzaFRpZ2I3NlVMc3FlVE1wTEFmSmwzaWU2ZW9PV29MX0Q0TDVBMDl4NEY0czE3dWdzbVdMcGYyMGtzblptNV9LRHJiaUh1WGN3QkRSZ25kb3pERlVRWmRlQTZreERvWksyZURqVWVwUUhjSGM1Q2V0ZkNOSnZNSmJ4cVBGR082LTN6SXlmUm9rTkREcWRGUHhPYnU4YU43ZE1DXzNkNHh0c3kxTjVmc0NuamlWekdrMTZZUUxfdGNZY0ZpbVhpX2ZfMVdrWkMwT2FjbWdNNGt1aDZ5VjRTSmh1NDE3cmJ3aXJwTkNOMFZacjBPN0ZLNE5xQmE2djBKQUNxS1J2SUVoNk0tYjM1bEU1RVVvZWRuTkU4ZHBoenQ0VzNqcHdCVGhSeVNTQ1d2bjlrRC1pOV8xcC1Cd3lRTjJXQTFxSnVvOVpBUUtKVFRtSG4zbHROX2FpcHVGNzFfZXRKUm1QQkxCTzJNSldLZWRmWmdISTFuUFlPdnZHN3E5TTJIaEhrNWJZdlNEN3UxYjFIZlRUbEJKTXRoRnVNRGRhb0trMzJyeTlleEl6QTZLMkhnM2dkcXZITl91RzFQUG9BVXRnUlNDQ2paMHpabWR4WkstQlRLTmdHSXlINnRFV0oweWpObU5VNDd6OVJUZEU2Zzh5b2EtbnhnZFdKbkprd0tJYnJYYVpRdjk0RVR2ZEllNUM4T1V6Z1diNFZ3ZEVWdzV1d2VHcVpBb19NbDRjUHpPRERnMGFxOUdQeW5RRjRiMUg5QWJzUjBzMlotVzM4aEVLRTgzSXFvRDhGWGVUUWtfY250dnNiUlo1MGQzUzRiTWdtWmt3NU15aGFrcEFJVXhyanVldHhyS3BfZVdhVDR0QWlySENuR3BuUVZvOTZuT2VaamJCbVJGVlJVdHMxSGhFOVJVVlB4VlozYjdLSWVHZWU0cms1QUlDZHl3NnM3QXotaXB3SHpJaWFTRmNsU0oxVHlIVm11bHNyMmo2Y3pwZXVPbFZ6S3FVOWhiYmxaWHE2N1VSQTd6M0RCcHhPR0J5Z2VjM0IyUQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMigAFBVV95cUxNbW4wOWNZMHk3bnNXcG9Ec3FiX3pHejl5ZGxpQlBCaDRpZ01EOHBSWFoxUlhxVXhyUU5uWWNZZkJpM3lvMWhHZ2NoVlVWLTBOcGo3bXotek5reV9CSzRGT0dJNzNNZ1ZKbXFKN0tCcFpyYTNDZWFBNVlRNFlETXB0Tg",
+    "outlet": "이데일리",
+    "published": "2026-12-21T00:30:29+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "MDS인텔리전스, 개인정보 보호 규제 강화에 암호보안 시장 공략",
+    "tags": [],
+    "title": "MDS인텔리전스, 개인정보 보호 규제 강화에 암호보안 시장 공략",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbW4wOWNZMHk3bnNXcG9Ec3FiX3pHejl5ZGxpQlBCaDRpZ01EOHBSWFoxUlhxVXhyUU5uWWNZZkJpM3lvMWhHZ2NoVlVWLTBOcGo3bXotek5reV9CSzRGT0dJNzNNZ1ZKbXFKN0tCcFpyYTNDZWFBNVlRNFlETXB0Tg?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "http://www.kisa.or.kr/402/form?postSeq=2670",
+    "published": "2026-12-18T00:00:00+00:00",
+    "severity": "info",
+    "source": "KISA 보도자료",
+    "summary": "",
+    "tags": [
+      "AI"
+    ],
+    "title": "한국인터넷진흥원, ‘인공지능 기반 사이버 보안관제 자동화’ 기술로 국가연구개발 우수성과 100선 선정",
+    "url": "https://www.kisa.or.kr/402/form?postSeq=2670"
   }
 ]
