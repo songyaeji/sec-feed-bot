@@ -9,7 +9,8 @@ cves: []
 
 ## 타임라인
 
-- 2026-12-20 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wanBTZTRpMmEtT2Y2QkhfbW4yUm11dGxLcjRKajBjSkd2VGlBZExXTF9NbDFiYmpEYVdOX3RGY2VHVzFwalZQR3dzMVBoWWZNdU5jTld4bF83TmfSAWBBVV95cUxObFdabmZRUUdRLTU3TWRKd01uN1RBdmVyd2UyRmc4bnl5TXFrOEFQeDZsSFhJYlJfSTJLUG5iZWhDeHBXZlV5LVJ6S2M0bENZOFVRYzNiVkNkVzNQNUVSSVU?oc=5) — 중대사고 시 해커 무력화 협의체 구성, 해킹범죄 법정형 2배로 상향 추진
+- 2026-12-18 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wanBTZTRpMmEtT2Y2QkhfbW4yUm11dGxLcjRKajBjSkd2VGlBZExXTF9NbDFiYmpEYVdOX3RGY2VHVzFwalZQR3dzMVBoWWZNdU5jTld4bF83TmfSAWBBVV95cUxObFdabmZRUUdRLTU3TWRKd01uN1RBdmVyd2UyRmc4bnl5TXFrOEFQeDZsSFhJYlJfSTJLUG5iZWhDeHBXZlV5LVJ6S2M0bENZOFVRYzNiVkNkVzNQNUVSSVU?oc=5) — 중대사고 시 해커 무력화 협의체 구성, CEO 책임 강화, 해킹범죄 법정형을 최대 20년으로 상향 추진
+- 2026-12-22 [https://www.ppss.kr/](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LdmRBQ00wQXhabjJwSEVSQ2czdmFKZ2l3dTliZ3EzMEhZNHBLRnNNV19QYld3Q3pnLXdDbVZjZmJ6NUxzX3dkOWlLak5HNFJydnFwUENSNFVRcjBtcVBZaVhUamI?oc=5) — 정부, CEO 책임 강화·해킹 처벌 20년 추진
 
 ## 관련
 

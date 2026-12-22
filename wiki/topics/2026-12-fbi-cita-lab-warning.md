@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-18 [FBI](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) — FBI 경고: 북한 TraderTraitor, CITA Lab 가짜 회사로 위장한 채용 사기 활동 (7월부터)
+- 2026-12-21 [The Hacker News](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html) — FBI가 DevOps 직원 표적으로 $63억 Binance 해킹 연관 가능성 경고
 
 ## 관련

@@ -1,0 +1,14 @@
+---
+slug: post-quantum-migration-deadlines
+first_seen: 2026-12-21
+tags: [양자내성암호화, NIST표준, Chrome데드라인, 암호화마이그레이션, 정책, 국제]
+cves: []
+---
+
+**NIST**와 **NSA**, **Chrome** 브라우저 등이 양자 컴퓨터 위협에 대응하기 위한 암호화 표준 마이그레이션 데드라인을 설정함. Chrome은 2027년 3월 15일부터 양자 내성 암호화를 적용하기로 결정했고, NIST도 더 이른 시점의 데드라인을 설정할 계획. 한편 11월 Anthropic의 ML-KEM과 ML-DSA에 대한 이론적 양자 공격 발표가 논쟁을 일으킴.
+
+## 타임라인
+
+- 2026-12-21 [The Hacker News](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html) — NIST, NSA, Chrome 등이 양자 내성 암호화 마이그레이션을 위한 5개 데드라인 설정, 2027년 3월 15일 Chrome 적용
+
+## 관련

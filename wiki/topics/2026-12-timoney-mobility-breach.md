@@ -11,5 +11,6 @@ cves: []
 
 - 2026-12-17 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210315) — 티머니모빌리티 PG 관리자웹 침해, 결제내역 8만6,734건·가맹점 정보·임직원 정보 유출
 - 2026-12-18 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148101) — 티머니모빌리티 PG 서비스 개인정보 유출, 암호화 키 미유출 확인
+- 2026-12-21 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210404) — 티머니모빌리티 해킹 여파로 서울시 바로녹색결제 이용자 252건 결제정보 유출 2차 피해 확인
 
 ## 관련
