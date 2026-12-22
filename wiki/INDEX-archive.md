@@ -2,6 +2,17 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [hightai-api-breach](topics/2026-11-hightai-api-breach.md) 마사지 예약 앱 하이타이 163,743명 개인정보 유출 API 취약점 (최종갱신일: 2026-10-23)
+- [siemens-simatic-s7-cpu-pn-dp](topics/2026-10-siemens-simatic-s7-cpu-pn-dp.md) Siemens SIMATIC S7-1500 CPU — CVSS 10.0 펌웨어 취약점 (최종갱신일: 2026-10-23)
+- [siemens-ruggedcom-crossbow](topics/2026-10-siemens-ruggedcom-crossbow.md) Siemens RUGGEDCOM CROSSBOW — SQL 인젝션·권한상향 (최종갱신일: 2026-10-23)
+- [siemens-industrial-edge-app-publisher](topics/2026-10-siemens-industrial-edge-app-publisher.md) Siemens Industrial Edge App Publisher — 원격코드실행 (최종갱신일: 2026-10-23)
+- [korea-banking-security-program-vulnerability](topics/2026-10-korea-banking-security-program-vulnerability.md) 은행 설치형 보안프로그램 역설적 보안 구멍 국감 지적 개선 논의 (최종갱신일: 2026-10-23)
+- [korea-academic-association-breach](topics/2026-10-korea-academic-association-breach.md) 국내 학회·협회 해킹으로 3~5만명 개인정보 유출 (최종갱신일: 2026-10-23)
+- [fortigate-globalprotect-large-breach](topics/2026-10-fortigate-globalprotect-large-breach.md) FortiGate·GlobalProtect 파이어월 침입 70,000개 자격증명 유출 (최종갱신일: 2026-10-23)
+- [ai-ransomware-phantom-framework](topics/2026-10-ai-ransomware-phantom-framework.md) INC·Gentlemen 랜섬웨어 AI 기반 침입 프레임워크 Phantom (최종갱신일: 2026-10-23)
+- [velocloud-orchestrator-rce-93952](topics/2026-09-velocloud-orchestrator-rce-93952.md) Arista VeloCloud Orchestrator(VCO) CVSS 10.0 미인증 원격코드 실행 취약점(CVE-2026-93952) (최종갱신일: 2026-10-23)
+- [safepay-ransomware-korea-gas](topics/2026-08-safepay-ransomware-korea-gas.md) SAFEPAY 랜섬웨어 한국 산업 가스 회사 공격 (최종갱신일: 2026-10-23)
+- [korea-welfare-agency-breach](topics/2026-08-korea-welfare-agency-breach.md) 복지부·아동권리보장원 대규모 개인정보 유출 (최종갱신일: 2026-10-23)
 - [siemens-simatic-s7-web-vulnerabilities](topics/2026-10-siemens-simatic-s7-web-vulnerabilities.md) Siemens SIMATIC S7 웹서버 8개 취약점 브라우저 악성코드 실행 (최종갱신일: 2026-10-22)
 - [siemens-sentron-3na-com-fuse-dos](topics/2026-10-siemens-sentron-3na-com-fuse-dos.md) Siemens SENTRON 3NA COM Fuse 서비스 거부 (최종갱신일: 2026-10-22)
 - [siemens-s7-1500-tm-mfp-vulnerabilities](topics/2026-10-siemens-s7-1500-tm-mfp-vulnerabilities.md) Siemens S7-1500 TM MFP GNU/Linux 메모리 취약점 (최종갱신일: 2026-10-22)

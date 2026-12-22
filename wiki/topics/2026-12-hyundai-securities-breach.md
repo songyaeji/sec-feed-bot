@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-21 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148140) — 현대차증권 고객 개인정보 유출 확인, 비로그인 조회 서비스 외부 접속 시도로 발생
+- 2026-12-22 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210439) — 현대차증권 모바일 홈페이지 비로그인 조회 서비스 침해, 고객 1만9225명의 ID·계좌번호·실명번호·계좌비밀번호 등 11개 항목 유출
 
 ## 관련

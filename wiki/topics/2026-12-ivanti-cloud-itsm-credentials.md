@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-21 [The Hacker News](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) — Ivanti 클라우드 ITSM 서비스, 고객 자격증명 DB 침해로 MS365 접근 악용, 서비스 중단
+- 2026-12-22 [BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) — Ivanti AI 기반 사이버공격 대응으로 모든 ITSM 클라우드 환경 중단
 
 ## 관련
