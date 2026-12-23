@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-21 [The Hacker News](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html) — NIST, NSA, Chrome 등이 양자 내성 암호화 마이그레이션을 위한 5개 데드라인 설정, 2027년 3월 15일 Chrome 적용
+- 2026-12-21 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148121) — Microsoft가 PQC 하이브리드 암호 도입 목표를 2029년에서 2027년 말로 단축, AI 암호화 위협 가속화 이유
 
 ## 관련

@@ -2,6 +2,12 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [time4popcorn-updater-disable](topics/2026-10-time4popcorn-updater-disable.md) Time4Popcorn 악성 업데이터 보안연구자 200만 기기 원격 비활성화 (최종갱신일: 2026-10-24)
+- [php-critical-rce-vulnerability](topics/2026-10-php-critical-rce-vulnerability.md) PHP 2개 치명적 취약점 70% 웹사이트 원격코드실행 공격 4일 전부터 진행·북한 정부금융 표적 캠페인 (최종갱신일: 2026-10-24)
+- [litellm-pypi-supply-chain-compromise](topics/2026-10-litellm-pypi-supply-chain-compromise.md) LiteLLM 1.107.0 PyPI·Docker 공급망 공격 자격증명탈취기·백도어 배포·마스터 키 악용 (최종갱신일: 2026-10-24)
+- [capcom-id-breach-2026-10](topics/2026-10-capcom-id-breach.md) 카프콤 CAPCOM ID 서비스 침해 1177만 이메일 유출 (최종갱신일: 2026-10-24)
+- [apt41-blackx-bootkit](topics/2026-10-apt41-blackx-bootkit.md) APT41 BlackX 부트킷 중앙아시아 외교기관 표적 Secure Boot 우회 (최종갱신일: 2026-10-24)
+- [aixrmf-ai](topics/2026-10-aixrmf-ai.md) AI 패권 경쟁, 개발 속도에서 통제 능력으로 이동 (최종갱신일: 2026-10-24)
 - [hightai-api-breach](topics/2026-11-hightai-api-breach.md) 마사지 예약 앱 하이타이 163,743명 개인정보 유출 API 취약점 (최종갱신일: 2026-10-23)
 - [siemens-simatic-s7-cpu-pn-dp](topics/2026-10-siemens-simatic-s7-cpu-pn-dp.md) Siemens SIMATIC S7-1500 CPU — CVSS 10.0 펌웨어 취약점 (최종갱신일: 2026-10-23)
 - [siemens-ruggedcom-crossbow](topics/2026-10-siemens-ruggedcom-crossbow.md) Siemens RUGGEDCOM CROSSBOW — SQL 인젝션·권한상향 (최종갱신일: 2026-10-23)

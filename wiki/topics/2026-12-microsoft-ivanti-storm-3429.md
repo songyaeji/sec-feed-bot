@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-12-22 [The Hacker News](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) — Microsoft, AI 보조 Storm-3429 캠페인으로 Ivanti 자격증명 남용 적발
+- 2026-12-23 [The Hacker News](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html) — 공격자가 Ivanti에서 탈취한 자격증명으로 Microsoft 테넌트 접근, 추가 앱 시크릿 직접 생성해 2차 접근 경로 확보
 
 ## 관련
 

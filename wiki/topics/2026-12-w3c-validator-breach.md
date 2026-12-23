@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-22 [The Hacker News](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) — W3C 공개 HTML 검증 도구의 임계 취약점을 통해 침해, 계정 비밀번호 해시 복사, 32시간 내부 활동
+- 2026-12-23 [BleepingComputer](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/) — W3C 모든 계정 비밀번호 초기화, 계정정보·이메일·문서·소스코드 외부 접근 확인
 
 ## 관련
