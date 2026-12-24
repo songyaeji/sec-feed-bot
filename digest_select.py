@@ -407,6 +407,15 @@ _VULN_RE = _kw_re(
      "advisory"],
 )
 _CVE_ID_RE = re.compile(r"cve-\d{4}-\d{4,7}")
+# 피해 기관 없는 악성코드 기사도 사고 기사로 뉴스 카드에 올린다(사용자 결정
+# 2026-12-24: CVE 코너에 'CVE 미지정'으로 실리던 것). 취약점 신호가 먼저
+# 잡히면 취약점 악용 기사로 본다
+_MALWARE_RE = _kw_re(
+    ["악성코드", "악성 코드", "백도어", "인포스틸러", "트로이목마", "피싱킷", "피싱 킷",
+     "봇넷", "스파이웨어"],
+    ["malware", "backdoors?", "infostealers?", "stealers?", "trojans?",
+     "phishing kits?", "botnets?", "spyware"],
+)
 # 기관 이름이 제목에 없어도 국내 기관 발간물 꼴이면 기관 발표로 본다
 _DOC_RE = _kw_re(["보고서", "리포트", "가이드", "매뉴얼", "안내서", "백서", "지침"], [])
 
@@ -422,6 +431,8 @@ def _classify_text(text: str) -> str | None:
     # 2026-11-20: 취약점 권고는 오늘의 CVE 코너)
     if _CVE_ID_RE.search(text) or _VULN_RE.search(text):
         return "vuln"
+    if _MALWARE_RE.search(text):
+        return "incident"
     if _AGENCY_RE.search(text) and _ANNOUNCE_RE.search(text):
         return "institution"
     if _DOC_RE.search(text):

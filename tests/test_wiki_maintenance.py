@@ -301,7 +301,8 @@ def test_sent_items_recorded_without_verdict_or_with_unknown_kind(wiki):
 @pytest.mark.parametrize("raw,want", [
     ("incident", "incident"), (" Breach ", "incident"), ("data breach", "incident"),
     ("Regulation", "policy"), ("agency", "institution"), ("vulnerability", "vuln"),
-    ("misc", "other"), ("garbage", None), (["incident"], None), (None, None),
+    ("misc", "other"), ("Malware", "incident"), ("악성코드", "incident"),
+    ("garbage", None), (["incident"], None), (None, None),
 ])
 def test_normalize_kind(raw, want):
     assert wiki_guard.normalize_kind(raw) == want

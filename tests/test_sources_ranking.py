@@ -303,6 +303,17 @@ def test_classify_incident():
     assert _kind("정부기관서 개인정보 유출시 기관장도 책임") == "incident"
 
 
+def test_classify_malware_without_victim_is_incident():
+    # 2026-12-18~24 CVE 코너에 'CVE 미지정'으로 실린 악성코드 기사 원제
+    assert _kind("New Rust-based SUOMIRAT backdoor with worm-like spreading") == "incident"
+    assert _kind("New Rekoobe variant Linux backdoor") == "incident"
+    assert _kind("New Demon Cookies phishing kit enables Microsoft 365 MFA bypass") == "incident"
+    assert _kind("Nearly 5,000 fake AI agent skills flood marketplace to push infostealers") == "incident"
+    assert _kind("신종 인포스틸러, AI 에이전트 스킬로 위장해 유포") == "incident"
+    # 취약점 신호가 먼저 잡히면 취약점 악용 기사로 남는다
+    assert _kind("Hackers exploit critical Barracuda flaw to deploy backdoor") == "vuln"
+
+
 def test_classify_policy():
     assert _kind("Italian regulator fines Meta $886 million") == "policy"
     assert _kind("금융권 IT자산 관리 의무화…대형 금융사 보안점검 연 2회로") == "policy"
