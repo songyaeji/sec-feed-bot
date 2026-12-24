@@ -4049,5 +4049,763 @@
     "tags": [],
     "title": "부모가 올린 아이 사진도 지워준다!\" 셰어런팅 제동 걸고 '디지털 잊힐 권리' 법제화",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkUWR1TU4tM0YzdzI2ME1LWlhBUVJqdy1JLUVCSGdSZDNvOFl4bndJbWxxMUxCR3dBZFdFb0NVTGdGUHFFRzdhRXNR?oc=5"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-159219",
+    "published": "2026-12-24T04:18:04.110",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "dtSearch Engine before 2026.02 mishandles document parsing, aka a \"potentially critical issue.\" This is used in the dtSearch Engine developer SDK, dtSearch Desktop, dtSearch Network, dtSearch Web, and dtSearch Publish before 2026.02 (build 8873). It allows an attacker who can supply a document for indexing or conversion to cause a denial of service (process crash) or possibly execute arbitrary code.",
+    "tags": [],
+    "title": "CVE-2026-159219 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159219"
+  },
+  {
+    "category": "high",
+    "cvss": 8.3,
+    "id": "CVE-2026-107876",
+    "published": "2026-12-24T08:19:31.410",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 on macOS writes the title element of a server-supplied JNLP file to a JVM options file without neutralizing line breaks. A malicious server, or an attacker able to modify the JNLP response, can add arbitrary Java Virtual Machine options, which can lead to code execution as the user who launches the connection. Writing the added options to the file was demonstrated; code execution on macOS was not demonstrated.",
+    "tags": [],
+    "title": "CVE-2026-107876 (CVSS 8.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107876"
+  },
+  {
+    "category": "high",
+    "cvss": 8.2,
+    "id": "CVE-2026-149298",
+    "published": "2026-12-24T09:18:06.373",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "An access-control vulnerability in Foxit Admin Console’s cloud Phee message bus allows unauthenticated remote attackers to obtain a valid messaging token and access notification topics across tenants. Successful exploitation may expose customer notifications and allow forged notifications or upgrade events to be published.",
+    "tags": [],
+    "title": "CVE-2026-149298 (CVSS 8.2)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149298"
+  },
+  {
+    "category": "high",
+    "cvss": null,
+    "id": "CVE-2026-159278",
+    "published": "2026-12-24T09:18:11.407",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.",
+    "tags": [],
+    "title": "CVE-2026-159278 (CVSS N/A)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159278"
+  },
+  {
+    "author": "",
+    "category": "critical",
+    "id": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=&nttId=73345",
+    "published": "2026-12-24T00:00:00+00:00",
+    "severity": "info",
+    "source": "KISA 보안공지 (보호나라)",
+    "summary": "",
+    "tags": [],
+    "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148240",
+    "published": "2026-12-24T08:37:32+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "SGI서울보증, 인하대 등을 공격했던 랜섬웨어 조직 ‘건라’(GUNRA)가 한국직업능력연구원이 운영하는 진로·진학 정보 플랫폼 커리어넷을 공격, 내부 데이터·회원 개인정보를 탈취했다. 협상 기한이 지나자 자신들이 탈취했다고 주장하는 50GB 규모 데이터 중 개인정보가 포함된 샘플 데이터를 공개했다. 24일 취재를 종합하면 건라는 최근 커리어넷 내부 데이터 및 개인회원 정보를 캡처한 이미지 6장을 자신들의 다크웹 유출 전용 사이트(DLS)에 업로드했다. 앞서 건라는 22일 커리어넷을 피해 기업으로 등록하고 50GB 데이터",
+    "tags": [
+      "랜섬웨어"
+    ],
+    "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148240"
+  },
+  {
+    "author": "한세희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148239",
+    "published": "2026-12-24T08:27:28+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "분산형 데이터 재해복구 솔루션 기업 코넥시(대표 최영일)는 정보통신행정연구원(대표 원성만)과 공공기관 및 민간기업 사이버보안과 개인정보 보호, 재해복구 체계 강화를 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.이번 협약은 코넥시가 보유한 분산형 데이터 재해복구 플랫폼 ‘데이타크’(DatArk)와 정보통신행정연구원의 사이버보안 및 개인정보 보호 컨설팅 역량을 결합해 기관과 기업의 실질적 재해복구 능력을 강화하고, 정보보호 관련 평가 및 감사에 필요한 증빙체계 구축을 지원하기 위해 마련됐다.정보통신행정연구원은 공공기관 및 관공서를",
+    "tags": [],
+    "title": "공공부문 데이터 회복성 강화... 코넥시·정보통신행정연구원, 데이터 재해복구 공동사업 추진",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148239"
+  },
+  {
+    "author": "엄호식 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148235",
+    "published": "2026-12-24T07:20:18+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "글로벌 보안 솔루션 기업 ZKTeco가 다수 인원의 신속한 통과와 정밀 금속 탐지를 지원하는 워크스루(Walk-Through)형 스마트 문형 금속 탐지기 ‘ZK-D3180’을 출시했다.ZK-D3180은 별도의 개별 검색 절차 없이 게이트를 걸어 통과하는 방식으로 금속 물체를 감지하는 보안검색 장비다. 최대 33개의 독립 감지 구역과 500단계 감도 조절 기능을 지원해 신체 어느 위치에서 금속이 감지됐는지 정밀하게 파악한다.워크스루 방식은 자동 탐지를 통해 휴대용 금속 탐지기 검색 부담을 줄이고 출입 동선을 효율적으로 관리할 수 있어",
+    "tags": [],
+    "title": "ZKTeco, 33개 독립 감지 구역 지원하는 워크스루형 금속 탐지기 ‘ZK-D3180’ 출시",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148235"
+  },
+  {
+    "author": "한세희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148238",
+    "published": "2026-12-24T07:17:49+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "인공지능(AI)과 드론, 지능형 폐쇄회로(CC)TV는 시민의 일상을 어떻게 더 안전하게 지킬 수 있을까. 첨단 기술을 활용해 위험을 일찍 발견하되, 현장의 판단과 책임은 사람에게 남겨야 한다는 제언이 대구에서 나왔다.‘시민의 일상을 지키는 가장 따뜻한 기술–AI 시대, 시민안전과 과학치안의 미래 전략’을 주제로 한 특별기획세미나가 한국행정학회 공공안전행정연구회 등 주관으로 24일 대구약령시 한방의료체험타운 6층 세미나실에서 열렸다. 이순동 제1기 경상북도 자치경찰위원장과 장병욱 대구광역시재향경찰회장, 채희창 대구중부경찰서장이 축사했",
+    "tags": [
+      "AI"
+    ],
+    "title": "기술은 위험을 먼저 보고, 경찰은 사람을 지켜야... 대구서 AI 시대 과학치안 세미나",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148238"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148233",
+    "published": "2026-12-24T07:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "“운송장에 기재된 우편번호가 실제 운영 중인 배송 구역과 일치하지 않아 배송이 중단됐습니다.”연말연시 택배량이 늘어나는 시점을 노려 CJ대한통운 등 택배사를 사칭한 스미싱 공격이 기승을 부리고 있다. 24일 SNS 등에선 CJ대한통운을 사칭한 스미싱 공격을 당했다는 경험담을 어렵지 않게 찾을 수 있다. 문자메시지는 택배 안내, 배송 보류, 재배송 신청 등을 이유로 링크에 접속해 주소 등 개인정보를 수정하라고 안내하지만, 이는 피싱 사이트로 연결된다. 개인정보를 입력하면 이를 빼가는 수법이다. 보관 기한이 지나면 반송된다고 하는 등",
+    "tags": [
+      "피싱"
+    ],
+    "title": "연말 선물 택배로 위장한 ‘스미싱’ 주의보... 피싱 사이트서 정보 빼간다",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148233"
+  },
+  {
+    "author": "엄호식 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148234",
+    "published": "2026-12-24T06:13:50+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "글로벌 스마트홈 브랜드 타포(Tapo)가 Matter와 듀얼 밴드 Wi-Fi 6를 지원하는 4K 800만 화소 AI 홈카메라 ‘Tapo C260 V2’를 국내에 출시했다.신제품은 기존 Tapo C260의 4K 화질과 AI 감지 기능을 유지하면서 스마트홈 연동성과 무선 연결을 강화한 것이 특징이다. 스마트홈 연결 표준인 Matter를 새롭게 지원해 호환 컨트롤러 기반의 다양한 플랫폼과 연동할 수 있다. 실시간 영상 확인, 양방향 오디오, 회전·줌 제어 등 지원 기능은 플랫폼과 펌웨어 버전에 따라 달라진다.무선 규격은 기존 듀얼 밴드",
+    "tags": [],
+    "title": "타포, Matter·Wi-Fi 6 지원 4K AI 홈카메라 ‘Tapo C260 V2’ 국내 출시",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148234"
+  },
+  {
+    "author": "한세희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148232",
+    "published": "2026-12-24T05:27:43+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "올해 상반기 통화 상대방 전화번호나 통화 시간 등 통신사실확인자료를 수사기관에 제공한 건수가 작년 같은 기간보다 30% 가까이 증가한 것으로 나타났다. 과학기술정보통신부는 110개 전기통신사업자가 제출한 올해 상반기 통신사용자정보와 통신사실확인자료 제공, 통신제한조치 협조 현황을 집계해 24일 발표했다. 이 기간 검찰, 경찰, 국정원 등 수사 기관에 제공된 통신이용자정보는 전화번호 수 기준 143만4333건으로 전년 같은 기간보다 4.8% 줄었다. 통신이용자정보는 이용자 성명, 주민등록번호, 주소, 가입 및 해지 일자, 전화번호,",
+    "tags": [],
+    "title": "상반기 수사기관에 대한 통신사실확인자료 제공 27.5% 증가... 통화 상대방, 통화 시간 등 파악",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148232"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148208",
+    "published": "2026-12-24T04:38:15+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "“올해는 너무나 많은 기술의 발전이 상상하지 못한 속도로 쓰나미처럼 밀려온 한 해였다. 2027년은 보안의 설계 자체를 재편해야 할 시점이다. 사람 중심으로 설계했던 보안 체계를 인공지능(AI) 에이전트와 소프트웨어, 로봇까지 아우르는 형태로 바꿔야 한다.”24일 이정아 라온시큐어 대표는 와 인터뷰에서 이같이 강조했다. 이 대표는 내년 사이버보안 변화의 핵심 키워드로 △AI 에이전트 △양자 보안 △REA(Reverse Engineer Anything) 등 세 가지를 꼽았다. AI가 스스로 판단하고 여러 시스템에 접근해 업",
+    "tags": [
+      "AI"
+    ],
+    "title": "AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148208"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148191",
+    "published": "2026-12-24T04:30:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "영국 집권 노동당이 22일(현지시각) 데이터 침해 사고를 확인하고, 일부 당원에게 개인정보를 누군가 열람했을 수 있다고 알렸다.노동당은 당원들에게 보낸 이메일에서 당원과 지지자의 개인정보 일부가 침해됐다고 밝혔다. 이번 사고로 온라인 선거운동 도구와 당원 관리 도구는 가동을 멈췄다. 노동당은 핵심 당원 관리·후원 시스템과 그 안의 금융 정보엔 누구도 무단 접근하지 않았다고 설명했다. 다만 당의 다른 디지털 시스템에 있던 일부 데이터엔 누군가 접근했고, 여기엔 앞서 당에 제공된 개인정보 일부도 들어 있었다고 밝혔다.일부 수신자에게 따",
+    "tags": [
+      "금융"
+    ],
+    "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148191"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148230",
+    "published": "2026-12-24T04:23:35+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "인공지능(AI) 학습 플랫폼 콴다(QANDA)를 운영하는 에듀테크 스타트업 메스프레소에서 12만명 이상의 개인정보 유출 사고가 발생했다. 당초 9500여명 개인정보 유출 사고로 조사를 하던 중 추가 유출이 확인된 것이다. 매스프레소는 “17일 외부 공격자가 콴다 시스템에 침입해 회원 개인정보를 조회한 사고와 관련해 조사를 이어가다가 같은 침입으로 회원 11만5258명의 개인정보가 추가로 유출된 것을 확인했다”고 24일 공지했다. 앞서 매스프레소는 17일 내부 시스템 해킹으로 회원 9490명의 개인정보가 유출됐다고 밝힌 바 있다. 이",
+    "tags": [
+      "AI"
+    ],
+    "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148230"
+  },
+  {
+    "author": "강현주 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148228",
+    "published": "2026-12-24T03:46:36+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "한국정보보호산업협회(KISIA, 회장 김진수)는 한국자율제조플랫폼협회(KAMPA, 회장 이상호)와 제조산업의 보안 강화 및 제조보안 솔루션 개발·보급확산을 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.두 기관은 △제조산업 정보보안 및 OT 보안 강화를 위한 공동 기술개발 및 사업 발굴 △제조특화 보안솔루션 개발·실증·사업화 △회원사 간 기술교류 및 비즈니스 매칭 △정부 제조혁신 지원사업과 연계한 솔루션 보급확산 등을 단계적으로 추진해 나갈 계획이다. 이와 함께 제조기업 보안진단 및 전문인력 양성, 제조보안 기술표준·가이드라인",
+    "tags": [],
+    "title": "제조 플랫폼과 정보보호의 만남... KISIA-KAMPA, 제조보안 생태계 조성 협력",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148228"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
+    "published": "2026-12-24T16:41:28+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "남양주시 교통약자이동지원센터에서 바우처택시 관제시스템의 데이터가 훼손되는 사고가 발생했다. 장애인 등 교통약자의 개인정보뿐 아니라 백업 파일까지 손상되면서 이동지원 서비스가 일시 중단됐다.센터의 22일자 개인정보 훼손 사고 안내문에 따르면, 지난 12월 19일 오후 6시 15분경 관제시스템의 보안을 강화하기 위한 서버 교체 작업 중 데이터가 훼손됐다.백업 파일도 손상돼 즉각적인 데이터 복원이 불가능했으며, 결국 20일부터 바우처택시 서비스가 일시 중단됐다.바우처택시는 보행에 어려움을 겪는 장애인 등 교통약자의 이동을 지원하는 서비스",
+    "tags": [],
+    "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210487"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
+    "published": "2026-12-24T16:14:18+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "가톨릭관동대학교 국제성모병원에서도 한국신용카드결제(KOCES) 해킹 사고로 환자 개인정보가 유출된 사실이 확인됐다. 결제 서비스 제공업체의 보안 사고가 의료기관의 개인정보 유출로 이어진 사례다.국제성모병원의 23일자 개인정보 유출 사고 안내문에 따르면, 지난 12월 12일 오전 11시 24분경 외부 공격자가 한국신용카드결제의 가맹점 업무 시스템인 스마트RPA(SmartRPA)에 무단으로 접근해 해당 시스템에서 관리하던 정보가 유출됐다.국제성모병원은 카드 결제와 현금영수증 발급 업무에 한국신용카드결제의 서비스를 이용해 왔다.병원은 사",
+    "tags": [
+      "금융"
+    ],
+    "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210484",
+    "published": "2026-12-24T15:50:40+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "글로벌 IT 기업 델의 한국법인 델인터내셔널이 고객 1만6,420명의 개인정보 유출 사고와 관련해 6억3,400만 원의 과징금 처분을 받았다. 해커의 공격으로 응용프로그램 인터페이스(API) 호출량이 평상시보다 최대 10만 배까지 증가했지만 회사는 한 달 넘게 이를 탐지하거나 대응하지 못한 것으로 드러났다.개인정보보호위원회(위원장 송경희)는 지난 23일 제25회 전체회의를 열고 개인정보보호법상 안전조치 의무를 위반한 델인터내셔널에 과징금 6억3,400만 원과 공표명령을 부과하기로 의결했다고 24일 밝혔다.◇ 탈취 계정 악용해 고객지",
+    "tags": [],
+    "title": "API 호출량 10만 배 폭증에도 한 달 넘게 미탐지…델인터내셔널에 과징금 6억3,400만 원",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210484"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210483",
+    "published": "2026-12-24T15:44:21+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "이반티(Ivanti)의 클라우드 IT 서비스 관리 시스템에 보관된 인증정보가 고객사의 마이크로소프트(MS) 클라우드 침해로 이어졌다. 마이크로소프트는 12월 22일 공개한 조사 보고서에서 공격자가 탈취한 연동 키로 고객 환경에 들어간 뒤, 다른 애플리케이션에 새 인증키를 추가해 실제 로그인에 사용했다고 밝혔다.최초 진입에 쓰인 키는 고객사가 이반티 서비스와 자사 시스템을 연결하기 위해 맡긴 인증정보였다. 직원이 비밀번호를 입력하지 않아도 애플리케이션이 부여받은 권한으로 메일 등 다른 서비스에 접속할 수 있게 해주는 키다. 이반티는",
+    "tags": [],
+    "title": "이반티 연동 키로 고객사 MS 클라우드 침입…새로 만든 인증키로 재접속",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210483"
+  },
+  {
+    "author": "우진영 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
+    "published": "2026-12-24T15:36:27+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "미국 네브래스카주 오마하시와 더글러스카운티는 12월 13일부터 행정 서비스에 차질을 빚은 원인이 랜섬웨어 공격이었다고 밝혔다. 존 유잉 주니어 오마하 시장과 로저 가르시아 더글러스카운티 의회 의장은 22일(현지시간) 공동성명에서 공격자가 자료를 탈취한 사실을 확인했다. 어떤 자료가 빠져나갔는지, 몇 명이 영향을 받았는지는 조사 중이다.공격을 받은 곳은 두 지방정부가 함께 사용하는 전산망이다. 전산망 운영기관인 닷컴(DOTComm)의 데릭 크루즈 최고정보책임자는 공격자가 마이크로소프트 웹서버 환경의 취약점인 ‘네메시스(NemesIIS",
+    "tags": [
+      "랜섬웨어"
+    ],
+    "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210481"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210480",
+    "published": "2026-12-24T15:08:39+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "사이버 위협 인텔리전스 전문기업 스텔스몰(StealthMole)은 오는 2027년 1월 7일 AI 기반 자동화 침투 테스트 프레임워크 ‘아르텍스(ARTEX)’ 실전 교육을 개최한다.최근 인공지능(AI) 기술의 발전으로 사이버 공격 방식이 빠르게 진화하면서 취약점 탐지와 침투 테스트 등 공격형 보안 분야에서도 AI 기술 활용이 확대되고 있다.이번 교육은 최신 사이버 공격 동향과 주요 해킹 사례를 분석하고 AI 에이전트(AI Agent)를 활용한 자동화 침투 테스트 기술에 대한 이해와 실무 활용 역량을 높이기 위해 마련됐다.◆ 최신 해",
+    "tags": [
+      "AI"
+    ],
+    "title": "스텔스몰, AI 기반 자동화 침투 테스트 ‘ARTEX’ 실전 교육 2027년 1월 7일 개최",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210480"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210479",
+    "published": "2026-12-24T15:03:07+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "2027년 공공부문의 서버 구매수요가 올해 예정조사 대비 약 3배로 확대될 것으로 전망되면서 서버보안 시장의 성장 가능성에도 관심이 모아지고 있다.독립리서치 CMIR은 공공부문의 서버 증설과 정부의 계정 및 접근권한 통제 강화 정책이 맞물리면서 공공 서버보안 시장에서 사업 기반을 확보한 SGA솔루션즈(184230)의 성장 기회에 주목했다고 24일 밝혔다.◆ 공공 서버 구매수요 9,432억 원…정보보호 수요 첫 1조 원 돌파과학기술정보통신부가 지난 21일 발표한 ‘2027년 공공부문 SW·ICT 장비·정보보호 수요예보’에 따르면 내년",
+    "tags": [],
+    "title": "CMIR “2027년 공공 서버 구매수요 3배 확대…SGA솔루션즈 서버보안 사업 기회 주목”",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210479"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210478",
+    "published": "2026-12-24T14:59:19+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "데이터를 암호화한 상태에서 연산할 수 있는 완전동형암호(Fully Homomorphic Encryption, FHE) 기술의 첫 국제표준이 제정됐다. 국내 프라이빗 AI 인프라 전문기업 디사일로 소속 연구진이 표준 제정 과정에서 핵심적인 역할을 수행했다.디사일로(대표 이승명)는 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 지난 12월 14일 완전동형암호 국제표준 ‘ISO/IEC 28033-4:2026’을 공식 발간했다고 밝혔다. 완전동형암호 기술을 다루는 국제표준 시리즈 ‘ISO/IEC 28033’ 가운데 처음으로 발간된",
+    "tags": [],
+    "title": "완전동형암호 첫 ISO·IEC 국제표준 제정…디사일로 연구진 핵심 역할",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210478"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210476",
+    "published": "2026-12-24T14:54:54+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "한국정보보호산업협회(KISIA, 회장 김진수)는 한국자율제조플랫폼협회(KAMPA, 회장 이상호)와 제조산업의 보안 강화 및 제조보안 솔루션 개발·보급 확대를 위한 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 제조산업의 디지털 전환과 인공지능(AI) 기반 자율제조 확산에 따라 증가하는 사이버보안 위협에 공동 대응하고, 정보보호 전문기업과 제조기업 간 협력을 통해 제조현장에 특화된 보안 생태계를 조성하기 위해 마련됐다.◆ 제조특화 보안솔루션 공동 개발부터 실증·사업화까지 협력양 기관은 이번 협약을 바탕으로 △제조산업 정보보안 및",
+    "tags": [
+      "AI"
+    ],
+    "title": "KISIA-KAMPA, AI 자율제조 시대 보안 강화…제조보안 생태계 조성 맞손",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210476"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
+    "published": "2026-12-24T14:51:14+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "AI 기반 융합보안 전문기업 지슨(대표 한동진)은 무선백도어 해킹 탐지 시스템 ‘ALPHA-H6G’에 대해 조달청과 우수조달물품 제3자단가계약을 체결했다고 23일 밝혔다.지슨에 따르면 무선백도어 해킹 탐지 제품이 나라장터 종합쇼핑몰에 등록된 것은 이번이 처음이다. 이번 계약으로 공공기관은 2028년 9월 18일까지 구매 금액에 관계없이 수의계약을 통해 해당 제품을 도입할 수 있다.제3자단가계약은 조달청이 공급기업과 사전에 단가를 정해 계약을 체결하는 방식이다. 공공기관은 별도의 입찰이나 가격 협상 없이 나라장터 종합쇼핑몰을 통해 납",
+    "tags": [],
+    "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210475"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210474",
+    "published": "2026-12-24T13:36:01+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "대웅제약 그룹사이자 IT 솔루션 전문기업인 아이디에스앤트러스트(IDS&TRUST)의 전사적자원관리(ERP) 시스템에서 침해사고가 발생했다. 이번 사고로 전·현직 임직원과 협력사, 거래처 관계자의 개인정보가 외부로 유출됐을 가능성이 있는 것으로 확인됐다.데일리시큐가 24일 아이디에스앤트러스트 공식 홈페이지에 게시된 침해사고 안내문을 확인한 결과, 회사는 지난 12월 11일 ERP 시스템에서 침해 정황을 발견하고 긴급 대응에 나섰다.◇ 전·현직 임직원 및 협력사 관계자 개인정보 유출 가능성회사 측이 공개한 유출 가능 개인정보는 전·현직",
+    "tags": [],
+    "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210474"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
+    "published": "2026-12-24T13:18:50+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "전국은행연합회가 해킹 공격을 받아 대출모집인 약 5만9,000명의 개인정보가 유출됐다. 유출 정보에는 이름과 휴대전화번호뿐 아니라 주민등록번호와 일부 대출모집인의 등록심사 관련 증빙서류에 기재된 정보도 포함됐다.은행연합회는 대출모집인 조회 시스템에 대한 외부 침해로 개인정보가 유출된 사실을 확인하고 관계기관 신고와 피해자 개별 통지를 진행했다고 24일 밝혔다.◇ 21일 외부 비정상 접근…22일 새벽 개인정보 유출 확인이번 침해사고는 지난 12월 21일 발생했다. 은행연합회는 22일 새벽 보안관제 시스템에서 이상징후를 탐지했으며, 같",
+    "tags": [
+      "금융"
+    ],
+    "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210473"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "published": "2026-12-24T09:24:19+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+    "tags": [],
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "published": "2026-12-24T09:24:16+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+    "tags": [],
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "published": "2026-12-24T06:32:03+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+    "tags": [],
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+  },
+  {
+    "author": "Sergiu Gatlan",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "published": "2026-12-24T10:50:25+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+    "tags": [],
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+  },
+  {
+    "author": "Sergiu Gatlan",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "published": "2026-12-24T09:49:51+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+    "tags": [],
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "published": "2026-12-24T00:00:00+00:00",
+    "severity": "info",
+    "source": "The Record",
+    "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+    "tags": [],
+    "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+    "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+  },
+  {
+    "author": "Igor Andreev, Ilya Denisenko",
+    "category": "research",
+    "id": "https://kasperskycontenthub.com/securelist/?p=122477",
+    "published": "2026-12-24T08:00:08+00:00",
+    "severity": "info",
+    "source": "Kaspersky Securelist",
+    "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+    "tags": [],
+    "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+    "url": "https://securelist.com/operation-system-vulnerability-management/122477/"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMiakFVX3lxTE5YaWhsRDdYUWhQX1hCcW05SWR5Rm9iazZKMXNnakVtM0pnUkZBeXNSY3k3ZWp3Zm9tUHdtMWp1T2ZnZFZxUUZaejE1b3owQXZ0QlFQcFFyckc3MGZ2clFYcVZuY0h5eUU1a0E",
+    "outlet": "OpenAI",
+    "published": "2026-12-23T04:29:52+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "OpenAI의 안전성 입증서 활용 방식과 최근 변화",
+    "tags": [],
+    "title": "OpenAI의 안전성 입증서 활용 방식과 최근 변화",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YaWhsRDdYUWhQX1hCcW05SWR5Rm9iazZKMXNnakVtM0pnUkZBeXNSY3k3ZWp3Zm9tUHdtMWp1T2ZnZFZxUUZaejE1b3owQXZ0QlFQcFFyckc3MGZ2clFYcVZuY0h5eUU1a0E?oc=5"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMiU0FVX3lxTE02S2hwVkd3bFpiSXR2MGFMZmEySkt3REYtajh0QkZES2FuMWNlMk1BWWI1dVVyVU5WVTNRZUJFN2w3OE0ydzdsWDgxZktMWkd1LVUw",
+    "outlet": "유스연합",
+    "published": "2026-12-24T03:53:26+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "Google, 방어적 사이버보안용 ‘Gemini Helium’ 일반 제공",
+    "tags": [],
+    "title": "Google, 방어적 사이버보안용 ‘Gemini Helium’ 일반 제공",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02S2hwVkd3bFpiSXR2MGFMZmEySkt3REYtajh0QkZES2FuMWNlMk1BWWI1dVVyVU5WVTNRZUJFN2w3OE0ydzdsWDgxZktMWkd1LVUw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMiS0FVX3lxTE1NNjhiSHFidkxCQjZDODBsUkhiMkdIY1dGa1pBeUxkZTVtaDJvdE9tWFVIOTZySnhnc2NFN2FBdFE0RXo5NUJXUnh6NA",
+    "outlet": "GeekNews",
+    "published": "2026-12-23T23:39:32+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+    "tags": [],
+    "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NNjhiSHFidkxCQjZDODBsUkhiMkdIY1dGa1pBeUxkZTVtaDJvdE9tWFVIOTZySnhnc2NFN2FBdFE0RXo5NUJXUnh6NA?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMia0FVX3lxTE90cWJFNmZRaHpYQXBRQmFVQWVTdXVHZzVTa0VnZUdvX1lxR1UxY3NPUzk2ZEhaVzJwX3M2bzhSLVFyb0lQNmhQQ0U5NFZ6WnN6dmRncktzZmc5d2liZ2drMzZpM2ZPQ2hDZTNV0gFvQVVfeXFMTmUycExoUmNrU3JxbnMxMS1La2FJdHh5REZtMmNKLXlnTmE1M3I4ZzByQVRFWnQwN0k1TklVbVFSc0Jua3ZLczhwdUFySkE5dkd3Q2RnRlk1UTBJa0Y1c0VyX3g0XzZvNWFWUDNzN3JF",
+    "outlet": "한국보험신문",
+    "published": "2026-12-24T01:05:50+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 내년 금융사 보안 진단 확대… AI 위협 대응도 점검",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 내년 금융사 보안 진단 확대… AI 위협 대응도 점검",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90cWJFNmZRaHpYQXBRQmFVQWVTdXVHZzVTa0VnZUdvX1lxR1UxY3NPUzk2ZEhaVzJwX3M2bzhSLVFyb0lQNmhQQ0U5NFZ6WnN6dmRncktzZmc5d2liZ2drMzZpM2ZPQ2hDZTNV0gFvQVVfeXFMTmUycExoUmNrU3JxbnMxMS1La2FJdHh5REZtMmNKLXlnTmE1M3I4ZzByQVRFWnQwN0k1TklVbVFSc0Jua3ZLczhwdUFySkE5dkd3Q2RnRlk1UTBJa0Y1c0VyX3g0XzZvNWFWUDNzN3JF?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiaEFVX3lxTFA3TU5USjluQ2R0djkwckNXeFJGM0xQR3hYdTdockY5a2FBUFdMWXJBUGc2QVYtaGtiaXJvWW1sMDRLYk5jX0hmbVZUVWMzV2FFWnFfeWdZYVdTLXBJeXB2QWlkSUdhTTNu",
+    "outlet": "테크월드",
+    "published": "2026-12-24T07:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "해킹 시달린 금융권, '보안 강화' 속도…2027년 AI 위협 대응체계 재편",
+    "tags": [
+      "금융"
+    ],
+    "title": "해킹 시달린 금융권, '보안 강화' 속도…2027년 AI 위협 대응체계 재편",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TU5USjluQ2R0djkwckNXeFJGM0xQR3hYdTdockY5a2FBUFdMWXJBUGc2QVYtaGtiaXJvWW1sMDRLYk5jX0hmbVZUVWMzV2FFWnFfeWdZYVdTLXBJeXB2QWlkSUdhTTNu?oc=5"
+  },
+  {
+    "category": "news",
+    "id": "fsec:242:12163",
+    "published": "2026-12-24T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "안녕하세요. 금융보안원 보안연구부입니다. 디지털 금융 전반의 흐름과 변화를 파악하는데 도움이 되고자 2026년도 하반기 「Digital Finance Insight」(舊 전자금융과 금융보안)을 발간하였습니다. 1. [Leading Article] - 금융권 AI 활용 관련 주요 규제 동향 및 대응 방안 2. [Digital Finance] - AI Agent가 결제하는 시대: 지급결제의 구조 변화와 안전한 거래를 위한 금융권의 과제 3. [Tech] - AI 에이전트의 사이버공격 금융권 대응 기술 4. [Security] - 금융권",
+    "tags": [
+      "금융"
+    ],
+    "title": "「Digital Finance Insight」(2026-2H) 발간",
+    "url": "https://www.fsec.or.kr/bbs/detail?menuNo=242&bbsNo=12163"
+  },
+  {
+    "category": "news",
+    "id": "fsec:244:12162",
+    "published": "2026-12-24T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "본 보고서는 고성능AI 등장에 따른 디지털자산 관련 해킹 확산 위협에 대한 추세를 심층 분석하였으며, 고성능AI에 따른 공격 환경 변화와 디지털자산 특징에 따른 고성능 AI 해킹의 확산 위협, 공격 전망 등의 내용을 담고있는 인텔리전스 보고서입니다.",
+    "tags": [],
+    "title": "디지털자산 관련 위협 분석 인텔리전스 보고서(DeepChain Vol.2)",
+    "url": "https://www.fsec.or.kr/bbs/detail?menuNo=244&bbsNo=12162"
+  },
+  {
+    "category": "news",
+    "id": "fss:200218:250642",
+    "published": "2026-12-24T00:00:00+00:00",
+    "severity": "info",
+    "source": "금융감독원",
+    "summary": "",
+    "tags": [],
+    "title": "새도약기금 대부업권 참여를 확대하여 지원의 사각지대를 해소하겠습니다.",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250642&menuNo=200218"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMigAFBVV95cUxQZk10dnFHOHFMN0tzaXB5T3d4WV9ReW9Pd0xoM0hJVU4tbk1ZcWY0cWZKVTBNaUU1QWlHenVqZTJkV3BtTmh6aHp6a2l1anI3QjRMMzZ0cjVQQzlIQkdUNHBfd3pnTVMyUW9Hdm9JQ1VNTkU5UUE3OVRWM2l5S3dPNw",
+    "outlet": "이데일리",
+    "published": "2026-12-24T06:58:17+00:00",
+    "severity": "info",
+    "source": "금융결제원",
+    "summary": "금융결제원 \"토큰화 국채, 한은 적격담보·RP대상증권 인정 검토해야\"",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융결제원 \"토큰화 국채, 한은 적격담보·RP대상증권 인정 검토해야\"",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZk10dnFHOHFMN0tzaXB5T3d4WV9ReW9Pd0xoM0hJVU4tbk1ZcWY0cWZKVTBNaUU1QWlHenVqZTJkV3BtTmh6aHp6a2l1anI3QjRMMzZ0cjVQQzlIQkdUNHBfd3pnTVMyUW9Hdm9JQ1VNTkU5UUE3OVRWM2l5S3dPNw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiWkFVX3lxTFBEZUFGWnpDd2dXSEk4UXFUSWxwZFE4ZktWN3FyZzFXd2JiZTBxbzJvZjlraDlYeXRsRU16UHl4RnRYSFNNTVVuV2ozUl9VR0lpaHdaQWZXd2w3UQ",
+    "outlet": "아주경제",
+    "published": "2026-12-24T08:44:48+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보위, 델인터내셔널에 과징금 6억3400만원…API 이상 징후 한 달 넘게 방치",
+    "tags": [],
+    "title": "개인정보위, 델인터내셔널에 과징금 6억3400만원…API 이상 징후 한 달 넘게 방치",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEZUFGWnpDd2dXSEk4UXFUSWxwZFE4ZktWN3FyZzFXd2JiZTBxbzJvZjlraDlYeXRsRU16UHl4RnRYSFNNTVVuV2ozUl9VR0lpaHdaQWZXd2w3UQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMicEFVX3lxTE1Fcm9qdUp0QmdpbkdSdG1LdzlCeXdoTDVXUHhWZkE2ODRuVkV5THVFY2szT1N4VExEV080cmdJcHRYTVFyZFN1SHBMZ3dQRTN2RW1JY0x2YzJNaDdQcE4ydXZXbGxJSjhKRnVXOHhUVDnSAXRBVV95cUxPTFNWenRsM3BhUFJzb1hSMTNoaFhEalZDWTBtMUpfWmsyQVI4ODFqV2owcHVGN2pDd1pBb2tTWjFoQmRhZF9pLUZPTnBueHM4Sks4bVlHMExacnNqMnpkVWllRHkxSzdwdlliQWplUjRDb21acQ",
+    "outlet": "IT조선",
+    "published": "2026-12-24T08:34:30+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "김형연 의원, 개인정보 위·수탁 책임체계 개선 토론회 개최",
+    "tags": [],
+    "title": "김형연 의원, 개인정보 위·수탁 책임체계 개선 토론회 개최",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Fcm9qdUp0QmdpbkdSdG1LdzlCeXdoTDVXUHhWZkE2ODRuVkV5THVFY2szT1N4VExEV080cmdJcHRYTVFyZFN1SHBMZ3dQRTN2RW1JY0x2YzJNaDdQcE4ydXZXbGxJSjhKRnVXOHhUVDnSAXRBVV95cUxPTFNWenRsM3BhUFJzb1hSMTNoaFhEalZDWTBtMUpfWmsyQVI4ODFqV2owcHVGN2pDd1pBb2tTWjFoQmRhZF9pLUZPTnBueHM4Sks4bVlHMExacnNqMnpkVWllRHkxSzdwdlliQWplUjRDb21acQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiaEFVX3lxTE9GenlwQ2xBM29qRTg1d3h1c2J2alRNSGZ2Z0dzNktYOVRJMV84NDBZbEp1REpDQzU3MDRnM1k4Mk9yUzhVNk8xNGk2ZUJuaUJoZ1RnRzBlQjZHZlJkeHJuNEExYTl3Mjky",
+    "outlet": "레디앙",
+    "published": "2026-12-24T03:41:11+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보위, 아동·청소년 개인정보 보호 강화...디지털 잊힐 권리 법제화 추진",
+    "tags": [],
+    "title": "개인정보위, 아동·청소년 개인정보 보호 강화...디지털 잊힐 권리 법제화 추진",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GenlwQ2xBM29qRTg1d3h1c2J2alRNSGZ2Z0dzNktYOVRJMV84NDBZbEp1REpDQzU3MDRnM1k4Mk9yUzhVNk8xNGk2ZUJuaUJoZ1RnRzBlQjZHZlJkeHJuNEExYTl3Mjky?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiakFVX3lxTFA5U1J1bGVFOG5WTjg5RndYQXNvRVJtc2o0UWw0LXNJWG44b3lDeVl3Z1lhWHZwbVlZTzV5dlNUd0tHT3hDR0RCZmVBTVBNaTBpQmhpSTN6cXBxNWloa3hxb1Q5YmVTdW1FUWc",
+    "outlet": "NK경제",
+    "published": "2026-12-24T01:47:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보위, 개인정보 보호 법규 위반 델인터내셔널에 과징금 6억3400만원 부과",
+    "tags": [],
+    "title": "개인정보위, 개인정보 보호 법규 위반 델인터내셔널에 과징금 6억3400만원 부과",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5U1J1bGVFOG5WTjg5RndYQXNvRVJtc2o0UWw0LXNJWG44b3lDeVl3Z1lhWHZwbVlZTzV5dlNUd0tHT3hDR0RCZmVBTVBNaTBpQmhpSTN6cXBxNWloa3hxb1Q5YmVTdW1FUWc?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiXkFVX3lxTE0zN2s2MmN6WkFqUzNCRXNrOHg4TTN5MUZHemRNY0F3bmUta0Y4c1dYU0tobjFlTXJ2VHE1SW5rczNCOFFTVnlWOWRZTmlTRGJ2S2YwZ2lPSW5pcUNBN3c",
+    "outlet": "한국방송뉴스",
+    "published": "2026-12-24T05:00:54+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "아동·청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게",
+    "tags": [],
+    "title": "아동·청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zN2s2MmN6WkFqUzNCRXNrOHg4TTN5MUZHemRNY0F3bmUta0Y4c1dYU0tobjFlTXJ2VHE1SW5rczNCOFFTVnlWOWRZTmlTRGJ2S2YwZ2lPSW5pcUNBN3c?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiakFVX3lxTE9PY09pdkVGcExQWVRaYnU2YmxWOVhUaVdkV1B6aFF1NkJFTF9WMkhILUhsVzBtbTczRm14MjY1ekozd21uODJNLVRGc1hKNVE0UjhyRUJ4MmJqalNmUUl3LUxnUURadXBwdGc",
+    "outlet": "뉴스티앤티",
+    "published": "2026-12-24T04:23:08+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "델인터내셔널, 개인정보 1만 6420명 유출…과징금 6억 3400만 원",
+    "tags": [],
+    "title": "델인터내셔널, 개인정보 1만 6420명 유출…과징금 6억 3400만 원",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PY09pdkVGcExQWVRaYnU2YmxWOVhUaVdkV1B6aFF1NkJFTF9WMkhILUhsVzBtbTczRm14MjY1ekozd21uODJNLVRGc1hKNVE0UjhyRUJ4MmJqalNmUUl3LUxnUURadXBwdGc?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiW0FVX3lxTE9ISURheUVRZWQzRXB6N2JyaWR1TmZsaHhQV2VXWThTaWFqbTJ5bE1JVkVUX1V6NE80MXg3N3dac0pJUWpHQjhBNmNPT1hDVXZhdHFjeEJrY2FCVlXSAWBBVV95cUxQT3FFY2d6bk1SZ09tekRaajNMRU1mR2hwMXJGUGVLcm9sTzZIRjZTa3dhX3JSeUx2NENsdVU0MzVyWnV3a0lfN1psRHF6T21qRU5Mdng2MGJPdFgyaWZGcFk",
+    "outlet": "연합뉴스",
+    "published": "2026-12-24T05:54:59+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
+    "tags": [
+      "랜섬웨어"
+    ],
+    "title": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ISURheUVRZWQzRXB6N2JyaWR1TmZsaHhQV2VXWThTaWFqbTJ5bE1JVkVUX1V6NE80MXg3N3dac0pJUWpHQjhBNmNPT1hDVXZhdHFjeEJrY2FCVlXSAWBBVV95cUxQT3FFY2d6bk1SZ09tekRaajNMRU1mR2hwMXJGUGVLcm9sTzZIRjZTa3dhX3JSeUx2NENsdVU0MzVyWnV3a0lfN1psRHF6T21qRU5Mdng2MGJPdFgyaWZGcFk?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMickFVX3lxTE5hbWUxNmhBbkpvZUx3ZTMxeHZzVnhrUExJWk1odl9tcmxaeFpMeVBTcXRFUkNlLVdBYnZSMDdIVGpFUm5SN3Y3S3BhRmQ1RnhpVG54ZmxiQXp4enFXNF9OM1FjZXNyWGdEYk8tVXJpdHZOUdIBdkFVX3lxTE5obTFMS1dEdkJ4V2ViT25pX0taaS1UZ3l4MVU3eEkxSmZZZVJmZzR3ZFZpN1VvcmxtcTFrc0FVYWhjWTBpRlRNaFRtY0w1TFNXZ0lZdEtobXNDdmVzNXBPdVdsb1NibVA1YXpqQWIyMHFpeVV2OFE",
+    "outlet": "시사저널e",
+    "published": "2026-12-24T06:31:12+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "[AI가 흔든 2026③끝] 쉬워진 해킹···개인정보 유출도 급증",
+    "tags": [],
+    "title": "[AI가 흔든 2026③끝] 쉬워진 해킹···개인정보 유출도 급증",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hbWUxNmhBbkpvZUx3ZTMxeHZzVnhrUExJWk1odl9tcmxaeFpMeVBTcXRFUkNlLVdBYnZSMDdIVGpFUm5SN3Y3S3BhRmQ1RnhpVG54ZmxiQXp4enFXNF9OM1FjZXNyWGdEYk8tVXJpdHZOUdIBdkFVX3lxTE5obTFMS1dEdkJ4V2ViT25pX0taaS1UZ3l4MVU3eEkxSmZZZVJmZzR3ZFZpN1VvcmxtcTFrc0FVYWhjWTBpRlRNaFRtY0w1TFNXZ0lZdEtobXNDdmVzNXBPdVdsb1NibVA1YXpqQWIyMHFpeVV2OFE?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiVkFVX3lxTE5MR0U1M0N2OXc1NDBQUk9pQV9IWFhYc0dlQVg4bzMyUHVXUzFoLXRSWWJGMXVSMzFjSlRzUVBSSTZ3MEJMT29Icnk3WVdoSTBGRnB6U1Bn",
+    "outlet": "지디넷코리아",
+    "published": "2026-12-24T07:15:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "솔리데오, 전자문서유통플랫폼 ‘PINO’ ISMS-P 인증 획득",
+    "tags": [],
+    "title": "솔리데오, 전자문서유통플랫폼 ‘PINO’ ISMS-P 인증 획득",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MR0U1M0N2OXc1NDBQUk9pQV9IWFhYc0dlQVg4bzMyUHVXUzFoLXRSWWJGMXVSMzFjSlRzUVBSSTZ3MEJMT29Icnk3WVdoSTBGRnB6U1Bn?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMibEFVX3lxTE1kdHkxUzVNd1I2aWZnazQ4V05vcUUwLUUwcHR0LWlfcE0tc1Z2VmRvVXAzblpfWDItQkJBSTZoZ3BNSUUxNHA1cThWel9DZXBUMmxFVjladlJTWDRRMUpOTTFDeGx3OTQ5Rmliaw",
+    "outlet": "베이비뉴스",
+    "published": "2026-12-24T09:06:49+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "\"자녀 사진 SNS에 올리기 전에\"…정부, '셰어런팅' 보호자 책임 법에 담는다",
+    "tags": [],
+    "title": "\"자녀 사진 SNS에 올리기 전에\"…정부, '셰어런팅' 보호자 책임 법에 담는다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kdHkxUzVNd1I2aWZnazQ4V05vcUUwLUUwcHR0LWlfcE0tc1Z2VmRvVXAzblpfWDItQkJBSTZoZ3BNSUUxNHA1cThWel9DZXBUMmxFVjladlJTWDRRMUpOTTFDeGx3OTQ5Rmliaw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiZkFVX3lxTE82LUhoblZGLTg2YnNkbEhSaFBuY2hWa0g3VEpZSlRPRFYxbHUwSjRmRkZORXFkNzYzTjRlR0ZnLXQ5SlFPSERQUE1seFpDUV9uaG8wdUlDMkR6Zlg4ZjdtNXVfeTFYZw",
+    "outlet": "비건뉴스",
+    "published": "2026-12-24T06:59:43+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보위, 델인터내셔널에 과징금 6억3400만원 의결",
+    "tags": [],
+    "title": "개인정보위, 델인터내셔널에 과징금 6억3400만원 의결",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82LUhoblZGLTg2YnNkbEhSaFBuY2hWa0g3VEpZSlRPRFYxbHUwSjRmRkZORXFkNzYzTjRlR0ZnLXQ5SlFPSERQUE1seFpDUV9uaG8wdUlDMkR6Zlg4ZjdtNXVfeTFYZw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiVkFVX3lxTE1GaVZYbHhlcnl2cC1ETE14b2VKZDN1bjRpa0pidG5FeEJWS0JnOS1za005V1l6MmFoUjM1TnVxTjdoWEdkQ0c3YW04V0U1QlptSURLRXp3",
+    "outlet": "중앙일보",
+    "published": "2026-12-24T04:44:02+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "엄마가 페북에 올린 딸 사진…자녀가 삭제 원하면 정부가 지원",
+    "tags": [],
+    "title": "엄마가 페북에 올린 딸 사진…자녀가 삭제 원하면 정부가 지원",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GaVZYbHhlcnl2cC1ETE14b2VKZDN1bjRpa0pidG5FeEJWS0JnOS1za005V1l6MmFoUjM1TnVxTjdoWEdkQ0c3YW04V0U1QlptSURLRXp3?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiaEFVX3lxTE1jMmkyLTV1dF9aMHZyNl9WRmFBVEdET1VYN0V6NUJwNnBFZXNmeVZVN255aTRPcUtNYmJ1TGhHNWpHanI2S1NqSnVOUmh0R0J0SUhlb2NqNEE0ZVRUNUJhZkYxdG9aR1Rn",
+    "outlet": "동양뉴스",
+    "published": "2026-12-24T08:01:37+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "'안전조치 의무 위반' 델인터내셔널 과징금 6억3400만원",
+    "tags": [],
+    "title": "'안전조치 의무 위반' 델인터내셔널 과징금 6억3400만원",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMmkyLTV1dF9aMHZyNl9WRmFBVEdET1VYN0V6NUJwNnBFZXNmeVZVN255aTRPcUtNYmJ1TGhHNWpHanI2S1NqSnVOUmh0R0J0SUhlb2NqNEE0ZVRUNUJhZkYxdG9aR1Rn?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiV0FVX3lxTFAyTFhCX1FXREpzRmlxOXZCTVRwc0FSQXpfMEZPQXpJSUdkZXdOMlVobThrdkN6bWNLUERaWWxvLW1HRHY0dXFabEdheTBQaVhpX3pLeGJmb9IBU0FVX3lxTE44XzF3eEVRc2tHYmVOU3NtU2Z5cFpvNG52SDU4LTRFaVlzWk56Z1BmRTFJTnlUYVgxZTVmUEw1X2dXUGVtWnR3cXdYaXpUcVlXcHd3",
+    "outlet": "KPI뉴스",
+    "published": "2026-12-24T06:31:53+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "선관위, CCTV로 직원 비위 조사 가능해져…상시 감시는 제한",
+    "tags": [],
+    "title": "선관위, CCTV로 직원 비위 조사 가능해져…상시 감시는 제한",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyTFhCX1FXREpzRmlxOXZCTVRwc0FSQXpfMEZPQXpJSUdkZXdOMlVobThrdkN6bWNLUERaWWxvLW1HRHY0dXFabEdheTBQaVhpX3pLeGJmb9IBU0FVX3lxTE44XzF3eEVRc2tHYmVOU3NtU2Z5cFpvNG52SDU4LTRFaVlzWk56Z1BmRTFJTnlUYVgxZTVmUEw1X2dXUGVtWnR3cXdYaXpUcVlXcHd3?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMibEFVX3lxTE9TX1JUWFFSR1ZIT1U5ZWVSd1FLWXg2MzNVSUNwYnhsSURhQTBCb1ZYOVdJQzd6LXhkZW16dExNYkR0ZjRYR0tBYTFOSDVScUFXTmJLNE9KcXBxYjVyNXNtMm1Ddk5PQ2FEN19KXw",
+    "outlet": "와이드경제",
+    "published": "2026-12-24T02:05:25+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "부모가 올린 어린 시절 사진도 삭제 지원…개인정보위, '지우개 서비스' 확대 추진",
+    "tags": [],
+    "title": "부모가 올린 어린 시절 사진도 삭제 지원…개인정보위, '지우개 서비스' 확대 추진",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TX1JUWFFSR1ZIT1U5ZWVSd1FLWXg2MzNVSUNwYnhsSURhQTBCb1ZYOVdJQzd6LXhkZW16dExNYkR0ZjRYR0tBYTFOSDVScUFXTmJLNE9KcXBxYjVyNXNtMm1Ddk5PQ2FEN19KXw?oc=5"
   }
 ]
