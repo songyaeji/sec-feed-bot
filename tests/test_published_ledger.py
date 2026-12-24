@@ -10,7 +10,7 @@
 import json
 import os
 import sys
-from datetime import date
+from datetime import date, timedelta
 from types import SimpleNamespace
 
 import pytest
@@ -314,7 +314,9 @@ def test_empty_url_is_never_a_key():
     cand = _cand("1", "other", "다른 사건", url="")
     assert pl.filter_news([cand], ledger, allow_llm=False, today="2026-11-17") == [cand]
     assert pl.filter_cve_lane([{"id": "c", "title": "x", "url": ""}], ledger) != []
-    merged = pl.merge([ledger[0]], [dict(ledger[0], title="c", title_ko="다")])
+    # merge는 실제 오늘 기준 30일로 prune한다. 고정 날짜를 쓰면 시간이 지나 깨진다
+    recent = dict(ledger[0], date=date.today().isoformat())
+    merged = pl.merge([recent], [dict(recent, title="c", title_ko="다")])
     assert len(merged) == 2
 
 
@@ -335,16 +337,18 @@ def test_stale_followup_fields_are_cleared(monkeypatch):
 def test_urgent_cards_are_recorded_and_compared(monkeypatch):
     urgent = [{"title": "Breaking breach", "summary": "CVE-2026-7777 exploited",
                "url": "https://x/urgent"}]
-    out = pl.record_urgent([], urgent, "2026-11-20")
+    # record_urgent는 실제 오늘 기준 30일로 prune한다. 날짜는 오늘로 잡는다
+    day = date.today().isoformat()
+    out = pl.record_urgent([], urgent, day)
     assert out[0]["lane"] == "urgent" and out[0]["cves"] == ["CVE-2026-7777"]
     assert out[0]["summary"] == "CVE-2026-7777 exploited"
     cand = _cand("1", "Breaking breach", "속보", url="https://x/urgent")
-    assert pl.filter_news([cand], out, allow_llm=False, today="2026-11-20") == []
+    assert pl.filter_news([cand], out, allow_llm=False, today=day) == []
     assert pl.filter_cve_lane([{"title": "CVE-2026-7777", "url": "https://n/7777"}], out) == []
     seen: list[str] = []
     _fake_llm(monkeypatch, {"1": {"verdict": "new", "of": None}}, seen)
     pl.filter_news([_cand("2", "y", "다른 사건")], out)
-    assert "[발행 2026-11-20 긴급] Breaking breach" in seen[0]
+    assert f"[발행 {day} 긴급] Breaking breach" in seen[0]
 
 
 def test_force_digest_excludes_todays_digest_entries():
@@ -379,20 +383,26 @@ def test_cve_lane_drops_sent_url_and_cve():
 def test_record_and_prune():
     news = [{"title": "t", "title_ko": "제목", "summary_ko": "**굵은** 요약이다.",
              "summary": "CVE-2026-3333", "url": "https://n", "followup": True}]
-    out = pl.record([{"date": "2026-09-01", "url": "old"}], news, [], "2026-11-20")
+    # record는 실제 오늘 기준 30일로 prune한다. 날짜는 오늘 기준으로 잡는다
+    day = date.today().isoformat()
+    old = (date.today() - timedelta(days=60)).isoformat()
+    out = pl.record([{"date": old, "url": "old"}], news, [], day)
     assert len(out) == 1  # 30일 넘은 항목 prune
     assert out[0]["summary_ko"] == "굵은 요약이다."
     assert out[0]["summary"] == "CVE-2026-3333"
     assert out[0]["cves"] == ["CVE-2026-3333"] and out[0]["followup"] is True
-    assert pl.record(out, news, [], "2026-11-20") == out  # 같은 날 재기록은 한 줄
+    assert pl.record(out, news, [], day) == out  # 같은 날 재기록은 한 줄
     assert pl.prune([{"date": "2026-10-21"}, {"date": "2026-10-20"}], date(2026, 11, 20)) == [
         {"date": "2026-10-21"}]
 
 
 def test_merge_union_by_date_url():
-    a = [{"date": "2026-11-19", "url": "https://x/1", "title_ko": "로컬"}]
-    b = [{"date": "2026-11-19", "url": "http://www.x/1", "title_ko": "원격"},
-         {"date": "2026-11-18", "url": "https://x/2"}]
+    # merge는 실제 오늘 기준 30일로 prune한다. 날짜는 오늘 기준으로 잡는다
+    today = date.today()
+    d1, d0 = today.isoformat(), (today - timedelta(days=1)).isoformat()
+    a = [{"date": d1, "url": "https://x/1", "title_ko": "로컬"}]
+    b = [{"date": d1, "url": "http://www.x/1", "title_ko": "원격"},
+         {"date": d0, "url": "https://x/2"}]
     merged = pl.merge(a, b)
     assert len(merged) == 2
     assert any(e.get("title_ko") == "로컬" for e in merged)
