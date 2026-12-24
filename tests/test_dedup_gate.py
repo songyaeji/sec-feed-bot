@@ -70,7 +70,7 @@ def test_gate_skips_single_item():
 
 
 def test_gate_parses_groups_and_uses_dedup_model():
-    proc = mock.Mock(returncode=0, stdout='{"result": "{\\"groups\\": [[1,2]]}"}',
+    proc = mock.Mock(returncode=0, stdout='{"structured_output": {"groups": [[1,2]]}}',
                      stderr="")
     items = [_item("a", "A"), _item("b", "B"), _item("c", "C")]
     with mock.patch.dict(os.environ, {"CLAUDE_CODE_OAUTH_TOKEN": "t"}), \
@@ -79,7 +79,8 @@ def test_gate_parses_groups_and_uses_dedup_model():
         assert librarian.dedup_gate(items) == [[1, 2]]
 
     args = run.call_args[0][0]
-    assert args == ["--model", librarian.DEDUP_MODEL]
+    assert args == ["--model", librarian.DEDUP_MODEL,
+                    "--json-schema", librarian._DEDUP_SCHEMA]
     # 신뢰 불가 입력을 다루는 콜 — 도구를 하나도 주지 않는다(인젝션 표면)
     assert "--allowedTools" not in args
 

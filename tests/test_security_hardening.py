@@ -103,7 +103,7 @@ def test_fix_styles_is_text_only(fake_claude):
 
 
 def test_dedup_gate_is_text_only(fake_claude):
-    fake_claude.stdout = _result({"groups": []})
+    fake_claude.stdout = json.dumps({"structured_output": {"groups": []}})
     items = [{"title_ko": "중복표식 하나"}, {"title_ko": "중복표식 둘"}]
     assert librarian.dedup_gate(items) == []
     _assert_text_only(fake_claude.calls[-1], "중복표식 하나")
@@ -175,7 +175,7 @@ def test_claude_env_drops_other_secrets(fake_claude, monkeypatch):
     for name in ("DISCORD_WEBHOOK_URL", "DISCORD_TREND_WEBHOOK_URL", "NVD_API_KEY",
                  "REDDIT_CLIENT_SECRET", "IG_ACCESS_TOKEN", "GITHUB_TOKEN"):
         monkeypatch.setenv(name, "secret-" + name)
-    fake_claude.stdout = _result({"groups": []})
+    fake_claude.stdout = json.dumps({"structured_output": {"groups": []}})
     librarian.dedup_gate([{"title_ko": "가"}, {"title_ko": "나"}])
     env = fake_claude.calls[-1].kw["env"]
     assert not any(v.startswith("secret-") for v in env.values())
