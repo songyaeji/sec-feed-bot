@@ -2,6 +2,7 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [intl-art-univ-breach](topics/2026-10-intl-art-univ-breach.md) 국제예술대학교 홈페이지 해킹 회원 개인정보 유출 (최종갱신일: 2026-10-25)
 - [time4popcorn-updater-disable](topics/2026-10-time4popcorn-updater-disable.md) Time4Popcorn 악성 업데이터 보안연구자 200만 기기 원격 비활성화 (최종갱신일: 2026-10-24)
 - [php-critical-rce-vulnerability](topics/2026-10-php-critical-rce-vulnerability.md) PHP 2개 치명적 취약점 70% 웹사이트 원격코드실행 공격 4일 전부터 진행·북한 정부금융 표적 캠페인 (최종갱신일: 2026-10-24)
 - [litellm-pypi-supply-chain-compromise](topics/2026-10-litellm-pypi-supply-chain-compromise.md) LiteLLM 1.107.0 PyPI·Docker 공급망 공격 자격증명탈취기·백도어 배포·마스터 키 악용 (최종갱신일: 2026-10-24)
@@ -265,7 +266,6 @@
 - [openai-anthropic-un-ai-risk](topics/2026-09-openai-anthropic-un-ai-risk.md) OpenAI·Anthropic CEO UN 안보리 AI 위험 브리핑 (최종갱신일: 2026-09-23)
 - [nextjs-imageresponse-svg-rce](topics/2026-09-nextjs-imageresponse-svg-rce.md) Next.js ImageResponse SVG 입력 원격코드실행 취약점 (최종갱신일: 2026-09-23)
 - [memtensor-supply-chain-npm-pypi](topics/2026-09-memtensor-supply-chain-npm-pypi.md) npm·PyPI 손상된 MemTensor 패키지 sckit 자격증명 탈취 (최종갱신일: 2026-09-23)
-- [malicious-ai-agents-credit-card-skimmer](topics/2026-09-malicious-ai-agents-credit-card-skimmer.md) AI 에이전트 온라인 소매 스키머 60만 신용카드 탈취 (최종갱신일: 2026-09-23)
 - [korea-financial-vuln-response-platform](topics/2026-09-korea-financial-vuln-response-platform.md) 금융권 취약점 공동 대응 성과 3.1배 증가 (최종갱신일: 2026-09-23)
 - [korea-financial-holiday-response](topics/2026-09-korea-financial-holiday-response.md) 금융보안원 추석 연휴 사이버 위협 대응 강화 '주의' 비상태세 (최종갱신일: 2026-09-23)
 - [korea-darkweb-financial-data-sale](topics/2026-09-korea-darkweb-financial-data-sale.md) 9월 다크웹 국내 금융·중고차 금융 고객정보 판매 JB오토리스·MSI·NR캐피탈 (최종갱신일: 2026-09-23)

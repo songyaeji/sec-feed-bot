@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-22 [The Record](https://therecord.media/uk-labor-party-data-breach) — UK 노동당 당원·지지자 개인정보 접근 사건 공식 확인
+- 2026-12-24 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148191) — 영국 노동당 데이터 침해, 당원·지지자 개인정보 일부 무단 접근 확인
 
 ## 관련

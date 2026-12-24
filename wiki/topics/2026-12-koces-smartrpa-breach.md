@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-24 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210486) — 가톨릭관동대학교 국제성모병원도 환자정보 유출, 카드 결제 서비스 위탁사 침해로 의료기관 2차 피해 확산
 - 2026-12-23 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148203) — 한국신용카드결제 SmartRPA 시스템 침해, 암호화된 신용카드번호·개인신용정보 유출
 - 2026-12-23 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210469) — 의료기관 위탁 처리 환자 개인정보 추가 유출 확인
 
