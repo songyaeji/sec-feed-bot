@@ -3054,5 +3054,233 @@
     "tags": [],
     "title": "개인정보위, 아동·청소년 개인정보 보호 개선안 보고",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5leXpHd0lBQ2ZqYXROaHZsa0w1UHlpWkIzTGM5ekwzREZVNUEtOTNvMjk4YmVQa2t1OHgwSU0yblEza1Y3X0UtckJURGxjUQ?oc=5"
+  },
+  {
+    "category": "critical",
+    "id": "CVE-2026-87902",
+    "kev": true,
+    "published": "2026-09-25T00:00:00+00:00",
+    "severity": "critical",
+    "source": "CISA KEV",
+    "summary": "WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution.",
+    "tags": [
+      "RCE"
+    ],
+    "title": "CVE-2026-87902: WordPress Core Remote File Inclusion Vulnerability (WordPress Core)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87902"
+  },
+  {
+    "category": "high",
+    "cvss": 9.6,
+    "id": "CVE-2026-159612",
+    "published": "2026-12-25T00:21:07.753",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cleartext rather than masked, which may result in unintended disclosure of backup database credentials.",
+    "tags": [],
+    "title": "CVE-2026-159612 (CVSS 9.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159612"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-159629",
+    "published": "2026-12-25T03:18:12.523",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can send Metadata PDUs or filestore requests with '../' or '..\\' file names to create, overwrite, rename, or delete files outside the configured root directory.",
+    "tags": [],
+    "title": "CVE-2026-159629 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159629"
+  },
+  {
+    "category": "high",
+    "cvss": 9.9,
+    "id": "CVE-2026-159640",
+    "published": "2026-12-25T03:18:14.733",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.",
+    "tags": [],
+    "title": "CVE-2026-159640 (CVSS 9.9)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640"
+  },
+  {
+    "category": "high",
+    "cvss": 8.3,
+    "id": "CVE-2026-159334",
+    "published": "2026-12-25T01:18:33.670",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A security vulnerability has been detected in HarnessRouter up to 0.44.4. This issue affects some unknown processing of the file ui/src/lib/selfhost-auth.ts of the component Console. The manipulation leads to use of default credentials. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 0.44.5 is capable of addressing this issue. The identifier of the patch is ad67abb6357ef8d1699845cbda12c8692899539d. You should upgrade the affected component.",
+    "tags": [],
+    "title": "CVE-2026-159334 (CVSS 8.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159334"
+  },
+  {
+    "category": "high",
+    "cvss": 8.2,
+    "id": "CVE-2026-159625",
+    "published": "2026-12-25T03:18:11.727",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Kamailio through 6.1.6 contains a stack-based buffer overflow vulnerability in imc_inv_callback() of the imc module that copies room URIs into 256-byte buffers without length checks. Remote attackers can send SIP MESSAGE requests to create a room with an overlong name via #create, then trigger a failed #invite to crash the SIP worker process.",
+    "tags": [],
+    "title": "CVE-2026-159625 (CVSS 8.2)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159625"
+  },
+  {
+    "category": "high",
+    "cvss": 8.2,
+    "id": "CVE-2026-159626",
+    "published": "2026-12-25T03:18:11.910",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_create_request_details() that serializes OCSP requests into a fixed-size buffer without length checks. Remote attackers can present a client certificate with an oversized serialNumber to a TLS frontend running do-ocsp-request, overflowing the heap and crashing the worker process.",
+    "tags": [],
+    "title": "CVE-2026-159626 (CVSS 8.2)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159626"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-159635",
+    "published": "2026-12-25T03:18:13.677",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "PGYER CodeFever before commit 2c86ec4 contains an OS command injection vulnerability in GitCommand::showTagCommit() that allows authenticated users with push permission to execute commands via unquoted tag names. Attackers can push a tag containing shell metacharacters and request the tagList API to run commands with the CodeFever application process privileges.",
+    "tags": [],
+    "title": "CVE-2026-159635 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159635"
+  },
+  {
+    "category": "high",
+    "cvss": 8.0,
+    "id": "CVE-2026-159645",
+    "published": "2026-12-25T03:18:15.717",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Huginn before 2026.12.25 contains an improper removal of sensitive information vulnerability in WebhookAgent#receive_web_request that copies Cookie and Authorization headers into event payloads. Authenticated attackers can create a GET-accepting WebhookAgent recording the Cookie header and lure an administrator to its URL, capturing their session cookie for account takeover.",
+    "tags": [],
+    "title": "CVE-2026-159645 (CVSS 8.0)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159645"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-159691",
+    "published": "2026-12-25T03:18:17.127",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Pages CMS through 2.1.8 contains an incorrect authorization vulnerability in the files route settings branch that only checks for a linked GitHub username via assertGithubIdentity(). Invited collaborators who link any GitHub account can read and write the .pages.yml configuration using the installation token to widen their content, media and action permissions.",
+    "tags": [],
+    "title": "CVE-2026-159691 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159691"
+  },
+  {
+    "author": "원병철 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148241",
+    "published": "2026-12-25T02:46:55+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "서울대학교병원의 카드 결제 서비스를 위탁 운영했던 한국결제네트웍스(KPN)에서 외부인의 비인가 접근에 따른 개인정보 유출 사고가 발생했다.서울대학교병원은 24일 공식 홈페이지를 통해 외부 결제 수탁업체 개인정보 유출 사고 안내문을 게시하고, 사고 개요와 유출 항목, 대응 조치 및 피해 예방 방법 등을 안내했다.이번 사고는 2026년 12월 12일 오전 6시 58분경 한국결제네트웍스(KPN)가 운영하는 가맹점 업무 서비스 시스템(SmartRPA)에 외부인이 비인가 접근하면서 발생했다. 이로 인해 해당 시스템에서 관리하던 일부 고객의",
+    "tags": [
+      "금융"
+    ],
+    "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148241"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148211",
+    "published": "2026-12-25T02:45:59+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "AI로 현대 암호의 바탕인 수학 문제를 공략한 연구 성과가 나오자 오픈AI와 앤트로픽이 관련 연구를 막고 나섰다. 두 회사는 강화된 암호 표준 도입 일정도 2027년 상반기로 앞당겼다.중국 칭화대 박사후연구원 장카이이(Kaiyi Zhang)는 오픈AI의 GPT-6.3 아스트라를 이용해 암호 체계를 떠받치는 수학 문제에서 새로운 접근법을 찾았다. 가상자산 거래와 메신저, 소프트웨어 업데이트를 보호하는 타원곡선암호에서 새 접근법이 나와 눈길을 끌었다. 그의 방법은 현행 타원곡선 체계를 공격하는 기존 기법보다는 아직 느리다.존스홉킨스대",
+    "tags": [],
+    "title": "AI가 암호 수학 문제 파고들자... 오픈AI·앤트로픽, 연구 막고 표준 전환 2027년 상반기로",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148211"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148210",
+    "published": "2026-12-25T02:43:32+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "이반티(Ivanti)가 AI 도구로 자동화한 공격에 클라우드 IT 서비스 관리(ITSM) 플랫폼 전체를 중단한 뒤 아직 복구 시점을 내놓지 못하고 있다. 서비스가 멈추면서 기업 전산 지원 창구들은 업무에 어려움을 겪고 있다.이반티 보안 권고에 따르면 수상한 활동은 17일(현지시각) 클라우드 환경 한 곳에서 처음 포착됐다. 20일엔 다른 여러 환경에서도 수상한 로그인이 잡혔고, 이반티는 ITSM 클라우드 서비스를 모두 멈췄다.이반티는 이번 공격의 성격 탓에 재해복구용 예비 설비로 넘어갈 수도 없었다고 설명했다. 고객사는 처리 중인 지",
+    "tags": [],
+    "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148210"
+  },
+  {
+    "author": "지진솔 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148231",
+    "published": "2026-12-25T01:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "소비자단체의 아동용 AI 챗봇 장난감 8종 조사 결과 부적절한 성적 대화와 위험한 행동을 유도하는 답변이 잇따라 확인되어, 아마존·월마트·메이시스 등 미국 대형 유통업체가 일부 판매를 중단하고 캘리포니아·뉴욕주는 2027년 초부터 제조·판매를 금지하기로 했다. 말하는 AI 인형은 아이와 친구처럼 대화를 나누는 사이 상시 음성 수집을 통해 집 안의 주변 소리까지 수집하고 유해한 답변을 내놓을 우려가 있다. 부모는 AI 장난감 구매 전 물리적 마이크 음소거(OFF) 버튼과 상시 녹음 여부, 클라우드 대화 기록 삭제 기능, 유해 대화 차",
+    "tags": [],
+    "title": "[카드뉴스] \"크리스마스 선물 AI 인형, 우리 아이 비밀도 듣는다?\"… 성적 대화·위험 행동 유도 논란",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148231"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=147972",
+    "published": "2026-12-24T23:10:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "마이크로소프트가 백도어 ‘섀도레이스’(ShadowWraith)를 분석해 최근 공개했다. 섀도레이스를 쓰는 그룹은 러시아 국가 배후 해킹 조직 시크릿 블리자드(Secret Blizzard)의 하위 조직으로 추정된다. 백도어는 공격자가 몰래 드나들려고 심는 악성코드다. 마이크로소프트는 시크릿 블리자드의 또 다른 하위 조직이 쓰는 개발 플랫폼 닷넷 기반 악성코드 ‘프로스티스태시’(FrostyStash)와 난독화 도구 ‘프로스티모프’(FrostyMorph)도 함께 분석했다.시크릿 블리자드는 다른 보안 업체들이 털라(Turla), 스네이크",
+    "tags": [
+      "RCE"
+    ],
+    "title": "원격 코드를 메모리에서 곧장 실행... 마이크로소프트, 러시아 시크릿 블리자드 계열 백도어 해부",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147972"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+    "published": "2026-12-25T14:24:37+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "연세대학교가 지난 10월 대규모 개인정보 유출 사고를 겪은 지 약 두 달 만에 또다시 사이버 공격을 당했다. 이번에는 랜섬웨어 공격으로 추정되는 가운데 일부 구성원의 개인정보가 유출됐을 가능성도 제기됐다. 대표 홈페이지와 학사정보시스템 접속이 제한되면서 성적 발표를 앞둔 재학생들의 불편과 혼란도 커지고 있다.연세대학교는 24일 낮 12시경 대표 홈페이지에 대한 외부의 비정상적인 접근 정황을 확인했다. 이후 금전을 요구하는 취지의 협박성 이메일까지 접수되면서 경찰에 수사를 요청했다.서울경찰청 사이버수사대는 24일 저녁 신고를 접수하고",
+    "tags": [
+      "랜섬웨어"
+    ],
+    "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiZEFVX3lxTE9kTGlHVUVoU1BJd1BkbC1KRndGTk5DOXREak5GaElkR29lUVFZZ0Fwdl9XdkF4T05KU21EOGl0WHBRNWpjc3ZRMm1QNXBVRW9kUU9Zbmd2ZGdrT3VfdHlrdDFjWkQ",
+    "outlet": "서울경제TV",
+    "published": "2026-12-25T00:24:39+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "해킹 사고에 사이버보험 수요 확대…기업 자체 피해 보장 주목",
+    "tags": [
+      "금융"
+    ],
+    "title": "해킹 사고에 사이버보험 수요 확대…기업 자체 피해 보장 주목",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kTGlHVUVoU1BJd1BkbC1KRndGTk5DOXREak5GaElkR29lUVFZZ0Fwdl9XdkF4T05KU21EOGl0WHBRNWpjc3ZRMm1QNXBVRW9kUU9Zbmd2ZGdrT3VfdHlrdDFjWkQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiUkFVX3lxTE80R29qcTFjZkN4SnNvdmtOVm5CUmRYQmZPZ3ZYRmJoYndJNkZqY2hwd0d6bTFUQW1odFJ1LU9WbXdQdXZpV2JuUGg3aGpkTThaM0E",
+    "outlet": "노컷뉴스",
+    "published": "2026-12-25T01:40:05+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "'부모 동의 없는' 아동 정보 수집 막는다…법 개정 추진",
+    "tags": [],
+    "title": "'부모 동의 없는' 아동 정보 수집 막는다…법 개정 추진",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80R29qcTFjZkN4SnNvdmtOVm5CUmRYQmZPZ3ZYRmJoYndJNkZqY2hwd0d6bTFUQW1odFJ1LU9WbXdQdXZpV2JuUGg3aGpkTThaM0E?oc=5"
   }
 ]
