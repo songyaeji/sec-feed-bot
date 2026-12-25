@@ -3282,5 +3282,629 @@
     "tags": [],
     "title": "'부모 동의 없는' 아동 정보 수집 막는다…법 개정 추진",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80R29qcTFjZkN4SnNvdmtOVm5CUmRYQmZPZ3ZYRmJoYndJNkZqY2hwd0d6bTFUQW1odFJ1LU9WbXdQdXZpV2JuUGg3aGpkTThaM0E?oc=5"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-40035",
+    "published": "2026-04-08T22:16:24.010",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "Unfurl before 2026.04 contains an improper input validation vulnerability in config parsing that enables Flask debug mode by default. The debug configuration value is read as a string and passed directly to app.run(), causing any non-empty string to evaluate truthy, allowing attackers to access the Werkzeug debugger and disclose sensitive information or achieve remote code execution.",
+    "tags": [
+      "RCE"
+    ],
+    "title": "CVE-2026-40035 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40035"
+  },
+  {
+    "category": "high",
+    "cvss": 9.1,
+    "id": "CVE-2026-72748",
+    "published": "2026-08-11T13:19:05.813",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "AVideo before 29.1.0 contains an unauthenticated arbitrary file write vulnerability in the aVideoEncoderChunk.json.php endpoint that allows remote attackers to write up to 4 GB of arbitrary content to the server filesystem via HTTP PUT requests without authentication. Attackers can exhaust disk space causing denial of service, poison the video encoding pipeline, or chain this with local file inclusion to achieve remote code execution.",
+    "tags": [
+      "RCE"
+    ],
+    "title": "CVE-2026-72748 (CVSS 9.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72748"
+  },
+  {
+    "category": "high",
+    "cvss": 8.6,
+    "id": "CVE-2026-32857",
+    "published": "2026-03-26T18:16:28.953",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Firecrawl before 2.11.39 contains a server-side request forgery (SSRF) protection bypass vulnerability in the Playwright scraping service where network policy validation is applied only to the initial user-supplied URL and not to subsequent redirect destinations. Attackers can supply an externally valid URL that passes validation and returns an HTTP redirect to an internal or restricted resource, allowing the browser to follow the redirect and fetch the final destination without revalidation, thereby gaining access to internal network services and sensitive endpoints. This issue is distinct from CVE-2024-56800, which describes redirect-based SSRF generally. This vulnerability specifically arises from a post-redirect enforcement gap in implemented SSRF protections, where validation is applied only to the initial request and not to the final redirected destination.",
+    "tags": [],
+    "title": "CVE-2026-32857 (CVSS 8.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32857"
+  },
+  {
+    "category": "high",
+    "cvss": 8.6,
+    "id": "CVE-2026-82645",
+    "published": "2026-08-30T15:16:44.863",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "AVideo before 29.1.0 exposes stream credentials through the plugin/Live/view/Live_restreams/getLiveKey.json.php endpoint. Supplying a 'token' request parameter waives both the Live::canRestream() access gate and the restream ownership check, causing the endpoint to return any restream's stream_key and stream_url (credentials for external platforms such as YouTube, Facebook, and Twitch) without authentication. The token is merely encryptString() of an integer id with no user binding, expiry, or authentication tag. Because encryption uses AES-256-CBC with a deterministic IV and no MAC, and because intval() accepts any string beginning with a digit, an unauthenticated attacker can forge valid tokens using the public encryption oracle in view/url2Embed.json.php, disclosing arbitrary users' stream credentials.",
+    "tags": [],
+    "title": "CVE-2026-82645 (CVSS 8.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82645"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-85160",
+    "published": "2026-09-03T13:06:22.967",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "AVideo before 29.1.0 contains a cross-site request forgery and path traversal vulnerability in stopLive.php that allows attackers to delete directories by exploiting missing token validation and unsanitized key parameter concatenation. Attackers can craft an image tag with a traversal payload like key=../../videos to trigger recursive deletion of the videos directory when an admin visits a malicious page.",
+    "tags": [],
+    "title": "CVE-2026-85160 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85160"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-92578",
+    "published": "2026-09-16T22:18:28.053",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "WWBN AVideo before 29.1.0 contains an authentication bypass vulnerability where the stored password hash is accepted as a valid login credential through two independent code paths in loginFromRequest() and encryptPasswordVerify(). Attackers who obtain the stored users.password hash value can authenticate as any user by submitting the hash directly to login endpoints, completely bypassing password verification.",
+    "tags": [],
+    "title": "CVE-2026-92578 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92578"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-92580",
+    "published": "2026-09-16T22:18:28.333",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "In AVideo before 29.1.0, the CloneSite plugin is vulnerable to stored OS command injection. In plugin/CloneSite/cloneClient.json.php (line ~270) the stored SSH password is substituted into the command string `sshpass -p '{password}' rsync ...` with a plain str_replace and no escaping, so a single quote in the password breaks out of the quoted word and injects arbitrary shell. The password is written through the admin-only endpoint objects/pluginAddDataObject.json.php, whose only CSRF defense (isUntrustedRequest()/forbidIfIsUntrustedRequest()) is a no-op when the request source appears to be loopback — as happens behind a same-host TLS-terminating reverse proxy with $global['trustedProxies'] unset — or when an attacker-controlled application is co-hosted on the same hostname; on HTTPS the session cookie is issued with SameSite=None, so a cross-site POST carries it. An unauthenticated remote attacker can therefore lure an authenticated administrator into planting a malicious password (and an attacker-controlled cloneSiteURL), after which the plugin's documented crontab entry executes the injected command with no further administrator action, as the crontab owner (commonly root or www-data). Exploitation requires the CloneSite plugin to be enabled with the documented crontab installed and one of the above CSRF channels; default single-process Apache deployments are reported as not CSRF-exploitable. This is a residual sink of CVE-2026-41304.",
+    "tags": [],
+    "title": "CVE-2026-92580 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92580"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-92914",
+    "published": "2026-09-17T12:18:30.440",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "AVideo before 29.1.0 LoginControl contains an authentication bypass vulnerability in the PGP second factor verification that compares challenge responses using loose equality against an uninitialized session variable. Attackers with a victim's password can bypass the second factor by sending a parameter-less GET request to verifyChallenge.json.php, which evaluates null == null and marks authentication complete.",
+    "tags": [],
+    "title": "CVE-2026-92914 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92914"
+  },
+  {
+    "category": "high",
+    "cvss": 7.5,
+    "id": "CVE-2026-159363",
+    "published": "2026-12-25T07:18:33.180",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is possible to initiate the attack remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159363 (CVSS 7.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363"
+  },
+  {
+    "category": "high",
+    "cvss": 7.5,
+    "id": "CVE-2026-159364",
+    "published": "2026-12-25T07:18:33.707",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp. Such manipulation of the argument bcEmptyAreaList leads to uncaught exception. It is possible to launch the attack remotely. Upgrading to version 2.2.2 will fix this issue. The name of the patch is 3be7ba23d207fd90b75299bfbf1d8c2cbb1d6b12. It is advisable to upgrade the affected component.",
+    "tags": [],
+    "title": "CVE-2026-159364 (CVSS 7.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159364"
+  },
+  {
+    "category": "high",
+    "cvss": 5.3,
+    "id": "CVE-2026-159365",
+    "published": "2026-12-25T07:18:34.283",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file src/api_server/udr-http2-server.cpp of the component UDR SBI Interface. Performing a manipulation results in interpretation conflict. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159365 (CVSS 5.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159365"
+  },
+  {
+    "category": "high",
+    "cvss": 5.3,
+    "id": "CVE-2026-159538",
+    "published": "2026-12-25T08:19:04.750",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-nef up to 1.5.1/2.2.1. The affected element is an unknown function of the file src/api-server/impl/NFEventNotifyApiImpl.cpp of the component NFEventNotify. This manipulation causes interpretation conflict. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159538 (CVSS 5.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159538"
+  },
+  {
+    "category": "high",
+    "cvss": 5.3,
+    "id": "CVE-2026-159539",
+    "published": "2026-12-25T08:19:05.013",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. The impacted element is the function fetch_all_monitoring_event_subscriptions_handler of the file src/api-server/api/MonitoringEventSubscriptionsApi.cpp of the component 3gpp-monitoring-event API. Such manipulation of the argument ip-addrs/ip-domain/mac-addrs leads to null pointer dereference. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159539 (CVSS 5.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159539"
+  },
+  {
+    "category": "high",
+    "cvss": 5.3,
+    "id": "CVE-2026-159540",
+    "published": "2026-12-25T08:19:05.270",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. This affects the function send_event_exposure_subscribe/send_event_exposure_unsubscribe/send_event_exposure_notify/get_amf_event_exposure_url of the file src/nef_app/nef_client.hpp. Performing a manipulation of the argument http_version results in interpretation conflict. It is possible to initiate the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159540 (CVSS 5.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159540"
+  },
+  {
+    "category": "high",
+    "cvss": 6.5,
+    "id": "CVE-2026-159653",
+    "published": "2026-12-25T09:18:01.807",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.2.2. The affected element is the function handle_itti_message of the file src/amf-app/amf_app.cpp of the component Namf_Communication SBI. This manipulation of the argument ueContextId causes missing authorization. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159653 (CVSS 6.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159653"
+  },
+  {
+    "category": "high",
+    "cvss": 6.5,
+    "id": "CVE-2026-159654",
+    "published": "2026-12-25T10:18:02.577",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability has been found in OpenAirInterface oai-cn5g-udr 2.2.0/2.2.1/2.2.2. The impacted element is the function update_authentication_subscription of the file src/udr_app/database/mysql_db.cpp of the component Nudr_DR. Such manipulation leads to improper neutralization. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159654 (CVSS 6.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159654"
+  },
+  {
+    "category": "high",
+    "cvss": 5.3,
+    "id": "CVE-2026-159655",
+    "published": "2026-12-25T10:18:02.833",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability was found in OpenAirInterface oai-cn5g-udm up to 2.2.1. This affects the function Authentication_5gaka::annex_a_4_33501 of the file src/5gaka/authentication_algorithms_with_5gaka.cpp of the component Nudm_UEAU GenerateAuthData. Performing a manipulation of the argument servingNetworkName results in buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used. Upgrading to version 2.2.2 mitigates this issue. It is advisable to upgrade the affected component.",
+    "tags": [],
+    "title": "CVE-2026-159655 (CVSS 5.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159655"
+  },
+  {
+    "category": "high",
+    "cvss": 5.3,
+    "id": "CVE-2026-159656",
+    "published": "2026-12-25T10:18:03.097",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability was determined in OpenAirInterface oai-cn5g-nef and oai-cn5g-pcf up to 20260820. This impacts an unknown function of the component Npcf_PolicyAuthorization AppSession API/Nnef_EventExposure Subscription API. Executing a manipulation can lead to handling of exceptional conditions. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159656 (CVSS 5.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159656"
+  },
+  {
+    "category": "high",
+    "cvss": 7.5,
+    "id": "CVE-2026-159657",
+    "published": "2026-12-25T10:18:03.357",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown function of the file src/api-server/smf-http2-server.cpp of the component Nsmf_EventExposure Subscriptions API. The manipulation of the argument Event leads to uncaught exception. The attack is possible to be carried out remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "tags": [],
+    "title": "CVE-2026-159657 (CVSS 7.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159657"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-159697",
+    "published": "2026-12-25T11:18:02.863",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "NocoBase @nocobase/plugin-file-manager before 2.2.65 contains an incorrect authorization vulnerability in the attachments:create action that allows authenticated users to modify storage configuration via nested storage associations. Attackers with the default member role can supply updateAssociationValues=storage to rewrite the local storage documentRoot and rename mode, writing uploads to chosen paths and overwriting server modules for remote code execution.",
+    "tags": [
+      "RCE"
+    ],
+    "title": "CVE-2026-159697 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159697"
+  },
+  {
+    "category": "high",
+    "cvss": 8.7,
+    "id": "CVE-2026-159700",
+    "published": "2026-12-25T11:18:03.483",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget that renders unescaped cell values as HTML. Authenticated customers can set their name to a script payload that executes when administrators view tables like coupon redemption history, allowing creation of super user accounts.",
+    "tags": [],
+    "title": "CVE-2026-159700 (CVSS 8.7)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159700"
+  },
+  {
+    "category": "high",
+    "cvss": 8.1,
+    "id": "CVE-2026-159701",
+    "published": "2026-12-25T11:18:03.670",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "TastyIgniter ti-ext-api 4.0.0 before 4.6.6 contains a missing authorization vulnerability in AbstractRepository::setModelAttributes() that allows authenticated staff to modify related records via nested relation writes. Attackers with only review management permissions can send a PATCH request to /api/reviews/{id} with a nested customer object to reset customer passwords and take over accounts, or nest a location object to modify locations outside their assignment.",
+    "tags": [],
+    "title": "CVE-2026-159701 (CVSS 8.1)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159701"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-159702",
+    "published": "2026-12-25T11:18:03.847",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 contain a mass assignment privilege escalation vulnerability in the staff account form. Any authenticated staff member can post super_user=1 at the request top level to the onSave handler of /admin/users/account to become a super user.",
+    "tags": [],
+    "title": "CVE-2026-159702 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159702"
+  },
+  {
+    "category": "high",
+    "cvss": 4.3,
+    "id": "CVE-2026-159662",
+    "published": "2026-12-25T12:19:40.300",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. This issue affects the function FiveGSTmsi::encode of the file src/common-src/ngap/ngap_ies/FiveGSTmsi.cpp of the component AMF NGAP Paging Path. Executing a manipulation can lead to uncaught exception. The attack can be launched remotely. This patch is called 3bd5408e8d08c036f9a8e9540f4fd70e47985ffc. It is advisable to implement a patch to correct this issue.",
+    "tags": [],
+    "title": "CVE-2026-159662 (CVSS 4.3)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159662"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-159714",
+    "published": "2026-12-25T12:19:40.897",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "In JetBrains Hub before 2026.3.2121 group synchronization identified Google Workspace groups by name instead of ID, enabling privilege escalation.",
+    "tags": [],
+    "title": "CVE-2026-159714 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159714"
+  },
+  {
+    "category": "high",
+    "cvss": 8.8,
+    "id": "CVE-2026-150905",
+    "published": "2026-12-25T13:18:10.443",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit allows Cross Site Request Forgery.This issue affects Thim Elementor Kit: from n/a before 1.5.2.",
+    "tags": [],
+    "title": "CVE-2026-150905 (CVSS 8.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150905"
+  },
+  {
+    "author": "원병철 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148244",
+    "published": "2026-12-25T06:46:53+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "최근 공공·민간·의료·교육 분야를 가리지 않고 사이버 침해사고가 잇따르는 가운데, 정부가 연말연시 연휴 기간 보안 공백을 노린 사이버공격에 대비해 비상 대응태세 점검에 나섰다.청와대 국가안보실은 25일 연말연시 사이버위협에 대비한 관계기관 합동 대응태세 강화 조치를 발표했다.이번 조치는 최근 서울대학교병원 결제 수탁사 개인정보 유출, 연세대학교 서버 해킹 및 대표 홈페이지 접속 장애, 관세청 여행자 휴대품 세관신고 웹 해킹 추정 사고 등 굵직한 보안 사고가 연이어 발생한 상황에서, 보안 관리가 상대적으로 소홀해질 수 있는 연휴 기간",
+    "tags": [
+      "금융"
+    ],
+    "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148244"
+  },
+  {
+    "author": "원병철 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148243",
+    "published": "2026-12-25T06:27:49+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "관세청이 운영하는 여행자 휴대품 세관신고 웹 시스템이 외부 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 추정된다.특히 이번 사고는 인공지능(AI)을 활용한 해킹 정황이 의심되면서, 공공 대민 서비스 보안과 지능형 사이버 위협 대응 체계에 대한 경각심이 커지고 있다.관세청은 25일 보도자료를 통해 “지난 22일 여행자 휴대품 세관신고 웹에서 인공지능(AI)을 활용한 해킹으로 판단되는 비정상적 접근을 확인하고 즉시 긴급 차단 등 보안 조치를 실시했다”고 밝혔다.현재까지 관세청이 파악한 유출 추정 규모는 약 86만명 수준이다",
+    "tags": [
+      "AI"
+    ],
+    "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148243"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148164",
+    "published": "2026-12-25T05:30:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "AI 코딩 에이전트용 지침 모음인 ‘스킬’로 위장한 악성코드가 대량으로 퍼지고 있다. 보안 기업 제이프로그(JFrog)는 스킬을 모아 둔 사이트 skills.sh에서 악성 스킬 9100개가량을 찾았다며 실제 규모는 더 클 수 있고 공격도 아직 진행 중이라고 밝혔다.skills.sh는 스킬 설치 도구가 익명으로 보내는 설치 횟수를 바탕으로 ‘인기’와 ‘급상승’ 순위를 매긴다. 공격자는 무료 호스팅 서비스 surge.sh의 사이트 33곳에 3778개, 이름이 ‘-kit’로 끝나는 깃허브 저장소 448곳에 5327개를 올렸다. surge",
+    "tags": [],
+    "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148164"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+    "published": "2026-12-25T17:26:33+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "국내 주요 클라우드 서비스 사업자인 네이버클라우드(NAVER Cloud)에서 사이버 침해사고가 발생한 사실이 데일리시큐 취재 결과 확인됐다. 네이버클라우드 측은 24일 개인정보보호위원회에 침해사고 사실을 신고했다. 25일 데일리시큐가 네이버클라우드의 해킹 관련 정보를 입수하고 한국인터넷진흥원(KISA)에 사실관계를 확인한 결과, KISA 관계자는 지난 12월 23일 네이버클라우드에서 침해사고가 발생했으며 현재 관련 조사를 진행하고 있다고 밝혔다.구체적인 공격 경로와 침해 대상 시스템, 피해 규모, 고객사 정보 및 개인정보 유출 여부",
+    "tags": [],
+    "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "published": "2026-12-25T10:01:01+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+    "tags": [
+      "APT"
+    ],
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "published": "2026-12-25T09:15:38+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+    "tags": [],
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "published": "2026-12-25T06:09:38+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+    "tags": [],
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "published": "2026-12-25T05:46:28+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+    "tags": [],
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+  },
+  {
+    "author": "Cristian Souza, Kaspersky Security Services",
+    "category": "research",
+    "id": "https://securelist.com/?p=122374",
+    "published": "2026-12-18T08:00:20+00:00",
+    "severity": "info",
+    "source": "Kaspersky Securelist",
+    "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+    "tags": [
+      "제로데이"
+    ],
+    "title": "A new Rekoobe variant seen in the wild",
+    "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/"
+  },
+  {
+    "author": "Kaspersky ICS CERT",
+    "category": "research",
+    "id": "https://securelist.com/?p=122383",
+    "published": "2026-12-17T14:28:47+00:00",
+    "severity": "info",
+    "source": "Kaspersky Securelist",
+    "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+    "tags": [
+      "랜섬웨어",
+      "피싱"
+    ],
+    "title": "Threat landscape for industrial automation systems. Q3 2026",
+    "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/"
+  },
+  {
+    "author": "Ilya Martynov",
+    "category": "research",
+    "id": "https://securelist.com/?p=122317",
+    "published": "2026-12-16T08:00:30+00:00",
+    "severity": "info",
+    "source": "Kaspersky Securelist",
+    "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
+    "tags": [],
+    "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+    "url": "https://securelist.com/python-pickle-exploitation/122317/"
+  },
+  {
+    "author": "Kaspersky",
+    "category": "research",
+    "id": "https://securelist.com/?post_type=threat_response&p=122281",
+    "published": "2026-12-15T08:48:06+00:00",
+    "severity": "info",
+    "source": "Kaspersky Securelist",
+    "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+    "tags": [
+      "APT",
+      "피싱"
+    ],
+    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
+  },
+  {
+    "author": "Matvey Bukhtoyarov, Kaspersky Security Services",
+    "category": "research",
+    "id": "https://securelist.com/?p=122280",
+    "published": "2026-12-14T10:00:49+00:00",
+    "severity": "info",
+    "source": "Kaspersky Securelist",
+    "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
+    "tags": [],
+    "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+    "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/"
+  },
+  {
+    "author": "Dmitry Anikin, Denis Kulik, Kaspersky Security Services",
+    "category": "research",
+    "id": "https://securelist.com/?p=122219",
+    "published": "2026-12-11T10:00:07+00:00",
+    "severity": "info",
+    "source": "Kaspersky Securelist",
+    "summary": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.",
+    "tags": [],
+    "title": "How we use ML tools to detect lateral movement",
+    "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "https://isc.sans.edu/diary/rss/33654",
+    "published": "2026-12-25T10:15:10+00:00",
+    "severity": "info",
+    "source": "SANS ISC",
+    "summary": "Wireshark has a new, nifty feature: distribution statistics.",
+    "tags": [],
+    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+    "url": "https://isc.sans.edu/diary/rss/33654"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMikwFBVV95cUxNcjRrd0xmTjNoSUVGcUxUdWlDU2JKX3dkeVF6WTgzVUJBODdhNVVoR3AzUDRHMXB1OHJtMmFWTWNycjMyNlc1WktsZTNKT1hjc21kV0U3VjZXY3l5cnRsSWZqQXJ3eHRCekF2elFlTWY0YW9nY1pDYmYzOEdGdW9qOW1lLXpRYmJDMzVHMVExQ0tUSFU",
+    "outlet": "OneBullEx",
+    "published": "2026-12-24T15:20:19+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "Anthropic과 OpenAI, 안전성·엔터프라이즈 준비도·공급업체 리스크에서는 어느 쪽이 우위인가?",
+    "tags": [],
+    "title": "Anthropic과 OpenAI, 안전성·엔터프라이즈 준비도·공급업체 리스크에서는 어느 쪽이 우위인가?",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjRrd0xmTjNoSUVGcUxUdWlDU2JKX3dkeVF6WTgzVUJBODdhNVVoR3AzUDRHMXB1OHJtMmFWTWNycjMyNlc1WktsZTNKT1hjc21kV0U3VjZXY3l5cnRsSWZqQXJ3eHRCekF2elFlTWY0YW9nY1pDYmYzOEdGdW9qOW1lLXpRYmJDMzVHMVExQ0tUSFU?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiXEFVX3lxTE1mb1BWUmV3YU9fS0dPOEo3ZGdzXzBGLTNrSXBYV1pocnpvUWlYNUcxV241OEgyUlQ2MHpHZHl3eVhDWGRXaG0xZkFLLVF4M3Q1cHd5ZHpCQ3h4SFAx",
+    "outlet": "뉴스핌",
+    "published": "2026-12-24T00:38:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 내년 AI 보안 진단 기준 개편",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 내년 AI 보안 진단 기준 개편",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mb1BWUmV3YU9fS0dPOEo3ZGdzXzBGLTNrSXBYV1pocnpvUWlYNUcxV241OEgyUlQ2MHpHZHl3eVhDWGRXaG0xZkFLLVF4M3Q1cHd5ZHpCQ3h4SFAx?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiVkFVX3lxTFBzQWxIQ2dkQmliclFaTTBkMVNLb0dVcERxcjJnR2p6OTdnZndvYTJ3VDlQQnFjRy11dVVvRzJwZG9XNFdBMXUxM2EwTml1cVJTeGJSemp3",
+    "outlet": "지디넷코리아",
+    "published": "2026-12-24T08:47:54+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화",
+    "tags": [
+      "금융"
+    ],
+    "title": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQWxIQ2dkQmliclFaTTBkMVNLb0dVcERxcjJnR2p6OTdnZndvYTJ3VDlQQnFjRy11dVVvRzJwZG9XNFdBMXUxM2EwTml1cVJTeGJSemp3?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYkFVX3lxTFBvbmxENWJmS19YYUgwYnFqZ2NCSnd0YVRqVE1uWXVjbHFFUlVyTTZSM1pqMXNoejRDLU45enprN2REWW9QRTc0eERyeDNfbndobmtRZmZoOEhBNFhVTWZ4V2JB",
+    "outlet": "뉴스1",
+    "published": "2026-12-23T23:57:37+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 보안진단 AI까지 넓힌다…중·소형사 맞춤 기준도",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 보안진단 AI까지 넓힌다…중·소형사 맞춤 기준도",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvbmxENWJmS19YYUgwYnFqZ2NCSnd0YVRqVE1uWXVjbHFFUlVyTTZSM1pqMXNoejRDLU45enprN2REWW9QRTc0eERyeDNfbndobmtRZmZoOEhBNFhVTWZ4V2JB?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYEFVX3lxTE1FTnJMYlZTSkFjcVFKVG5tc21sTzlHRlM5WlFvOWtPbDlSdVpSNmJMeURVemttakQ4VkZMM1lqQVd3d1FzN19WU0x6TGxDeGZDVzRHaUdrd2MyRldZcjNaUQ",
+    "outlet": "아시아경제",
+    "published": "2026-12-24T01:04:24+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 보안 수준진단에 AI 활용 환경 반영…중소형 금융사 기준 차등화",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 보안 수준진단에 AI 활용 환경 반영…중소형 금융사 기준 차등화",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTnJMYlZTSkFjcVFKVG5tc21sTzlHRlM5WlFvOWtPbDlSdVpSNmJMeURVemttakQ4VkZMM1lqQVd3d1FzN19WU0x6TGxDeGZDVzRHaUdrd2MyRldZcjNaUQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiZ0FVX3lxTE5ETTltVUduTXlZV1RPMnQ4N3RVX0YxdWdPMHJBYy1CWVJSeDlpU2NXTDVfZzZ1UTBjVGtiVWF4NXdISlpFY0FTX1NpMmhEZDczU0lxN2R4RVg5bGJMX0RlcUFjdzBUMkU",
+    "outlet": "제민일보",
+    "published": "2026-12-25T11:44:20+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "네이버클라우드 NKS 해킹…공공기관용 클라우드 관리자 정보 일부 유출",
+    "tags": [],
+    "title": "네이버클라우드 NKS 해킹…공공기관용 클라우드 관리자 정보 일부 유출",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ETTltVUduTXlZV1RPMnQ4N3RVX0YxdWdPMHJBYy1CWVJSeDlpU2NXTDVfZzZ1UTBjVGtiVWF4NXdISlpFY0FTX1NpMmhEZDczU0lxN2R4RVg5bGJMX0RlcUFjdzBUMkU?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMioAFBVV95cUxOZ3dzV0pNZ0o4WnlVNzFKVzlraW5BQVhZek9Wd2NrVDk1NFl0YmNxMDJCbHo4TTNZZUZ2elB0bUZLZkRyNlZvYjZaUlRia2lBQmpITWp5WnFvZnR0NDBneklXUk9YVFZyejJTUllZaEVnMXJTRUc1Sm9pbFRWeTN4dUwwUmIta0ZfeWRYNzVCMkFBaXZ6RXJ0TFp5THItLW9U",
+    "outlet": "Vietnam.vn",
+    "published": "2026-12-25T09:29:05+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "말레이시아, 사이버 보안 경보 수준 상향 조정 및 개인정보 보호 강화.",
+    "tags": [],
+    "title": "말레이시아, 사이버 보안 경보 수준 상향 조정 및 개인정보 보호 강화.",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3dzV0pNZ0o4WnlVNzFKVzlraW5BQVhZek9Wd2NrVDk1NFl0YmNxMDJCbHo4TTNZZUZ2elB0bUZLZkRyNlZvYjZaUlRia2lBQmpITWp5WnFvZnR0NDBneklXUk9YVFZyejJTUllZaEVnMXJTRUc1Sm9pbFRWeTN4dUwwUmIta0ZfeWRYNzVCMkFBaXZ6RXJ0TFp5THItLW9U?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMia0FVX3lxTFAyY1hGVllUU0VMX0tUMFZyYnRlcWlKU3lZbTBFcV9FVHRvZFVSZzI1Wk9KQUN2Mzh0VEFUU3lOamtsTjNzYmNScFJtVGhWdGNBMmQ5N1BJcktSUkdZUV8xYllCVnhpcUVXTUZv",
+    "outlet": "내외경제TV",
+    "published": "2026-12-25T08:59:51+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "상미당홀딩스 자회사 섹타나인, 알릴수록 불어나는 개인정보 유출",
+    "tags": [],
+    "title": "상미당홀딩스 자회사 섹타나인, 알릴수록 불어나는 개인정보 유출",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyY1hGVllUU0VMX0tUMFZyYnRlcWlKU3lZbTBFcV9FVHRvZFVSZzI1Wk9KQUN2Mzh0VEFUU3lOamtsTjNzYmNScFJtVGhWdGNBMmQ5N1BJcktSUkdZUV8xYllCVnhpcUVXTUZv?oc=5"
   }
 ]
