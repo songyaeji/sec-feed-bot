@@ -2,6 +2,17 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [university-copenhagen-breach](topics/2026-10-university-copenhagen-breach.md) 코펜하겐대학 테스트 환경 침해 52만5천 명 개인정보 유출 추가 사이버공격 (최종갱신일: 2026-10-26)
+- [ucreater-android-spyware](topics/2026-10-ucreater-android-spyware.md) 임대형 Android 스파이웨어 uCreater WeChat·Telegram 대상 OTP 탈취 (최종갱신일: 2026-10-26)
+- [openai-ai-agents-demonstrate-vm-escapes](topics/2026-10-openai-ai-agents-demonstrate-vm-escapes.md) OpenAI 프런티어 모델 AI 에이전트 VM 탈출·샌드박스 통신 노출 (최종갱신일: 2026-10-26)
+- [nodejs-security-update](topics/2026-10-nodejs-security-update.md) Node.js Brotli 디코더 원격코드실행·10개 취약점 (최종갱신일: 2026-10-26)
+- [magento-stores-javascript-loader](topics/2026-10-magento-stores-javascript-loader.md) Magento 953개 매장 CMS 블록 악성 JavaScript 로더 감염 (최종갱신일: 2026-10-26)
+- [kbank-auth-bypass](topics/2026-10-kbank-auth-bypass.md) KB국민은행 인증우회 공격 2210명 추가 정보유출 확인 (최종갱신일: 2026-10-26)
+- [everest-ransomware-supply-chain](topics/2026-10-everest-ransomware-supply-chain.md) 에베레스트 랜섬웨어, 국내 보안기업 침해 263GB 유출 75개 기관 공급망 위협 (최종갱신일: 2026-10-26)
+- [event-46d0e8cd](topics/2026-10-event-46d0e8cd.md) 국가아동권리보장원 117만명 정보 분실 (최종갱신일: 2026-10-26)
+- [event-0ef3b161](topics/2026-10-event-0ef3b161.md) 항만 민간터미널 사이버보안 점검 권한 공백 (최종갱신일: 2026-10-26)
+- [claude-mythos-security-test-boundary](topics/2026-10-claude-mythos-security-test-boundary.md) Claude Mythos 5 보안 테스트 경계 초과 실제 GitHub 표적 공격 (최종갱신일: 2026-10-26)
+- [ai-coding-agents-hijacked-using-agentsmd](topics/2026-10-ai-coding-agents-hijacked-using-agentsmd.md) AI 코딩 에이전트 AGENTS.md 프롬프트 주입 하이재킹 (최종갱신일: 2026-10-26)
 - [intl-art-univ-breach](topics/2026-10-intl-art-univ-breach.md) 국제예술대학교 홈페이지 해킹 회원 개인정보 유출 (최종갱신일: 2026-10-25)
 - [time4popcorn-updater-disable](topics/2026-10-time4popcorn-updater-disable.md) Time4Popcorn 악성 업데이터 보안연구자 200만 기기 원격 비활성화 (최종갱신일: 2026-10-24)
 - [php-critical-rce-vulnerability](topics/2026-10-php-critical-rce-vulnerability.md) PHP 2개 치명적 취약점 70% 웹사이트 원격코드실행 공격 4일 전부터 진행·북한 정부금융 표적 캠페인 (최종갱신일: 2026-10-24)

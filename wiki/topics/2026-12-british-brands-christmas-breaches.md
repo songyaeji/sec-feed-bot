@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-18 [The Record](https://therecord.media/british-brands-report-wave-of-christmas-breaches) — 영국 소매·금융 등 22개 브랜드 10일간 연쇄 침해, 공급망 공급업체 침해 가능성
+- 2026-12-23 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148125) — Yotpo 침해로 TM루윈·리버풀FC·윔블던·앤서머스 등 고객사 개인정보 유출 확인, 마케팅 소프트웨어 업체 침해로 인한 공급망 2차 피해 확산
 
 ## 관련

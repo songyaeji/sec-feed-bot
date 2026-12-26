@@ -11,3 +11,4 @@ cves: []
 
 - 2026-10-01 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=208688) — 파르나스 호텔 리워즈 회원정보 유출, 9월 24~25일 발생
 - 2026-12-08 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210059) — 식음 예약 시스템 추가 침해, 11월 22일 외부 비인가 접근 확인
+- 2026-12-23 [개인정보보호위원회](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1Rl9pNTlRSE1VcHUybzVlQ25tRXFzYlZsNUdIV3NWNllpS3hLRVY3djB3RnpzdXNIU1ZHWlJlVjVBOGV0bmk1dTR1bzVZYjhKSC02VG0xdEppTi02Q1VTb2RqREo5U2tZdXJVSmRZS0Q?oc=5) — 고객정보 연쇄 유출 지속, 경영진 보상과 보안 거버넌스 미흡 논란
