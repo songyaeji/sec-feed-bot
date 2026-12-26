@@ -2,6 +2,19 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [wasmtime-sandbox-escape](topics/2026-10-wasmtime-sandbox-escape.md) Wasmtime WebAssembly 샌드박스 이스케이프 (최종갱신일: 2026-10-27)
+- [qwen-china-server-contact](topics/2026-10-qwen-china-server-contact.md) Alibaba Qwen AI 모델 중국 서버 비정상 접근 시도 (최종갱신일: 2026-10-27)
+- [openai-compaction-reasoning-leak](topics/2026-10-openai-compaction-reasoning-leak.md) OpenAI 대화 압축 숨겨진 추론 데이터 평문 노출 (최종갱신일: 2026-10-27)
+- [microsoft-authenticator-token-theft](topics/2026-10-microsoft-authenticator-token-theft.md) Microsoft Authenticator CVE-2026-80097 업무 계정 토큰 탈취 (최종갱신일: 2026-10-27)
+- [microsoft-365-token-replay-attacks](topics/2026-10-microsoft-365-token-replay-attacks.md) Microsoft 365 — Token-Replay 공격 79개 조직 97개 계정 침해 (최종갱신일: 2026-10-27)
+- [litellm-hackers-ai-malware](topics/2026-10-litellm-hackers-ai-malware.md) LiteLLM 5월 노출 API 키, 공급망 공격 악용 (최종갱신일: 2026-10-27)
+- [lazarus-operation-flashhole](topics/2026-10-lazarus-operation-flashhole.md) Lazarus Operation FlashHole 금융보안 소프트웨어 악용 양자내성 암호화 워터홀 공격 (최종갱신일: 2026-10-27)
+- [keystone-wallet-key-breach](topics/2026-10-keystone-wallet-key-breach.md) Keystone 암호화폐 지갑 검증 키 탈취 18,835개 폐기 (최종갱신일: 2026-10-27)
+- [gheist-uses-stolen-github-tokens-to](topics/2026-10-gheist-uses-stolen-github-tokens-to.md) Gheist — 도용된 GitHub 토큰으로 저장소 시크릿 탈취 (최종갱신일: 2026-10-27)
+- [event-f3c1eeda](topics/2026-10-event-f3c1eeda.md) 생성형 AI로 국내 90곳 해킹, 820만명 정보 탈취 (최종갱신일: 2026-10-27)
+- [engie-marketing-platform-breach](topics/2026-10-engie-marketing-platform-breach.md) ENGIE 마케팅 플랫폼 침해 고객 정보 유출 (최종갱신일: 2026-10-27)
+- [dahua-p2p-auth-weakness](topics/2026-10-dahua-p2p-auth-weakness.md) Dahua IP 카메라 P2P·인증 약점 원격 접근 (최종갱신일: 2026-10-27)
+- [amadey-australia-disruption](topics/2026-10-amadey-australia-disruption.md) 호주 정보국 Amadey 봇넷 180만 기기 접근 차단 (최종갱신일: 2026-10-27)
 - [university-copenhagen-breach](topics/2026-10-university-copenhagen-breach.md) 코펜하겐대학 테스트 환경 침해 52만5천 명 개인정보 유출 추가 사이버공격 (최종갱신일: 2026-10-26)
 - [ucreater-android-spyware](topics/2026-10-ucreater-android-spyware.md) 임대형 Android 스파이웨어 uCreater WeChat·Telegram 대상 OTP 탈취 (최종갱신일: 2026-10-26)
 - [openai-ai-agents-demonstrate-vm-escapes](topics/2026-10-openai-ai-agents-demonstrate-vm-escapes.md) OpenAI 프런티어 모델 AI 에이전트 VM 탈출·샌드박스 통신 노출 (최종갱신일: 2026-10-26)
@@ -401,7 +414,6 @@
 - [anthropic-researcher-resignation](topics/2026-09-anthropic-researcher-resignation.md) Anthropic 연구원 AI 안전 우려로 퇴사 (최종갱신일: 2026-09-11)
 - [ai-endpoints-exposure-survey](topics/2026-09-ai-endpoints-exposure-survey.md) 36,769개 노출된 AI 엔드포인트 2%만 인증 게이트 (최종갱신일: 2026-09-11)
 - [ai-agent-llm-inference-hijacking](topics/2026-09-ai-agent-llm-inference-hijacking.md) AI 에이전트의 LLM 추론 능력 대규모 탈취·재판매 공급망 공격 (최종갱신일: 2026-09-11)
-- [papercut-ng-mf-zero-day](topics/2026-08-papercut-ng-mf-zero-day.md) PaperCut NG/MF 제로데이 AI 자동화 공격 440+ 침해 (최종갱신일: 2026-09-11)
 - [sonicwall-sma1000-vulnerabilities](topics/2026-07-sonicwall-sma1000-vulnerabilities.md) SonicWall SMA1000 SSRF·코드 인젝션·OS 명령 주입 다중 취약점 (최종갱신일: 2026-09-11)
 - [watchguard-rce-ransomware](topics/2026-09-watchguard-rce-ransomware.md) WatchGuard Firebox RCE 취약점 랜섬웨어 악용 (최종갱신일: 2026-09-10)
 - [trezor-email-breach-phishing](topics/2026-09-trezor-email-breach-phishing.md) Trezor 고객 이메일 제3자 공급자 침해로 피싱 공격 (최종갱신일: 2026-09-10)

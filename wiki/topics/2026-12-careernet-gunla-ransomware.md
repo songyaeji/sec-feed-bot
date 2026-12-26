@@ -9,6 +9,7 @@ cves: []
 
 ## 타임라인
 
+- 2026-12-24 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148240) — 건라가 탈취 주장 후 개인정보 포함 샘플 데이터 50GB 규모 중 일부를 다크웹 유출 사이트에 업로드
 - 2026-12-25 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210494) — 커리어넷 개인정보 유출 사실 공식 확인, 이력서 및 AI 검사 결과 유출
 
 ## 관련

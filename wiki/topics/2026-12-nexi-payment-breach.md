@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-25 [Security Affairs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html) — Nexi 시스템 비인가 접근으로 카드 정보 및 일부 CVV 유출 확인
+- 2026-12-26 [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) — 약 42,000건 거래의 카드 정보 노출, 일부 거래에서는 CVV도 포함
 
 ## 관련
