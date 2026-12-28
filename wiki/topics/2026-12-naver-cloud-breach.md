@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-12-22 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210498) — 네이버클라우드 침해 사고 발생, 민간·금융·공공 고객 대상 긴급 보안조치
+- 2026-12-25 [개인정보보호위원회](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ETTltVUduTXlZV1RPMnQ4N3RVX0YxdWdPMHJBYy1CWVJSeDlpU2NXTDVfZzZ1UTBjVGtiVWF4NXdISlpFY0FTX1NpMmhEDdzU0lxN2R4RVg5bGJMX0RlcUFjdzBUMkU?oc=5) — 네이버클라우드 NKS 해킹으로 공공기관용 클라우드 관리자 정보 일부 유출
 - 2026-12-26 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210498) — 네이버클라우드, 전체 고객 임시 인증키 비활성화 및 계정관리 API 기능 제한
 
 ## 관련

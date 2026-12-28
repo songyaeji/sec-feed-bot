@@ -10,6 +10,7 @@ cves: []
 ## 타임라인
 
 - 2026-12-16 [The Record](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai) — 호주 연쇄 사이버공격, 총리 AI 악용 지목 및 국가 대응 회의 개최
+- 2026-12-27 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148190) — 호주 사이버보안센터 센터장 "알려진 공격 거의 모두 해외 범죄 조직 소행", 국가 배후 세력 아님 명시
 
 ## 관련
 

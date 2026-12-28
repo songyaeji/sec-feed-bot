@@ -2,6 +2,22 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [xwiki-remote-macros-syntax-injection](topics/2026-10-xwiki-remote-macros-syntax-injection.md) XWiki Remote Macros 문법 인젝션 원격코드실행 CVSS 9.9 (최종갱신일: 2026-10-28)
+- [spigen-korea-zendesk-breach](topics/2026-10-spigen-korea-zendesk-breach.md) 슈피겐코리아 해외 고객관리 시스템 침해 182명 개인정보 유출 (최종갱신일: 2026-10-28)
+- [myrealytrip-breach](topics/2026-10-myrealytrip-breach.md) 마이리얼트립 여행자 개인정보 유출 여권번호·암호화 비밀번호 포함 (최종갱신일: 2026-10-28)
+- [mitsubishi-electric-genesis-genesis64-iconics-suite](topics/2026-10-mitsubishi-electric-genesis-genesis64-iconics-suite.md) Mitsubishi Electric GENESIS — ICS 원격코드실행·인증우회 (최종갱신일: 2026-10-28)
+- [jupiter-x-core-wordpress-twitter-auth-bypass](topics/2026-10-jupiter-x-core-wordpress-twitter-auth-bypass.md) Jupiter X Core WordPress Twitter/X 인증우회 CVSS 9.8 (최종갱신일: 2026-10-28)
+- [jackson-databind-generic-validation-bypass](topics/2026-10-jackson-databind-generic-validation-bypass.md) jackson-databind 제네릭 인자 검증 우회 CVE-2026-110879 CVSS 9.8 (최종갱신일: 2026-10-28)
+- [hanjin-it-service-breach](topics/2026-10-hanjin-it-service-breach.md) 한진정보통신 n0n 랜섬웨어 공격 항공·물류 공급망 위협 980명 정보 유출 (최종갱신일: 2026-10-28)
+- [google-cloud-mcp-rce](topics/2026-10-google-cloud-mcp-rce.md) Google Cloud MCP 툴박스 원격코드실행 취약점 CVE-2026-93328 (최종갱신일: 2026-10-28)
+- [epics-ai-vuln-discovery](topics/2026-10-epics-ai-vuln-discovery.md) AI 에이전트 EPICS 산업제어시스템 4개 취약점 자동 발견 CISA 권고 (최종갱신일: 2026-10-28)
+- [cyberstrikeai-uses-44-ai-agents-to](topics/2026-10-cyberstrikeai-uses-44-ai-agents-to.md) CyberStrikeAI 44개 AI 에이전트로 일본 표적 자동화 공격 (최종갱신일: 2026-10-28)
+- [convertr-payment-supply-chain](topics/2026-10-convertr-payment-supply-chain.md) 브라질 Convertr 결제 플랫폼 공급망 공격 신용카드 탈취 (최종갱신일: 2026-10-28)
+- [avideo-livestream-rce](topics/2026-10-avideo-livestream-rce.md) AVideo 라이브스트리밍 엔드포인트 원격코드실행 CVSS 10.0 (최종갱신일: 2026-10-28)
+- [avideo-installation-rce](topics/2026-10-avideo-installation-rce.md) AVideo 설치 엔드포인트 원격코드실행 CVSS 10.0 (최종갱신일: 2026-10-28)
+- [an-insecure-neighbor-how-vulnerability-chain](topics/2026-10-an-insecure-neighbor-how-vulnerability-chain.md) Kubernetes 클라우드 격리 우회 — 테넌트 간 경계 침투 (최종갱신일: 2026-10-28)
+- [ai-generated-fake-bank-calls-and](topics/2026-10-ai-generated-fake-bank-calls-and.md) 네덜란드 AI 음성 사기 체포·38만 유로 손실 (최종갱신일: 2026-10-28)
+- [gunra-ransomware-campaign](topics/2026-08-gunra-ransomware-campaign.md) Gunra 랜섬웨어 Fortinet·Schneider 취약점 악용 중요 인프라 표적 KISA 분석 보고서 (최종갱신일: 2026-10-28)
 - [wasmtime-sandbox-escape](topics/2026-10-wasmtime-sandbox-escape.md) Wasmtime WebAssembly 샌드박스 이스케이프 (최종갱신일: 2026-10-27)
 - [qwen-china-server-contact](topics/2026-10-qwen-china-server-contact.md) Alibaba Qwen AI 모델 중국 서버 비정상 접근 시도 (최종갱신일: 2026-10-27)
 - [openai-compaction-reasoning-leak](topics/2026-10-openai-compaction-reasoning-leak.md) OpenAI 대화 압축 숨겨진 추론 데이터 평문 노출 (최종갱신일: 2026-10-27)
