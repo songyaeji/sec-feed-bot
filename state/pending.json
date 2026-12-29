@@ -2754,5 +2754,1079 @@
     "tags": [],
     "title": "MongoDB 제품 보안 업데이트 권고",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346"
+  },
+  {
+    "category": "high",
+    "cvss": 9.6,
+    "id": "CVE-2026-156984",
+    "published": "2026-12-29T04:18:10.530",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.",
+    "tags": [],
+    "title": "CVE-2026-156984 (CVSS 9.6)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156984"
+  },
+  {
+    "category": "high",
+    "cvss": 9.8,
+    "id": "CVE-2026-161469",
+    "published": "2026-12-29T09:18:04.570",
+    "severity": "critical",
+    "source": "NVD",
+    "summary": "The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability. Unauthenticated remote attackers can use this hard-coded key to encrypt the username they intend to query and send requests to the system API to retrieve user sensitive data, such as usernames and plain text passwords.",
+    "tags": [],
+    "title": "CVE-2026-161469 (CVSS 9.8)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161469"
+  },
+  {
+    "category": "high",
+    "cvss": 8.7,
+    "id": "CVE-2026-161408",
+    "published": "2026-12-29T05:20:03.493",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pages. An authenticated user can store HTML in a datum label or an item name. Koillection writes that value into the data-sub-html attribute of lightbox anchors, which Twig escapes for the attribute context, but lightGallery reads the decoded attribute value and inserts the caption as HTML with .html(subHtml). When a visitor opens the gallery on the shared page, including an anonymous visitor or an administrator, attacker-controlled JavaScript executes in the Koillection origin. With an authenticated victim, the script can read CSRF tokens, change the victim's password, and, for an administrator, take over the instance. No CSP is set on application pages. This is fixed in Koillection 1.9.0 by escaping the caption values.",
+    "tags": [],
+    "title": "CVE-2026-161408 (CVSS 8.7)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161408"
+  },
+  {
+    "category": "high",
+    "cvss": 8.5,
+    "id": "CVE-2026-159840",
+    "published": "2026-12-29T08:19:07.247",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Code for Recovery 12 Step Meeting List 12-step-meeting-list allows SQL Injection.This issue affects 12 Step Meeting List: from n/a before 3.19.23.",
+    "tags": [],
+    "title": "CVE-2026-159840 (CVSS 8.5)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159840"
+  },
+  {
+    "category": "high",
+    "cvss": 8.0,
+    "id": "CVE-2026-159411",
+    "published": "2026-12-29T09:18:01.973",
+    "severity": "high",
+    "source": "NVD",
+    "summary": "Cross-Site Request Forgery (CSRF) vulnerability in WP User Manager WP User Manager wp-user-manager allows Cross Site Request Forgery.This issue affects WP User Manager: from n/a before 2.10.14.",
+    "tags": [],
+    "title": "CVE-2026-159411 (CVSS 8.0)",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159411"
+  },
+  {
+    "author": "조재호 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148333",
+    "published": "2026-12-29T09:04:18+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "네오위즈가 운영하는 게임 포털 피망에서 클라우드 접근 키 악용으로 이용자 정보가 유출됐다.네오위즈는 29일 피망 공지사항에서 외부 무단 접근으로 이용자 개인정보가 유출된 사실을 확인했다고 밝혔다. 지난 10일경 클라우드 서비스 접근 키를 악용한 외부 침입이 발생해 클라우드 저장소 파일 일부가 외부로 전송된 것. 다만 구체적 유출 규모와 피해 계정 수는 공지에 담기지 않았다.유출 항목은 △회원번호 △온라인 본인확인 식별값인 연계정보(CI) △중복가입확인정보(DI·미등록자 제외)다. 현재 사용 중인 계정뿐 아니라 과거 이용했거나 탈퇴한",
+    "tags": [],
+    "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148333"
+  },
+  {
+    "author": "한세희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148332",
+    "published": "2026-12-29T08:52:12+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "이와이엘(대표 정부석)이 자체 개발한 양자 엔트로피 기술을 바탕으로 차세대 반도체 설계자산(IP) 공급 사업에 나선다고 29일 밝혔다. 최근 양자컴퓨터와 첨단 AI 발전으로 기존 암호 체계의 무력화 우려가 커짐에 따라 세계 각국은 양자내성암호(PQC) 전환을 적극 추진하고 있다. 국내외 주요 정부 기관 및 금융권 역시 전환 시기를 앞당기는 추세다. 세계 PQC 시장은 2031년 38억달러 규모로 성장할 전망이다.이와이엘은 자체 양자난수생성(QRNG) 기술을 바탕으로 나스닥 상장 글로벌 양자보안 기업과 양자 엔트로피 기술 공급 협력에",
+    "tags": [
+      "금융"
+    ],
+    "title": "이와이엘, 양자 기술 기반 보안 반도체 IP 사업 나서",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148332"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148298",
+    "published": "2026-12-29T08:30:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "벨기에의 프랑스어권 정부인 왈로니·브뤼셀 연방(FWB)이 27일(현지시각) 중대한 사이버 보안 사고를 탐지했다. 여러 전산 인프라에 문제가 생기면서 여러 서비스가 접속이 안 되거나 어려운 상태다. 상황을 수습할 위기대응반이 꾸려졌다.엘리자베트 드그리즈(Elisabeth Degryse) FWB 정부 수반이 이날 저녁 사고 사실을 발표했다. 정당 레장가제(Les Engagés) 소속인 드그리즈 수반은 이번 일을 “중대한 사이버 보안 사고”로 규정하고 여러 전산 인프라의 작동에 차질이 생겼다고 밝혔다. 이 때문에 여러 서비스를 쓸 수 없",
+    "tags": [],
+    "title": "벨기에 프랑스어권 정부 ‘중대 사고’ 발표... 전산 서비스 차질",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148298"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148325",
+    "published": "2026-12-29T08:26:21+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "떡볶이 프렌차이즈 ‘동대문엽기떡볶이’의 가맹본부 핫시즈너에서 웹 서버 파일 업로드 공격으로 개인정보 유출 가능성이 제기됐다.핫시즈너는 홈페이지 공지사항을 통해 “이달 10일부터 12일까지 당사에서 운영하고 있는 웹 서버에 외부의 비정상적인 접근 및 이상 파일 업로드 정황을 확인했다”며 “이후 15일 한국인터넷진흥원(KISA) 신고 및 전문 분석업체에 정밀 분석을 의뢰한 결과 회원 개인정보가 유출됐을 가능성이 확인됐다”고 밝혔다.회사 측은 실제 유출 여부와 범위를 조사하고 있다. 유출 가능성이 제기된 항목은 △성명 △아이디 △이메일",
+    "tags": [],
+    "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148325"
+  },
+  {
+    "author": "강초희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148323",
+    "published": "2026-12-29T08:19:40+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "티피링크코리아(한국 지사장 장차오판)가 지난 12월 23일 경남 함안에 국내 첫 체험 스토어 ‘함안점’을 개점했다. 영상보안 및 네트워크 장비를 직접 비교하고 설치 환경에 적합한 시스템 구성을 상담할 수 있는 공간이다. 함안점에서는 티피링크의 영상보안 브랜드 ‘비기’(VIGI)와 기업용 네트워크 브랜드 ‘오마다’(Omada) 제품을 함께 선보인다.매장에는 VIGI 카메라와 네트워크 영상 녹화기(NVR)가 제품군별로 전시돼 있으며 대형 모니터를 통해 카메라의 실시간 영상을 확인할 수 있다.영상보안 시스템 구축에 필요한 Omada 라우",
+    "tags": [],
+    "title": "티피링크, 경남 함안에 국내 첫 체험 스토어 개점",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148323"
+  },
+  {
+    "author": "조재호 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148321",
+    "published": "2026-12-29T08:17:40+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "2026년 12월, 기업이 외부 업체에 넘긴 API 키가 침투 통로가 된 사고가 잇따라 드러났다. 공격자는 피해 기업을 직접 공격하지 않았다. 먼저 연동 업체를 침해해 그곳에 보관된 키를 확보한 뒤, 정상 연동처럼 꾸며 피해 기업의 업무 도구와 클라우드에 들어갔다.해외에서는 고객 자격증명(Credential)을 보관하던 서비스형 소프트웨어(SaaS) 업체들이 줄줄이 침해를 알렸고, 국내에서도 같은 구조의 사고가 나왔다. 개인정보보호위원회는 22일 공공·민간 개인정보 보호책임자(CPO) 간담회에서 2026년 1~11월 개인정보 유출",
+    "tags": [],
+    "title": "[테크칼럼] 외부 업체에 맡긴 키로 들어오는 공격... 12월 API 키 사고와 대응 방안",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148321"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148297",
+    "published": "2026-12-29T08:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "보안 기업 그룹아이비(Group-IB)가 공격자 한 명이 AI 에이전트로 우즈베키스탄에서 인터넷에 드러난 시스템 전체를 훑은 사례를 28일 공개했다. 에이전트는 약 16시간 동안 호스트 9378개를 기록했고 시스템 37개에 접근했다는 기록을 남겼다.그룹아이비는 공격자의 서버에서 누구나 볼 수 있게 열려 있던 디렉터리를 찾아내 AI 도구의 작업 기록과 보고서를 확보했다. 이 공격자를 ‘캐러밴크롤러(CaravanCrawler)’로 부르지만 누구인지, 어느 나라에 있는지는 밝히지 않았다.공격은 10월 12~13일 우즈베키스탄의 IPv4",
+    "tags": [],
+    "title": "AI 에이전트 하나로 16시간 만에 국가 전체 스캔... 우즈베키스탄 37곳 뚫렸다",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148297"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148302",
+    "published": "2026-12-29T07:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "앤트로픽이 ‘클로드 데스크톱’ 앱에서 일부 계정 이용자의 PC를 점검하던 시험을 중단했다고 밝혔다. 한 연구자가 이 앱이 PC의 하드웨어 정보와 보안 설정까지 확인할 수 있다는 분석을 공개하자 내놓은 답이다.‘와일드베리어블01’(WildVariable01)이라는 이름으로 활동하는 연구자가 27일(현지시각) 엑스(X)에 분석 결과를 올렸다. 이 연구자는 클로드 데스크톱에 ‘엄버 핀치(Umber Finch)’라는 암호화된 구성요소가 함께 들어 있다고 밝혔다. 앱은 로그인 뒤 앤트로픽 서버에 기기 점검용 토큰을 요청했고, 서버가 내준 키",
+    "tags": [],
+    "title": "PC 하드웨어·보안 설정까지 살폈다... 앤트로픽, 클로드 데스크톱 점검 시험 중단",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148302"
+  },
+  {
+    "author": "조재호 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148326",
+    "published": "2026-12-29T06:47:28+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "인스피언이 인수 자회사 라온시큐리티의 사명을 ‘핵스피언’으로 바꾸고 공격자 관점 보안 사업을 본격화한다.인스피언은 모의해킹 자회사 라온시큐리티가 사명을 ‘핵스피언’(HAXPIEN)으로 변경하고 공격자 관점 보안(오펜시브 시큐리티)에 나선다고 28일 밝혔다. 지난 11월 지분 80% 인수 계약을 맺은 지 한 달여 만의 새 출발이다. 신동하 인스피언 솔루션1사업본부장이 핵스피언 대표를 겸직해 양사 기술 연계와 공동 사업 발굴을 이끈다.핵심 사업 축은 인스피언의 통합보안관리 솔루션 ‘BizInsider SIEM’과 모의해킹 기술의 결합이",
+    "tags": [],
+    "title": "라온시큐리티, ‘핵스피언’으로 재출발... 인스피언, 공격·방어 결합",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148326"
+  },
+  {
+    "author": "조재호 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148322",
+    "published": "2026-12-29T06:37:32+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "이글루코퍼레이션이 창립 27년 만에 창업자 단독 체제를 마치고 각자대표 체제로 전환한다.이글루코퍼레이션은 29일 이사회에서 김은중 사업총괄과 이현서 경영총괄 부사장을 2027년 1월 1일 자 각자대표로 선임하기로 의결했다. 창업자 이득춘 대표는 같은 날 대표직을 사임하고 회장 겸 이사회 의장으로서 사내이사직을 유지한다.새 경영 체제는 2027년부터 3축 책임경영 구도로 가동된다. 이득춘 회장은 중장기 비전과 자본 배분 방향, 전략 투자, 이사회 운영에 집중한다. 김은중 대표는 영업·마케팅·제품·R&D 등 사업 전략과 실행을 주도하고",
+    "tags": [],
+    "title": "이글루코퍼레이션 27년 만의 변화… 김은중·이현서 각자대표",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148322"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148324",
+    "published": "2026-12-29T06:34:55+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "한국교육학술정보원이 운영하는 학술연구정보서비스(RISS)가 홈페이지 악성코드 삽입 공격으로 회원 정보 및 소셜 로그인 정보가 유출됐다. RISS는 29일 공지사항을 통해 “26일 오후 7시38분 교육부 사이버안전센터에서 침해사고를 탐지, 사고 원인 및 피해 범위에 대한 조사 과정에서 27일 오전 1시 개인정보 유출 사실을 최초로 인지했다”며 “외부 공격자가 홈페이지에 악성코드를 삽입해 회원정보와 소셜로그인정보를 유출한 것으로 확인됐다”고 밝혔다.유출 항목은 △이름 △영문이름 △ID △일방향 암호화된 비밀번호 △주소 △핸드폰번호 △이",
+    "tags": [],
+    "title": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148324"
+  },
+  {
+    "author": "강현주 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148319",
+    "published": "2026-12-29T06:13:11+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "과학기술정보통신부(부총리 겸 장관 배경훈)는 최근 국내 클라우드 서비스 제공기업(CSP)의 침해사고가 지속됨에 따라, CSP 보안점검 계획을 긴급 마련했다.과기정통부는 29일 오후 서울 양재 타임스페이스에서 ‘클라우드 서비스 제공기업(CSP) 보안 간담회’를 개최했다. 이번 간담회는 과기정통부 정보보호네트워크정책실장 주재로 열렸으며, 한국인터넷진흥원(KISA) 및 국내 주요 CSP 정보보호최고책임자(CISO) 등 15여 명이 참석했다.최근 국내 클라우드 서비스에서 침해사고와 정보 유출이 지속적으로 발생하면서 클라우드 보안 전반에 대",
+    "tags": [],
+    "title": "과기정통부, 클라우드사 보안점검책 긴급마련... CSP들과 간담회",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148319"
+  },
+  {
+    "author": "강초희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148313",
+    "published": "2026-12-29T06:09:47+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "한강에서 사람이 물에 빠지는 소리를 AI가 감지하면 드론이 사고 지점으로 출동한다. 관제요원이 CCTV와 드론 영상으로 현장 상황을 확인하고 구명튜브 투하를 결정하면 119 구조대가 도착하기 전까지 초기 대응이 이뤄진다. 사운드 AI 전문기업 크랜베리(대표 이은혜)는 24일 서울 반포한강공원 세빛섬에서 한강 인명구조 피지컬 AI 서비스 ‘풍덩’의 실증 성과를 공개하는 시연회를 마련했다.이번 사업은 과학기술정보통신부와 정보통신산업진흥원(NIPA) ‘2026년 AI 응용제품 신속 상용화 지원사업’의 일환으로 5월부터 추진됐다. 크랜베리",
+    "tags": [],
+    "title": "크랜베리, 한강 인명구조 피지컬 AI 서비스 ‘풍덩’ 실증",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148313"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148318",
+    "published": "2026-12-29T06:06:55+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "의료인 커뮤니티 플랫폼 ‘메디스태프’에서 외부 공격에 의한 개인정보 유출 사고가 발생했다. 메디스태프는 25일 공지사항을 통해 “23일 외부 공격자가 시스템 취약점을 이용해 일부 회원 계정에 접근해 정보를 조회했다”며 “12월 24일 오전 4시 23분부터 7시 43분까지 회원 정보를 대량으로 조회한 것으로 파악됐다”고 밝혔다.메디스태프는 같은 날 오전 5시 13분 이상 징후를 포착했으며, 오전 7시 44분경 앱 서버를 중지했다. 이후 조사 과정에서 개인정보 유출 사실이 확인됐다.유출이 확인된 항목은 △암호화된 이름(6만4984명)",
+    "tags": [],
+    "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148318"
+  },
+  {
+    "author": "강초희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148312",
+    "published": "2026-12-29T06:04:09+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "산업용 방송·음향 전문기업 인터엠(대표 조남용)이 10일 서울 피스앤파크컨벤션에서 열린 ‘2026 신기술실용화 촉진대회’에서 산업기술진흥유공 신기술실용화진흥 부문 대통령표창을 받았다고 밝혔다.산업통상부 국가기술표준원이 주최하는 신기술실용화 촉진대회는 신기술 개발과 실용화에 기여한 기업 및 유공자에게 정부포상을 수여하는 행사다. 인터엠은 외산 의존도가 높은 네트워크 오디오 분야에서 저지연 수신 기술을 자체 개발하고 상용화한 공로를 인정받았다. 올해 신기술실용화 유공기업 부문에서 포상받은 18개 기업 중 대통령표창을 받은 기업은 인터엠",
+    "tags": [],
+    "title": "인터엠, 네트워크 오디오 기술 국산화 공로 대통령표창 수상",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148312"
+  },
+  {
+    "author": "강현주 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148293",
+    "published": "2026-12-29T06:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "“이스라엘 보안 산업과 국가 방어 체계의 동력은 ‘역동적인 협력 구조’와 ‘적극적인 국제 공조’입니다. 탄탄한 제조 및 IT 인프라를 갖춘 한국은 글로벌 보안 시장에서 이스라엘과의 파트너십으로 시너지를 낼 잠재력이 큽니다.”타마르 마론 코셔(Tamar Maron Kosher) 주한 이스라엘 대사관 경제참사관 겸 경제무역대표부(TradeIL) 대표는 와의 인터뷰에서 이 같이 밝혔다.2022년부터 주한이스라엘대사관 경제참사관을 맡아 온 쿄셔 대표는 이 직책을 맡은 최초의 여성이다. 이스라엘 기업들이 한국 시장에 진출하고 사업",
+    "tags": [],
+    "title": "“이스라엘 보안 산업의 힘은 ‘국제공조’의 묘” [K-시큐리티 글로벌 도약-강국동향③]",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148293"
+  },
+  {
+    "author": "강현주 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148317",
+    "published": "2026-12-29T05:48:57+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "과학기술정보통신부가 ‘사이버 보안 특화 AI 파운데이션 모델’(보안특파모)을 당초 목표인 내년 7월보다 앞당겨 1월부터 현장에 투입한다. 류제명 과기정통부 제2차관은 이주희 더불어민주당 의원이 보안특파모 준비 상황에 대해 질문하자 이같이 밝혔다.류 차관은 “보안 특화 AI 모델 개발은 내년 7월 목표로 해왔다”며 “추가적 자원인 그래픽처리장치(GPU) 등을 더 투입해 1월쯤 중간 버전을 만들어내 그것들부터 현장에 투입하려 한다\\\"고 답변했다.네이버클라우드 등 33개 조직으로 구성된 컨소시엄은 현재 보안특파모를 개발 중이다. 주요 정보",
+    "tags": [],
+    "title": "류제명 차관 “보안특파모 1월부터 현장 투입... GPU 추가 지원”",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148317"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148316",
+    "published": "2026-12-29T05:46:42+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "토스증권에서 거래처 개인정보가 유출됐다. 업무상 대금 지급 대상자 명단 관리 시스템이 외부와 연결되면서 이 명단에 포함된 개인정보를 비인가자가 조회, 유출한 것으로 확인됐다. 29일 토스증권 공지에 따르면, 외부에 설문을 공개하는 과정에서 급여와 대금 등 업무상 지급할 금액을 정산하기 위해 관리하는 지급 대상자 명단을 조회하는 기능이 잘못 연결됐고, 외부에서 명단을 조회할 수 있는 상태가 되면서 이번 사고가 발생한 것으로 파악됐다.17일 외부 비정상적 접근 및 정보조회가 발생했고 26일 이를 차단하기까지 외부 IP에서 반복적으로 명",
+    "tags": [
+      "금융"
+    ],
+    "title": "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148316"
+  },
+  {
+    "author": "강현주 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148315",
+    "published": "2026-12-29T05:35:02+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "류제명 과학기술정보통신부 제2차관이 “국가안보실을 중심으로 사이버 보안 전담기구 구성 작업이 진행 중”이라고 밝혔다.류 차관은 29일 국회 과학기술정보방송통신위원회 전체회의에서 진행된 ‘개인정보 유출 등 대규모 사이버 침해사고 관련 현안보고’에 출석해 이같이 답변했다.이 날 회의에서 류 차관은 최근 잇따른 사이버 침해사고들에 대한 범정부 대응체계 개편 상황에 대해 밝혔다. 특히 정부가 침해 사고 대응을 위한 ‘사이버차르’ 구성을 논의해 온 가운데 류 차관이 사이버 보안 전담기구에 대해 언급해 눈길을 끌었다.사이버차르는 부처와 기관별",
+    "tags": [],
+    "title": "사이버차르 속도... “국가안보실 중심 사이버 보안 전담기구 구성 중”",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148315"
+  },
+  {
+    "author": "김기찬 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148314",
+    "published": "2026-12-29T05:28:15+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "대한의사협회에서 해킹 공격으로 인해 개인정보가 유출되는 사고가 발생했다. 협회는 29일 공지사항을 통해 “해커가 협회 홈페이지에 24일 침입해 회원정보를 유출한 사실을 확인했다”며 “협회는 27일 구축업체의 연락으로 유출 사실을 인지했다”고 공지했다. 유출 항목은 △성명 △면허번호 △성별 △생년월일 △휴대전화 △자택전화 △이메일 △자택주소 △면허 취득일 △전문 과목 △출신 의대 △신고 상태 △소속 의사회 △근무 정보 △입회비 내역 △징계 여부 △개인정보 동의 여부 △의협신문 구독번호 △발송처 등이다. 협회는 해킹 사고 인지 진후 공",
+    "tags": [],
+    "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148314"
+  },
+  {
+    "author": "한세희 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148308",
+    "published": "2026-12-29T05:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "어느새 인공지능(AI)은 일상의 편리함을 넘어 우리 사회의 안전과 자산을 위협하는 거대한 그림자로 다가오고 있다. 과거 범죄에 대한 대중의 공포는 주로 절도, 강도, 살인 등 물리적 폭력을 수반하는 전통적 강력범죄에 집중되어 있었다.그러나 최근 소셜 빅데이터 분석 결과는 범죄의 패러다임이 완전히 뒤바뀌었음을 경고한다. 빅데이터 분석 도구 썸트렌드(SomeTrend)를 통해 최근 한 달간(2026년 11월 24일~12월 23일) ‘AI 범죄’에 대한 연관어를 분석해 보면, 이러한 현실이 여실히 드러난다.분석 결과에서 가장 두드러진 핵",
+    "tags": [
+      "AI"
+    ],
+    "title": "[배종찬의 보안 빅데이터] 흉악범죄보다 무서운 AI 범죄의 경제적 습격",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148308"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148303",
+    "published": "2026-12-29T04:34:01+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "학술 출판사 스프링거네이처가 사이버 공격을 받아 이 회사 플랫폼에 올라 있는 방대한 과학 연구 자료를 볼 수 없게 됐다. 성탄절 전날인 24일(현지시각) 공격을 탐지한 지 나흘이 지났지만 접속이 언제 정상으로 돌아올지는 알 수 없다.스프링거네이처는 27일 보도자료를 내 사고 사실을 알렸다. 회사는 침입 사실을 알자마자 “데이터를 보호하려고 즉각 조치했다”며 여러 시스템과 플랫폼을 선제적으로 닫았다고 밝혔다. 회사는 외부 사이버 보안 전문가를 불러 조사하고 있으며 연구 기록에 피해가 있었다는 증거는 없다고 설명했다.스프링거네이처는 과",
+    "tags": [],
+    "title": "‘네이처’도 접속 불가... 스프링거네이처, 공격 탐지 나흘 지나도 학술지 접속 차질",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148303"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148304",
+    "published": "2026-12-29T04:30:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "프랑스 AI 기업 미스트랄AI가 코딩·업무 도구 ‘바이브(Vibe)’의 클라우드 작업 공간 일부가 침해됐다고 공개했다. 고객의 소스코드와 파일, AI 세션 기록이 노출됐을 수 있다. 미스트랄은 24일(현지시각)부터 피해 고객에게 사고를 알리기 시작했고, 27일 사고 사실을 인정했다.침해된 곳은 바이브가 쓰는 클라우드 샌드박스다. 샌드박스는 작업할 때 잠시 만들어 쓰는 격리된 작업 공간이다. 정체가 밝혀지지 않은 공격자가 이 가운데 회사 표현으로 ‘제한된 수’의 샌드박스에 무단 접근했다. 피해 샌드박스는 11월 3~4일 만들어져 공격",
+    "tags": [],
+    "title": "임시 작업 공간 속 코드 노출됐을 수도... 미스트랄AI, ‘바이브’ 샌드박스 침해 공개",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148304"
+  },
+  {
+    "author": "엄호식 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148310",
+    "published": "2026-12-29T04:00:24+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "산업통상부(장관 김정관)와 고용노동부(장관 김영훈)는 국제 안전표준 제정에 앞서 현장 기준을 선제적으로 제시하는 ‘휴머노이드 로봇 안전 가이드’를 마련해 배포한다고 밝혔다.최근 휴머노이드 로봇의 산업 현장 도입이 빠르게 확산하고 있으나, 세부 안전기준과 국제표준이 없어 현장에서 점검 범위와 조치 방안을 판단하기 어려웠다. 이에 양 부처는 로봇 제조기업, 표준·안전 전문가, 한국로봇산업진흥원, 한국산업안전보건공단 등 관계기관의 의견을 수렴해 안전 사각지대 해소에 나섰다.이번 가이드는 이족형과 바퀴형 휴머노이드의 특성을 모두 반영해 세",
+    "tags": [],
+    "title": "산업부·노동부, ‘휴머노이드 로봇 안전 가이드’ 배포",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148310"
+  },
+  {
+    "author": "정지원 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148305",
+    "published": "2026-12-29T04:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "마크 고든 미국 와이오밍 주지사가 28일(현지시각) 주 정부 웹 서버와 시스템을 겨냥한 잇단 사이버 공격에 비상사태를 선포했다. 행정명령은 12월 8일께부터 25일께까지 공격 4건이 있었다고 기록했다. 주지사실은 이번 선포로 주 정부 부처인 기업기술서비스부(ETS)가 주 방위군 등의 지원을 받아 대응 작업을 이어 갈 수 있다고 설명했다.행정명령에 따르면 12월 8일께 주 재무 시스템 공급업체 CGI가 데이터센터에서 수상한 활동이 나타나자 시스템을 닫으면서 주 재무 시스템과 관련 업무가 차질을 빚었다. 주 당국은 9일께 크라우드스트라",
+    "tags": [],
+    "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148305"
+  },
+  {
+    "author": "강현주 기자",
+    "category": "news",
+    "id": "https://www.boannews.com/news/articleView.html?idxno=148311",
+    "published": "2026-12-29T03:00:00+00:00",
+    "severity": "info",
+    "source": "보안뉴스",
+    "summary": "학생은 AI에게 묻기전에 먼저 생각하고, 본인이나 친구의 이름·생일·주소 같은 개인정보는 입력하지 않는다. 교사는 학생의 핵심수행을 AI가 대신하지 않도록 수행평가 단계와 범위를 구분하도록 한다. 유출이나 오류·편향·환각 등 문제 발생 시 즉시 사용을 멈추고 교사·보호자에게 도움을 요청한다.이 같은 내용이 학교 현장의 생성형 AI 활용 기준으로 제시됐다.과학기술정보통신부(부총리 겸 장관 배경훈)와 교육부(장관 직무대행 최은옥)는 30일 ‘학교에서의 안전한 생성형 AI 활용 가이드’를 배포한다. 최근 학교에서도 생성형 AI 활용이 확",
+    "tags": [
+      "AI"
+    ],
+    "title": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148311"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210589",
+    "published": "2026-12-29T18:25:31+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "글로벌 네트워크 성능 모니터링 전문기업 넷스카우트(NETSCOUT, 지사장 김재욱)는 기업과 기관의 양자내성암호(PQC·Post-Quantum Cryptography) 전환을 지원하는 패킷 기반 네트워크 인텔리전스를 제공한다고 29일 밝혔다.넷스카우트는 실제 네트워크에서 주고받는 데이터 패킷을 분석해 기존 암호화 자산 목록에서 누락된 보안 위험과 시스템 간 의존 관계를 파악하고, 이를 바탕으로 양자내성암호 전환 우선순위 설정과 적용 결과 검증을 지원한다.특히 암호체계 전환 과정에서 발생할 수 있는 서비스 성능 저하와 연결 장애를 파",
+    "tags": [],
+    "title": "넷스카우트, 패킷 분석 기반 양자내성암호 전환 지원…숨은 암호화 보안 위험 식별",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210589"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210587",
+    "published": "2026-12-29T18:20:11+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "스타벅스 5천원권을 무료로 지급한다며 이용자들을 유인한 뒤 스마트폰에 악성 앱을 설치하도록 유도하는 피싱 공격이 발견됐다. 해당 악성 앱에는 스마트폰의 최고 관리자 권한을 획득하고 이용자의 비밀번호와 암호화폐 지갑 정보까지 탈취할 수 있는 기능이 포함된 것으로 확인됐다.AI 보안 전문기업 누리랩(대표 최원혁)은 최근 스타벅스 상품권 지급을 사칭한 피싱 사이트를 발견하고, 해당 사이트에서 유포된 안드로이드 악성 앱 ‘TT Rewards’의 정밀 분석 결과를 29일 공개했다.이번 공격은 인지도가 높은 브랜드와 소액 상품권으로 이용자의",
+    "tags": [
+      "피싱"
+    ],
+    "title": "누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210587"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210586",
+    "published": "2026-12-29T18:11:53+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "AI 기반 융합보안 기술 기업 지슨(대표 한동진, 코스닥 446840)이 약 30억원 규모의 소액공모 유상증자에 2천억원이 넘는 청약 자금을 유치하며 최종 경쟁률 66.70대 1을 기록했다.지슨은 지난 28일 SK증권을 통해 진행한 일반공모 유상증자 청약 결과, 총 661건, 7,725만6,908주의 청약이 접수됐다고 29일 밝혔다. 청약금액은 총 2,000억9,539만1,720원이다.이번 유상증자는 기명식 보통주 115만8,301주를 주당 2,590원에 발행하는 방식으로 진행됐다. 모집총액은 29억9,999만9,590원이다.지난",
+    "tags": [
+      "금융"
+    ],
+    "title": "지슨, 유상증자 청약에 2천억원 몰려…경쟁률 66.70대 1 기록",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210586"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210585",
+    "published": "2026-12-29T18:00:15+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "정보보호 전문기업 수산아이앤티(대표 정은아)가 유해사이트 차단 솔루션과 SSL 가시성 솔루션에 양자내성암호(PQC·Post-Quantum Cryptography) 기술을 적용하고 기업과 공공기관의 차세대 암호체계 전환 지원에 나선다.수산아이앤티는 유해사이트 차단 솔루션 ‘eWalker SWG’와 SSL 가시성 솔루션 ‘ePrism SSL VA’에 국제표준 기반의 하이브리드 양자내성 키 교환 기술을 적용했다고 29일 밝혔다.이번 기술 적용은 양자내성암호 도입 과정에서 발생할 수 있는 암호화 트래픽 분석과 보안 검사의 공백을 최소화하고",
+    "tags": [],
+    "title": "수산아이앤티, 유해사이트 차단·SSL 가시성 솔루션에 양자내성암호 적용",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210585"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210584",
+    "published": "2026-12-29T17:57:53+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "이글루코퍼레이션이 창립 27년 만에 창업자 중심의 경영 체제에서 전문경영인 각자대표 체제로 전환한다.인공지능 기반 보안 운영·분석 플랫폼 기업 이글루코퍼레이션은 29일 이사회를 열고 김은중 사업총괄 부사장과 이현서 경영총괄 부사장을 2027년 1월 1일자로 각자대표에 선임하기로 의결했다고 밝혔다.창업자인 이득춘 대표는 내년 1월 1일자로 대표이사직에서 물러나 회장 겸 이사회 의장으로서 사내이사직을 유지한다.이번 경영 체제 개편은 글로벌 AI 기술 기업으로의 도약을 위해 사업 부문별 전문성과 경영 효율성을 높이는 데 초점을 맞췄다.",
+    "tags": [
+      "AI"
+    ],
+    "title": "이글루코퍼레이션, 창립 27년 만에 각자대표 체제 전환…김은중·이현서 선임",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210584"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210583",
+    "published": "2026-12-29T17:55:16+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "OT(운영기술) 보안 전문기업 센스톤(대표 유창훈)은 글로벌 인증기관 DNV로부터 산업제어시스템 보안 국제표준인 ‘IEC 62443-4-1’과 ‘IEC 62443-4-2’ 인증을 국내 보안솔루션 기업 중 최초로 획득했다고 29일 밝혔다.이번 인증으로 센스톤은 OT 엔드포인트 접근통제 솔루션 ‘OTAC Trusted Access Gateway(TAG)’ 핵심 소프트웨어의 개발 체계와 제품 보안 기능이 모두 국제표준에 부합한다는 점을 제3자 심사를 통해 인정받았다.센스톤은 한국수자원공사와 진행한 현장 검증에 국제표준 인증을 더해 국내외",
+    "tags": [],
+    "title": "센스톤, 국내 보안솔루션 기업 최초 OT 보안 국제표준 ‘IEC 62443-4-1·4-2’ 인증 획득",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210583"
+  },
+  {
+    "author": "길민권 기자",
+    "category": "news",
+    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210582",
+    "published": "2026-12-29T17:52:47+00:00",
+    "severity": "info",
+    "source": "데일리시큐",
+    "summary": "스텔스모어(StealthMole)가 2027년 1월 7일 서울 양재 aT센터에서 AI 기반 자동화 침투 테스트 프레임워크 ‘ARTEX’ 실전 교육을 개최한다. 교육 참가비를 6만원 할인받을 수 있는 얼리버드 신청은 오는 12월 31일 마감된다.최근 인공지능 기술의 발전으로 사이버 공격의 자동화와 고도화가 가속화되면서 기업과 기관의 보안 담당자들에게도 AI를 활용한 보안 점검과 취약점 진단 역량이 중요해지고 있다.이번 교육은 AI 기술이 실제 사이버보안 업무에 어떻게 적용되는지 살펴보고, 참가자들이 직접 자동화 침투 테스트 환경을 구",
+    "tags": [
+      "AI"
+    ],
+    "title": "스텔스모어, AI 자동화 침투 테스트 ‘ARTEX’ 실전 교육…31일 얼리버드 마감",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210582"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "published": "2026-12-29T07:50:25+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+    "tags": [
+      "제로데이"
+    ],
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "published": "2026-12-29T04:18:04+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+    "tags": [
+      "제로데이"
+    ],
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "published": "2026-12-29T04:07:44+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+    "tags": [],
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "published": "2026-12-29T03:48:40+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+    "tags": [],
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "published": "2026-12-29T03:36:54+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+    "tags": [
+      "RCE"
+    ],
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "published": "2026-12-29T03:18:00+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+    "tags": [],
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "published": "2026-12-29T03:17:05+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+    "tags": [],
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+  },
+  {
+    "author": "info@thehackernews.com (The Hacker News)",
+    "category": "high",
+    "id": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "published": "2026-12-29T03:01:25+00:00",
+    "severity": "info",
+    "source": "The Hacker News",
+    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+    "tags": [],
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+  },
+  {
+    "author": "Sergiu Gatlan",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "published": "2026-12-29T10:56:50+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+    "tags": [],
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+  },
+  {
+    "author": "Sergiu Gatlan",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "published": "2026-12-29T09:16:32+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+    "tags": [],
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+  },
+  {
+    "author": "Sergiu Gatlan",
+    "category": "high",
+    "id": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "published": "2026-12-29T08:14:58+00:00",
+    "severity": "info",
+    "source": "BleepingComputer",
+    "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "tags": [],
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  },
+  {
+    "author": "Pierluigi Paganini",
+    "category": "high",
+    "id": "https://securityaffairs.com/?p=206805",
+    "published": "2026-12-29T08:09:52+00:00",
+    "severity": "info",
+    "source": "Security Affairs",
+    "summary": "Hackers reportedly breached Samsung through a compromised vendor certificate, exposing 1,600+ phone numbers and 145 employee names. A South Korean lawmaker just confirmed what cybersecurity people have been warning about for years: even a company with the biggest security budget in the country can get hit through the back door. Member of Parliament Kim Hyung-yun […]",
+    "tags": [],
+    "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
+    "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html"
+  },
+  {
+    "author": "ATCP",
+    "category": "research",
+    "id": "https://asec.ahnlab.com/97437/",
+    "published": "2026-12-22T15:00:00+00:00",
+    "severity": "info",
+    "source": "AhnLab ASEC",
+    "summary": "Contents This report compiles statistics and case studies—including distribution channels, the number of Infostealers, the number of detections, and the companies disguised to appear as if they were the target—for new Infostealers collected over the course of November 2026. ASEC (AhnLab SEcurity intelligence Center (ASEC) conducted this analysis based on samples obtained through its Automated […]",
+    "tags": [],
+    "title": "November 2026 Infostealer Trend Report",
+    "url": "https://asec.ahnlab.com/en/97437/"
+  },
+  {
+    "author": "",
+    "category": "ai",
+    "id": "CBMiS0FVX3lxTE93X0R3aEQwbnlmUjBOWWU0cTBXc0tfRHFfbjU3REtTVVhhM3BIbm11UVg3azFCMmhkVVZ1Y05vTDdRSzlscVFwcGRVYw",
+    "outlet": "GeekNews",
+    "published": "2026-12-28T03:46:47+00:00",
+    "severity": "info",
+    "source": "AI 벤더 보안뉴스",
+    "summary": "Anthropic, Claude Desktop에 숨겨진 기기 정보 수집 모듈 논란에 테스트 종료",
+    "tags": [],
+    "title": "Anthropic, Claude Desktop에 숨겨진 기기 정보 수집 모듈 논란에 테스트 종료",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93X0R3aEQwbnlmUjBOWWU0cTBXc0tfRHFfbjU3REtTVVhhM3BIbm11UVg3azFCMmhkVVZ1Y05vTDdRSzlscVFwcGRVYw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiekFVX3lxTFA0UnlmVE5LLXNEcWRNZ29TeHNHNjRQcTlNbkc0UmQtOWp1enVVSHBtWnJfWVI5MTFrQ2ZXRHBJeVpkcG9EbXFHRVphSnY2clZ5WU9yOTZPNjBWdlZIZllJQS1ROVhLNUxyNVBEUU56SzhMRV9sdkZwSmJB",
+    "outlet": "서울신문",
+    "published": "2026-12-29T08:49:30+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "[단독] 우리銀, 해킹 12시간 전 감지에도 속수무책…금융권 ‘보안 구멍’ 이어져",
+    "tags": [
+      "금융"
+    ],
+    "title": "[단독] 우리銀, 해킹 12시간 전 감지에도 속수무책…금융권 ‘보안 구멍’ 이어져",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0UnlmVE5LLXNEcWRNZ29TeHNHNjRQcTlNbkc0UmQtOWp1enVVSHBtWnJfWVI5MTFrQ2ZXRHBJeVpkcG9EbXFHRVphSnY2clZ5WU9yOTZPNjBWdlZIZllJQS1ROVhLNUxyNVBEUU56SzhMRV9sdkZwSmJB?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiY0FVX3lxTE5EVzhPbkRnMzBGeUJ4VHhmYUpoZHdVamw2NVZ2MFVwNWV0ZmFUSHZ5ZHk5dmw1UzZXNkxpNWNZaDBSaFZ3allsSXNjdFUxT2dwcGw5Wmc0dU9lWXJQNXRSZ3YwRQ",
+    "outlet": "조세금융신문",
+    "published": "2026-12-29T06:44:13+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "대형 금융사가 포착한 해킹 정보, 중소형 금융사도 실시간으로 본다",
+    "tags": [
+      "금융"
+    ],
+    "title": "대형 금융사가 포착한 해킹 정보, 중소형 금융사도 실시간으로 본다",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EVzhPbkRnMzBGeUJ4VHhmYUpoZHdVamw2NVZ2MFVwNWV0ZmFUSHZ5ZHk5dmw1UzZXNkxpNWNZaDBSaFZ3allsSXNjdFUxT2dwcGw5Wmc0dU9lWXJQNXRSZ3YwRQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMigAFBVV95cUxNSUUtc3ZzQ0w5WE1PSWt0XzNDeVhGU2R5WndKUTVvQV9jWTB3V3JzV3ZfdWp4bnpnTEF5SnIyMURTQi1JRDVmakZ2Q2tDUXdsaGJIM3JBNlN1VHE4dDVTUDVob1hVMGx5Q25ncUIxMVhSSzJTZGxfSV9HRVhHQlctVQ",
+    "outlet": "이데일리",
+    "published": "2026-12-29T03:09:58+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 올해 19개 금융사에 AI서비스 레드티밍 실시",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 올해 19개 금융사에 AI서비스 레드티밍 실시",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSUUtc3ZzQ0w5WE1PSWt0XzNDeVhGU2R5WndKUTVvQV9jWTB3V3JzV3ZfdWp4bnpnTEF5SnIyMURTQi1JRDVmakZ2Q2tDUXdsaGJIM3JBNlN1VHE4dDVTUDVob1hVMGx5Q25ncUIxMVhSSzJTZGxfSV9HRVhHQlctVQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMib0FVX3lxTE5Rdk9UaWdMVUJzVGhzZG9NYUxyc0FUVENldE1feGpicUJzeE5HNXpjaUhoSHFSRTM5QmJ6LUZQdnJZdTJuUE9vamdOQ29wRHdGdDdqQkxKZjlyMENwVnlPMnRlWlltYUFSTW5YYzRvTdIBc0FVX3lxTE5UdlQ2OXBDcG1Vam1GNXFDa3ducnNwdDA3am9Qc1ZFdkZGRnpseVZTMFQtdEQ1UWc3LW5Xa21LSElOTDlGV25fTjdHck50RHViSnB1Nk0zd01MQ1BZNGNUZjRhUndWWDEtWE9ubEFSTzVaT2s",
+    "outlet": "뉴스웍스",
+    "published": "2026-12-29T06:13:29+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 사이버대응본부 둘로 나눈다…침해사고 조사팀도 2개로",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 사이버대응본부 둘로 나눈다…침해사고 조사팀도 2개로",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Rdk9UaWdMVUJzVGhzZG9NYUxyc0FUVENldE1feGpicUJzeE5HNXpjaUhoSHFSRTM5QmJ6LUZQdnJZdTJuUE9vamdOQ29wRHdGdDdqQkxKZjlyMENwVnlPMnRlWlltYUFSTW5YYzRvTdIBc0FVX3lxTE5UdlQ2OXBDcG1Vam1GNXFDa3ducnNwdDA3am9Qc1ZFdkZGRnpseVZTMFQtdEQ1UWc3LW5Xa21LSElOTDlGV25fTjdHck50RHViSnB1Nk0zd01MQ1BZNGNUZjRhUndWWDEtWE9ubEFSTzVaT2s?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiRkFVX3lxTE9jRGN3SVU5Mkl4YWZRM3dQY3p3b2JCSzVJUXNCQmczWFExRXk3SlQzQ1lFZVVzb2tfc0prbTJGUnM2WmVLalE",
+    "outlet": "Daum",
+    "published": "2026-12-29T06:32:19+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원 \"범용 AI 보안 장치 한계\"…금융 특화 보안 시장 열린다",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원 \"범용 AI 보안 장치 한계\"…금융 특화 보안 시장 열린다",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jRGN3SVU5Mkl4YWZRM3dQY3p3b2JCSzVJUXNCQmczWFExRXk3SlQzQ1lFZVVzb2tfc0prbTJGUnM2WmVLalE?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiT0FVX3lxTE83bzhxdTFuZWNJRXcycjZ5anowckVTOTlIU0xLbnloUnU1QzkwaUxOZzFTTVNzbmVTS1ZEa29NU19uZDdyMGNzMEt6MFNmMVU",
+    "outlet": "바이라인네트워크",
+    "published": "2026-12-29T01:49:19+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, 내년 금융권 AI 에이전트 보안 점검 기준 강화",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, 내년 금융권 AI 에이전트 보안 점검 기준 강화",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83bzhxdTFuZWNJRXcycjZ5anowckVTOTlIU0xLbnloUnU1QzkwaUxOZzFTTVNzbmVTS1ZEa29NU19uZDdyMGNzMEt6MFNmMVU?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMib0FVX3lxTE1kOUF6bHZ6Tjk1YUxpc2FSV3NzbV9ka3ZIVmtPa21Sa1V1MUx1cF81a3Q3bDVhM0h0RG15bTU0Y2JmSEFmSzhralFtTTIyb1Z1VmczaDZkbnZuYkFJckpwNl8wbXFEUjB2Yk5NX2NOdw",
+    "outlet": "이코노미사이언스",
+    "published": "2026-12-29T03:22:15+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금융보안원, AI가 직접 이체하는 시대…AI 에이전트 보안 점검 강화",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융보안원, AI가 직접 이체하는 시대…AI 에이전트 보안 점검 강화",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOUF6bHZ6Tjk1YUxpc2FSV3NzbV9ka3ZIVmtPa21Sa1V1MUx1cF81a3Q3bDVhM0h0RG15bTU0Y2JmSEFmSzhralFtTTIyb1Z1VmczaDZkbnZuYkFJckpwNl8wbXFEUjB2Yk5NX2NOdw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMie0FVX3lxTE5zN2IxczNqUFAxQkVUYlJRZmEyb1daSDJrZnV5eTI0bG5Jc09xVWdjaDlKcl80aGNYWGdnVld5Q3RCSDVaaTFHLVpFS1V0WEJNdXpLSWtLVm1KYVBnZ3NjOXRfT2pERkY4dHdtSWJWNzJHUzJ6NUFOM3RhWdIBgAFBVV95cUxQdUh2WW9Ob2lmdjdVbE1Ba182YzlpY1VQSU55ajFHX0s2bHZGVnB3Z1QzNURSbEE2b2NNeV9STXlxaS0tNWdMUVhtUUlvSnc5OFBDRjBEbkQzUF9GLURPZFBzTG5JaV9rcU9lWnFWamdfMmNlYVU5bktZbmt2XzFrZA",
+    "outlet": "뉴데일리 경제",
+    "published": "2026-12-29T03:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "금감원, '위협정보 공유 플랫폼' 시범운영 개시 … 금융권 공동 대응 강화",
+    "tags": [
+      "금융"
+    ],
+    "title": "금감원, '위협정보 공유 플랫폼' 시범운영 개시 … 금융권 공동 대응 강화",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zN2IxczNqUFAxQkVUYlJRZmEyb1daSDJrZnV5eTI0bG5Jc09xVWdjaDlKcl80aGNYWGdnVld5Q3RCSDVaaTFHLVpFS1V0WEJNdXpLSWtLVm1KYVBnZ3NjOXRfT2pERkY4dHdtSWJWNzJHUzJ6NUFOM3RhWdIBgAFBVV95cUxQdUh2WW9Ob2lmdjdVbE1Ba182YzlpY1VQSU55ajFHX0s2bHZGVnB3Z1QzNURSbEE2b2NNeV9STXlxaS0tNWdMUVhtUUlvSnc5OFBDRjBEbkQzUF9GLURPZFBzTG5JaV9rcU9lWnFWamdfMmNlYVU5bktZbmt2XzFrZA?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYkFVX3lxTFBuMmRYcHcyUUNBVkVWejNfSFlQMXNqVWVWUVdQdGlLSF9hM0J3dTJkY0Z3Y3pOY3JCSHlUQ1ZaMWg3dlY1a2VqdEJsVktmNGpMQnNaMjRUTlYyREpBczR3NDVB",
+    "outlet": "뉴스1",
+    "published": "2026-12-29T03:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "해킹에 뚫린 금융권, 공격정보 '실시간 공유'…대형사 52곳부터",
+    "tags": [
+      "금융"
+    ],
+    "title": "해킹에 뚫린 금융권, 공격정보 '실시간 공유'…대형사 52곳부터",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuMmRYcHcyUUNBVkVWejNfSFlQMXNqVWVWUVdQdGlLSF9hM0J3dTJkY0Z3Y3pOY3JCSHlUQ1ZaMWg3dlY1a2VqdEJsVktmNGpMQnNaMjRUTlYyREpBczR3NDVB?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYEFVX3lxTE05Y1cxQVQ3NXVjcmVJUjZTQ05TRnY5TUJZSERmUUtpRDBQWGFVWEtHbENyUGxLTjBpTVJrSWFJYlh3bU5SYzdzcWtXUFpyQlEwYWVDU2dSUlZva09BSF9ZUdIBeEFVX3lxTE12TTBsT0EzajltNkZzMF9KX2JnR1VIeTF2bEdUb3JMT2h6VjdtR0hITHA5aFBXZklUUGNqNmhURUFZZkF4Qk5UeDZCN3EzSC1IZ21hMy1EeHBHMWpOYi05ZmJKM3ppUlM0YjJVOGpPMDVQMkNJdlUtQQ",
+    "outlet": "뉴시스",
+    "published": "2026-12-29T03:00:00+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "해킹 정보 실시간 공유…금감원, '위협정보 공유 플랫폼' 가동",
+    "tags": [],
+    "title": "해킹 정보 실시간 공유…금감원, '위협정보 공유 플랫폼' 가동",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05Y1cxQVQ3NXVjcmVJUjZTQ05TRnY5TUJZSERmUUtpRDBQWGFVWEtHbENyUGxLTjBpTVJrSWFJYlh3bU5SYzdzcWtXUFpyQlEwYWVDU2dSUlZva09BSF9ZUdIBeEFVX3lxTE12TTBsT0EzajltNkZzMF9KX2JnR1VIeTF2bEdUb3JMT2h6VjdtR0hITHA5aFBXZklUUGNqNmhURUFZZkF4Qk5UeDZCN3EzSC1IZ21hMy1EeHBHMWpOYi05ZmJKM3ppUlM0YjJVOGpPMDVQMkNJdlUtQQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMidEFVX3lxTE5KVEswTURoMWNJNHRwSWMtZFZFbEtleXNuZFl3QnhubkRxMG1ZTE5IMGdWZTN5MnhiWHZZOVJBcFViYmNLNjJVNzByRkNSUmRob0JyMm9BMXZSb2YxbUFjNGY5WDBHd2pIZEpscEpuWWJCb0dY",
+    "outlet": "파이낸셜포스트",
+    "published": "2026-12-29T04:27:55+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "해킹 포착 즉시 ‘전 금융권 경보’…대형사 52곳 방어망 켠다",
+    "tags": [
+      "금융"
+    ],
+    "title": "해킹 포착 즉시 ‘전 금융권 경보’…대형사 52곳 방어망 켠다",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KVEswTURoMWNJNHRwSWMtZFZFbEtleXNuZFl3QnhubkRxMG1ZTE5IMGdWZTN5MnhiWHZZOVJBcFViYmNLNjJVNzByRkNSUmRob0JyMm9BMXZSb2YxbUFjNGY5WDBHd2pIZEpscEpuWWJCb0dY?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMicEFVX3lxTE1MY190QUdkbTVxT3pGS3R5eHNrX3ktOU1oZW1sbnZjcTNxZi00dGV0VWxocloxTHFjRmpDOVF4eVo2VlNMVVU0NEFRY09RQjJ0NWFIeGtkUlRXRmY5OU55ckhPdk9obUVYRkd6VUppTWrSAXRBVV95cUxNTTM5M3NlWm5ZX0F6UTlUQWl0SV8wOVJMakQwRmQxTVJzejgzUG1nckhCUEpZSUhHZTFJaGJ6X21PY1U1bnkycWFkTV9PNnI3Y2NqcEpqZG9MVEVKSEFNRTROblE4UjRpU19jVWplWElBVV9HTQ",
+    "outlet": "스포츠한국",
+    "published": "2026-12-29T06:28:50+00:00",
+    "severity": "info",
+    "source": "금융보안원",
+    "summary": "한 금융사 노린 해킹, 다른 금융사도 바로 확인한다",
+    "tags": [
+      "금융"
+    ],
+    "title": "한 금융사 노린 해킹, 다른 금융사도 바로 확인한다",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MY190QUdkbTVxT3pGS3R5eHNrX3ktOU1oZW1sbnZjcTNxZi00dGV0VWxocloxTHFjRmpDOVF4eVo2VlNMVVU0NEFRY09RQjJ0NWFIeGtkUlRXRmY5OU55ckhPdk9obUVYRkd6VUppTWrSAXRBVV95cUxNTTM5M3NlWm5ZX0F6UTlUQWl0SV8wOVJMakQwRmQxTVJzejgzUG1nckhCUEpZSUhHZTFJaGJ6X21PY1U1bnkycWFkTV9PNnI3Y2NqcEpqZG9MVEVKSEFNRTROblE4UjRpU19jVWplWElBVV9HTQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMigAFBVV95cUxPQlFBQ1FuTW5weHh2czFnOGlGWmN4Nkk2ckpiVXRWSDFlVzBvd2JuclVRWjRqNFdxQ3R4ZU80WkFJNTN0bjBGdThTUVpSam5DYms1MmxqalU5WGxiQ2hZQjBaUTVKdmFUZzhGTHJ2M29tUzdxWkR6M1djSTN0cUlYOQ",
+    "outlet": "이데일리",
+    "published": "2026-12-29T04:25:20+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "공공 개인정보 보호 전담인력 1.9배↑…402명 확충",
+    "tags": [],
+    "title": "공공 개인정보 보호 전담인력 1.9배↑…402명 확충",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlFBQ1FuTW5weHh2czFnOGlGWmN4Nkk2ckpiVXRWSDFlVzBvd2JuclVRWjRqNFdxQ3R4ZU80WkFJNTN0bjBGdThTUVpSam5DYms1MmxqalU5WGxiQ2hZQjBaUTVKdmFUZzhGTHJ2M29tUzdxWkR6M1djSTN0cUlYOQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYEFVX3lxTE5iVGN3Tm5sV09vSmphTHRwX3M3NjdrczVfWmlPTWhkYnRFYlpRYzFoWEltcTlCellkWVhUSDNTZTlIUDhUSGU4ajdBdGxleWFBNnFGOWdEbFJQWFJsOWxrMtIBeEFVX3lxTE5lR1ctd29ENkM4RXVQT3dyTnpJREdCTnU5em5SYUUtUXJkXzFKZ1hRS0JZaEV6QTE1cWV5Qks1YWNSaVk3Ymo3VlV2X2g1akZMM2s3TzctZkpjeU01MXFwcWV5dkpFaHkzOFdtMFNlbV82SE9lZnJQVA",
+    "outlet": "뉴시스",
+    "published": "2026-12-29T07:37:16+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "'징벌적 과징금 도입'팀 1000만원·'쿠팡 조사'팀 300만원…개인정보위 공무원 포상",
+    "tags": [],
+    "title": "'징벌적 과징금 도입'팀 1000만원·'쿠팡 조사'팀 300만원…개인정보위 공무원 포상",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iVGN3Tm5sV09vSmphTHRwX3M3NjdrczVfWmlPTWhkYnRFYlpRYzFoWEltcTlCellkWVhUSDNTZTlIUDhUSGU4ajdBdGxleWFBNnFGOWdEbFJQWFJsOWxrMtIBeEFVX3lxTE5lR1ctd29ENkM4RXVQT3dyTnpJREdCTnU5em5SYUUtUXJkXzFKZ1hRS0JZaEV6QTE1cWV5Qks1YWNSaVk3Ymo3VlV2X2g1akZMM2s3TzctZkpjeU01MXFwcWV5dkpFaHkzOFdtMFNlbV82SE9lZnJQVA?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiZEFVX3lxTE9RbGc2NWQ2Y0hXc1o3dHFJbVdPdHFmM0Eyek81dWNkaEdFdTc0LURNMU1aOHRfRy1PcVAyY0RXdWRha0IzQ1BGdzNpTG9weUNydV9wVWxScUdLV2h6ZFVUNHdydU4",
+    "outlet": "서울경제TV",
+    "published": "2026-12-29T05:19:31+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "공공기관 개인정보 보호 역량 강화…전담인력 402명 확대",
+    "tags": [],
+    "title": "공공기관 개인정보 보호 역량 강화…전담인력 402명 확대",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RbGc2NWQ2Y0hXc1o3dHFJbVdPdHFmM0Eyek81dWNkaEdFdTc0LURNMU1aOHRfRy1PcVAyY0RXdWRha0IzQ1BGdzNpTG9weUNydV9wVWxScUdLV2h6ZFVUNHdydU4?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiWkFVX3lxTFBhX3ZlRFVPYm9TS28zMU9UazlOZWM0VHU4WEtzMVIxS1NuUDl4RDhkLXl4WFhGUUdoa2FWdmJLX3lYeWJkWmZKSVhZdFh0VWFVRkYzaTBScnVlQQ",
+    "outlet": "아주경제",
+    "published": "2026-12-29T05:04:14+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "공공부문 개인정보 보호 전담인력 402명 확충…1년 새 두 배로",
+    "tags": [],
+    "title": "공공부문 개인정보 보호 전담인력 402명 확충…1년 새 두 배로",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhX3ZlRFVPYm9TS28zMU9UazlOZWM0VHU4WEtzMVIxS1NuUDl4RDhkLXl4WFhGUUdoa2FWdmJLX3lYeWJkWmZKSVhZdFh0VWFVRkYzaTBScnVlQQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMibkFVX3lxTE42V1h5NXBsR2wyUWYwdTl0UDBNa0NnYzNUMjN0d1RIR1cyRjlOUVdvSnNnUlZzaVk3WmE2WUlBc1lSZFVWa0w1a0VnN01uMTc2VlJ3SkFKZEl6SG9TdXdBV1hORTQ3QTlWdEh3a1F30gFyQVVfeXFMT25JNFNyNUUzcTBfb3JPNFdoVGhCaVEyb05vUTlqVmNjREZ4dFVaa0NVSE1HazhJcjA0ci1uSk9idjBXbFlpcllucHg2bF8xaUxwbUJOa01LLXF0MDd0MUVBR2k4MHhRM1BhN1FxSjl5al9B",
+    "outlet": "법률신문",
+    "published": "2026-12-29T05:22:37+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "통합 TMT센터 규제 동향 브리핑: 정부, AI 시대에 맞춰 「선제적·회복력 중심 사이버보안·개인정보보호 종합대책」 발표",
+    "tags": [],
+    "title": "통합 TMT센터 규제 동향 브리핑: 정부, AI 시대에 맞춰 「선제적·회복력 중심 사이버보안·개인정보보호 종합대책」 발표",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42V1h5NXBsR2wyUWYwdTl0UDBNa0NnYzNUMjN0d1RIR1cyRjlOUVdvSnNnUlZzaVk3WmE2WUlBc1lSZFVWa0w1a0VnN01uMTc2VlJ3SkFKZEl6SG9TdXdBV1hORTQ3QTlWdEh3a1F30gFyQVVfeXFMT25JNFNyNUUzcTBfb3JPNFdoVGhCaVEyb05vUTlqVmNjREZ4dFVaa0NVSE1HazhJcjA0ci1uSk9idjBXbFlpcllucHg2bF8xaUxwbUJOa01LLXF0MDd0MUVBR2k4MHhRM1BhN1FxSjl5al9B?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiZkFVX3lxTE1rUWNkWnIxalU1VFo2eGxFbTUyeEFjZnJJeDQ0eVE3bVRMZzd6djlURldZY0lHTk13MjlwbmRkanphR0laQTVoUnB5Z1ZDdTNzWTQtZ21ab3VFUDVPQ0dnb0I0MkdIUQ",
+    "outlet": "디일렉",
+    "published": "2026-12-29T06:32:57+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보 유출 신고 1년 새 3.4배 늘었다...대기업은 9.7배",
+    "tags": [],
+    "title": "개인정보 유출 신고 1년 새 3.4배 늘었다...대기업은 9.7배",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rUWNkWnIxalU1VFo2eGxFbTUyeEFjZnJJeDQ0eVE3bVRMZzd6djlURldZY0lHTk13MjlwbmRkanphR0laQTVoUnB5Z1ZDdTNzWTQtZ21ab3VFUDVPQ0dnb0I0MkdIUQ?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiaEFVX3lxTFByMWx2eHVkOHpucmRONE8wZjZRalllMEtxLVNPUktrMmVxWDdEOUV5bUdwcFNHMkhCckkyWnlnMExVNXFvY1UybGNOSENuc3NEeXJ0QXB1UUpfQ3U3SFlqTklEUFZNc3Jh0gFsQVVfeXFMTTNfNmJNb2ptazNmVG13RkhvSkItZUI3UFpuTG1wSTZVT0RGM2NUX3JXM0w3RE1ONllRY1dnaVVRMW1yLUFrTlAtajVXcC0zZ0pkZlMzbm04Vy0zdmpROHdGTEExWjFYdE9tdFFz",
+    "outlet": "블로터",
+    "published": "2026-12-29T06:01:01+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개보위, 공공부문 개인정보 보호 강화…전담인력 두 배 확충",
+    "tags": [],
+    "title": "개보위, 공공부문 개인정보 보호 강화…전담인력 두 배 확충",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByMWx2eHVkOHpucmRONE8wZjZRalllMEtxLVNPUktrMmVxWDdEOUV5bUdwcFNHMkhCckkyWnlnMExVNXFvY1UybGNOSENuc3NEeXJ0QXB1UUpfQ3U3SFlqTklEUFZNc3Jh0gFsQVVfeXFMTTNfNmJNb2ptazNmVG13RkhvSkItZUI3UFpuTG1wSTZVT0RGM2NUX3JXM0w3RE1ONllRY1dnaVVRMW1yLUFrTlAtajVXcC0zZ0pkZlMzbm04Vy0zdmpROHdGTEExWjFYdE9tdFFz?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMie0FVX3lxTE81VVR3YVY0X29oN2RaNkFkUVJxNS13RkVjRlJORi1ONmRTTnZoMmpXcEd5RTRQYnJEY290b0NIRmlzUTBOQlNuM0FQblBCZU84X0htNTByd182TGpSMElHWXVuc1VmbVNDS3VjTnhGX1MzaHU1M29BdzhpMA",
+    "outlet": "서울Pn",
+    "published": "2026-12-28T01:32:06+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "(인사발령) 개인정보보호위원회 인사발령('24.12.11.자)",
+    "tags": [],
+    "title": "(인사발령) 개인정보보호위원회 인사발령('24.12.11.자)",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81VVR3YVY0X29oN2RaNkFkUVJxNS13RkVjRlJORi1ONmRTTnZoMmpXcEd5RTRQYnJEY290b0NIRmlzUTBOQlNuM0FQblBCZU84X0htNTByd182TGpSMElHWXVuc1VmbVNDS3VjTnhGX1MzaHU1M29BdzhpMA?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYkFVX3lxTE81NVV1d1BSVUxQRWl3blpHbHZKNjVKOHFnMW1iX1ppdE1YOUhLSmRKaFNnUldaLXZ5bmpKRHJaTGtKV19WbTdmeDlDTzlCSndFRGktU2ZHUUk1Wkx2Yjd4ODlB",
+    "outlet": "시사매거진",
+    "published": "2026-12-29T06:16:42+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "338호 사회이슈) 개인정보가 털리는 대한민국…디지털 사회의 안전망은 무너졌나",
+    "tags": [],
+    "title": "338호 사회이슈) 개인정보가 털리는 대한민국…디지털 사회의 안전망은 무너졌나",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81NVV1d1BSVUxQRWl3blpHbHZKNjVKOHFnMW1iX1ppdE1YOUhLSmRKaFNnUldaLXZ5bmpKRHJaTGtKV19WbTdmeDlDTzlCSndFRGktU2ZHUUk1Wkx2Yjd4ODlB?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMibkFVX3lxTE42N3A5QXpYSHFGMnA1N2lyUGMxNjhlamZkdTExaDlSLUEwZzJLUXU1RndnVjV1TUZZZXhlMFQ5RTVreGJNZHhhZ1NJR3V0VTdJa0J3c0ZEXzFvcE5Uc0YzQXFwejVKMDJJZU5nbVJn0gFzQVVfeXFMTlZmUTBLWnMyWW56THFvcWZZTHV1ZTNqalN2MjZWSEI2WnNra2dLbktqQVZQWXlkSlM1Ul9nZU9rVWZKZ0lqNExiSTk3U1ItRlZyQVJmUWYtRXNsRUxKRzFVZDBrWjQ3SUJrcTdjYkYwSUJLOA",
+    "outlet": "한국일보",
+    "published": "2026-12-29T10:53:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "법무부 출입국 홈페이지 해킹… 외국인 개인정보 40만 건 유출",
+    "tags": [],
+    "title": "법무부 출입국 홈페이지 해킹… 외국인 개인정보 40만 건 유출",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42N3A5QXpYSHFGMnA1N2lyUGMxNjhlamZkdTExaDlSLUEwZzJLUXU1RndnVjV1TUZZZXhlMFQ5RTVreGJNZHhhZ1NJR3V0VTdJa0J3c0ZEXzFvcE5Uc0YzQXFwejVKMDJJZU5nbVJn0gFzQVVfeXFMTlZmUTBLWnMyWW56THFvcWZZTHV1ZTNqalN2MjZWSEI2WnNra2dLbktqQVZQWXlkSlM1Ul9nZU9rVWZKZ0lqNExiSTk3U1ItRlZyQVJmUWYtRXNsRUxKRzFVZDBrWjQ3SUJrcTdjYkYwSUJLOA?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiX0FVX3lxTE9PYUNQRXZONzNTUTRHUm5rdk9EcDFJTEVXbHktbEhYcU5WSDExQ3hoM3E5N29Bd0FIanc3MU54RkVQRFUtTTNIQ3VoUThhU2oyTjhVUXAwQXZqalJDdV80",
+    "outlet": "MTN 머니투데이방송",
+    "published": "2026-12-29T04:02:36+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "공공부문 개인정보 보호 인력 430명→832명...유출 사고 예방 강화",
+    "tags": [],
+    "title": "공공부문 개인정보 보호 인력 430명→832명...유출 사고 예방 강화",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PYUNQRXZONzNTUTRHUm5rdk9EcDFJTEVXbHktbEhYcU5WSDExQ3hoM3E5N29Bd0FIanc3MU54RkVQRFUtTTNIQ3VoUThhU2oyTjhVUXAwQXZqalJDdV80?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMib0FVX3lxTE50c2RuYzJ1Q1F4N0RrNDVKVzlMdFA1QUhDd1F4QjAtamhiRzVia0lfcUFLUGExSGRaaUZpeFpGckptd0o4ZVRmVExuU1RiYkhwQkVwYWk1anJYVEIxV2xJZmcyU1lwR2x2Z0ZlZVJMYw",
+    "outlet": "뉴스파이어",
+    "published": "2026-12-29T07:06:39+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "개인정보위, 업무혁신에 기여한 직원 대상 올해의 최고성과 선정",
+    "tags": [],
+    "title": "개인정보위, 업무혁신에 기여한 직원 대상 올해의 최고성과 선정",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50c2RuYzJ1Q1F4N0RrNDVKVzlMdFA1QUhDd1F4QjAtamhiRzVia0lfcUFLUGExSGRaaUZpeFpGckptd0o4ZVRmVExuU1RiYkhwQkVwYWk1anJYVEIxV2xJZmcyU1lwR2x2Z0ZlZVJMYw?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiVkFVX3lxTE9PTUFVYnJLWFZldWV1NktYMXZTXzRDamZzUWF6R3dMUXllczBWcEw5bXpvVVlSN3IwNEdOZzNCek5zQ01rdnVIMHZxQTRJU183b3N1MHRB",
+    "outlet": "헤럴드경제",
+    "published": "2026-12-29T10:10:06+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "법무부마저 뚫은 해킹…외국인 개인정보 약 40만건 유출 [세상&]",
+    "tags": [],
+    "title": "법무부마저 뚫은 해킹…외국인 개인정보 약 40만건 유출 [세상&]",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PTUFVYnJLWFZldWV1NktYMXZTXzRDamZzUWF6R3dMUXllczBWcEw5bXpvVVlSN3IwNEdOZzNCek5zQ01rdnVIMHZxQTRJU183b3N1MHRB?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMidkFVX3lxTFB0cGs4bFRUQlUta1Zqa3NrT2lFZE5RcWl4TWc2MkdFRmsxYWlJV2J1b3NnekNEYjNfejhkbjVFc0FEZEtnNjlIdDcwcFJTTGtYRTJCLWYyQ1RfOUJXZEZlY0FKWkRZR1MyeUY2Uk9SNm8xbUVyWXc",
+    "outlet": "인포스탁데일리",
+    "published": "2026-12-29T04:01:00+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "[현장에서] LG유플러스 개인정보 유출 수사 지연에 국회 질타…과기정통부 책임론 제기도",
+    "tags": [],
+    "title": "[현장에서] LG유플러스 개인정보 유출 수사 지연에 국회 질타…과기정통부 책임론 제기도",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0cGs4bFRUQlUta1Zqa3NrT2lFZE5RcWl4TWc2MkdFRmsxYWlJV2J1b3NnekNEYjNfejhkbjVFc0FEZEtnNjlIdDcwcFJTTGtYRTJCLWYyQ1RfOUJXZEZlY0FKWkRZR1MyeUY2Uk9SNm8xbUVyWXc?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYEFVX3lxTE9peHVhZmM4Mm5Rbjl2QUtsRXFLNGJNb2NqV0RyUzlMUnBCMkNiVU51NTF6WjBoYzVBd2hldmY3Ylo5VFUzc1Nkd084RDMteVRLdmdCWWZjakhsUjJEQzFJSg",
+    "outlet": "아시아경제",
+    "published": "2026-12-29T03:23:28+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "공공부문 개인정보 전담인력 2배 늘었다…402명 확충",
+    "tags": [],
+    "title": "공공부문 개인정보 전담인력 2배 늘었다…402명 확충",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9peHVhZmM4Mm5Rbjl2QUtsRXFLNGJNb2NqV0RyUzlMUnBCMkNiVU51NTF6WjBoYzVBd2hldmY3Ylo5VFUzc1Nkd084RDMteVRLdmdCWWZjakhsUjJEQzFJSg?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiU0FVX3lxTE16Tl9Rc2YwVVJvaGtOSVBwTWtfSF85QlRuVk1nTGI4NEU0ZFA3dWQ3T3psSlNzUFFUNV9MeGZpMjRYUDJsdWlIWGJKYU1vTjRUMU5j",
+    "outlet": "유스연합",
+    "published": "2026-12-29T09:32:17+00:00",
+    "severity": "info",
+    "source": "개인정보보호위원회",
+    "summary": "공공 개인정보 전담인력 2배로",
+    "tags": [],
+    "title": "공공 개인정보 전담인력 2배로",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16Tl9Rc2YwVVJvaGtOSVBwTWtfSF85QlRuVk1nTGI4NEU0ZFA3dWQ3T3psSlNzUFFUNV9MeGZpMjRYUDJsdWlIWGJKYU1vTjRUMU5j?oc=5"
+  },
+  {
+    "author": "",
+    "category": "news",
+    "id": "CBMiYkFVX3lxTFBtUkZTQXlfa2ZqSUhaa2hpUlc3X3dzMlJWZm4zWmVpWk9yc1VGMUh2VzNwQldLNVBFNXVvanJ1YW1NWV9WU05HekwwOEhXdUVEa0NmdGtVejhtX2JSeE5yVHBB",
+    "outlet": "CWN",
+    "published": "2026-12-29T03:27:15+00:00",
+    "severity": "info",
+    "source": "금융위원회",
+    "summary": "금융위원회, 송금·결제 블록체인 활용 길 연다…‘망분리 특례’ 추진",
+    "tags": [
+      "금융"
+    ],
+    "title": "금융위원회, 송금·결제 블록체인 활용 길 연다…‘망분리 특례’ 추진",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtUkZTQXlfa2ZqSUhaa2hpUlc3X3dzMlJWZm4zWmVpWk9yc1VGMUh2VzNwQldLNVBFNXVvanJ1YW1NWV9WU05HekwwOEhXdUVEa0NmdGtVejhtX2JSeE5yVHBB?oc=5"
+  },
+  {
+    "author": "",
+    "body_unavailable": true,
+    "category": "news",
+    "id": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188161",
+    "published": "2026-12-29T00:00:00+00:00",
+    "severity": "info",
+    "source": "과기정통부 보도자료",
+    "summary": "",
+    "tags": [],
+    "title": "과기정통부, 국내 주요 클라우드 기업(CSP)    보안 간담회 개최",
+    "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188161"
+  },
+  {
+    "author": "",
+    "body_unavailable": true,
+    "category": "news",
+    "id": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188165",
+    "published": "2026-12-29T00:00:00+00:00",
+    "severity": "info",
+    "source": "과기정통부 보도자료",
+    "summary": "- 「전파법 시행령」 일부개정령안 국무회의 의결, 2029년까지 감면 기한 3년 연장 -- 중소･중견 알뜰폰의 요금 인하 여력 확보 지원으로 가계통신비 부담 완화 기대 - - 법령 준수 여부와 연계한 차등 감면제도 도입으로 알뜰폰 시장의 신뢰성 제고 -",
+    "tags": [],
+    "title": "중소‧중견 알뜰폰 전파사용료 감면율 90%로 대폭 확대 이용자 보호‧정보보호 법령 위반 사업자는 감면율 축소",
+    "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188165"
   }
 ]
