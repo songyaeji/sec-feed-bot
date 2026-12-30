@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-28 [BleepingComputer](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/) — Blackboard 보안 침해로 전 세계 LMS 서비스 중단
+- 2026-12-28 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148263) — Blackboard LMS 운영 중단, 보안 사고 조사 중
 
 ## 관련

@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-23 [The Record](https://therecord.media/fidelity-uk-investment-platform-data-breach) — Fidelity UK 투자 플랫폼 사이버공격으로 개인정보 유출, 영국 투자 플랫폼 연쇄 침해 중
+- 2026-12-27 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148218) — Fidelity International 개인투자 플랫폼 이메일 발송 채널 무단 접근, 고객 이름·이메일·생년월일·우편번호 유출
 
 ## 관련

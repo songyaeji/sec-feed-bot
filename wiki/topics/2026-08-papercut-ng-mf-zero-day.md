@@ -18,5 +18,6 @@ cves: []
 - 2026-09-10 [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/) — AI 자동화 공격으로 395개 조직 침해
 - 2026-09-11 [The Hacker News](https://thehackernews.com/2026/09/papercut-replaces-emergency-patches.html) — PaperCut, 정기 유지보수 릴리스로 모든 비상 패치 대체 (NG 26.0.5, 25.0.13, 24.1.10)
 - 2026-12-25 [Security Affairs](https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html) — PaperCut AI 기반 익스플로잇 체인 공격 경고, 12월 29일 NG/MF 26.0.8·25.0.15 보안 업데이트 예정
+- 2026-12-29 [BleepingComputer](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/) — PaperCut 제로데이 7개 플로우 긴급 보안 업데이트 출시
 
 ## 관련

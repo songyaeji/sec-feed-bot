@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-25 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148280) — 교보증권 외부 IP 비정상 접근으로 고객 857명 정보 유출
+- 2026-12-28 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210565) — 고객과 임직원 992명 개인정보 유출 확인
 
 ## 관련

@@ -11,5 +11,6 @@ cves: []
 
 - 2026-12-25 [Security Affairs](https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html) — Coinbase 입금 처리 버그로 850만 달러 도난, 버그 수정 완료
 - 2026-12-25 [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) — Coinbase 입금 처리 버그 악용 사건 추가 보도, 소규모 자금 탈취 확인
+- 2026-12-28 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148258) — Coinbase 성탄절 입금 처리 버그 악용 사건 국내 보도
 
 ## 관련

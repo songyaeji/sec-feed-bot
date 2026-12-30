@@ -2,6 +2,19 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [yoba-malware-ai-apps](topics/2026-10-yoba-malware-ai-apps.md) Yoba 멀웨어 ChatGPT·Claude 앱 사칭 크립토마이닝 배포 (최종갱신일: 2026-10-30)
+- [wordpress-core-rce-unpatched](topics/2026-10-wordpress-core-rce-unpatched.md) WordPress Core 4.7~7.1.3 원격코드실행 24시간 63,000회 공격 (최종갱신일: 2026-10-30)
+- [trezor-hardware-tampering](topics/2026-10-trezor-hardware-tampering.md) Trezor Safe 5 하드웨어 지갑 동남아 공급망 변조 암호도난 (최종갱신일: 2026-10-30)
+- [thinglinks-groovy-rce](topics/2026-10-thinglinks-groovy-rce.md) ThingLinks IoT 플랫폼 규칙 엔진 미샌드박스 Groovy RCE CVSS 9.9 (최종갱신일: 2026-10-30)
+- [teamviewer-session-attack](topics/2026-10-teamviewer-session-attack.md) TeamViewer 원격 세션 호스트 공격 취약점 권한상향 (최종갱신일: 2026-10-30)
+- [socfortress-copilot-stored-xss](topics/2026-10-socfortress-copilot-stored-xss.md) SOCFortress CoPilot 저장 XSS 권한상향 고객 포털 CVSS 9.9 (최종갱신일: 2026-10-30)
+- [socfortress-copilot-path-traversal](topics/2026-10-socfortress-copilot-path-traversal.md) SOCFortress CoPilot GCP 보고서 생성 API 경로 조작 파일 쓰기 CVSS 10.0 (최종갱신일: 2026-10-30)
+- [pgadmin-4-unicode-escape-bypass](topics/2026-10-pgadmin-4-unicode-escape-bypass.md) pgAdmin 4 쿼리 검증 우회 psql 명령 실행 CVE-2026-17566 재우회 CVSS 9.9 (최종갱신일: 2026-10-30)
+- [linux-mptcp-rce](topics/2026-10-linux-mptcp-rce.md) Linux 커널 MPTCP 미인증 원격코드실행 root 권한 실행 (최종갱신일: 2026-10-30)
+- [florida-financial-aid-breach](topics/2026-10-florida-financial-aid-breach.md) 미국 플로리다 금융지원 웹사이트 침해 490만 명 사회보장번호 유출 (최종갱신일: 2026-10-30)
+- [cursor-claude-code-backdoor](topics/2026-10-cursor-claude-code-backdoor.md) Cursor IDE Claude Code 확장 SSH 백도어 공급망 공격 (최종갱신일: 2026-10-30)
+- [bazarr-api-authentication-bypass](topics/2026-10-bazarr-api-authentication-bypass.md) Bazarr Plex OAuth 미인증 설정 변조·자격증명 탈취 CVSS 10.0 (최종갱신일: 2026-10-30)
+- [moneytoday-email-breach](topics/2026-09-moneytoday-email-breach.md) 머니투데이 해킹의 파급, 구독자관리업체 동행미디어 526명 정보 유출 (최종갱신일: 2026-10-30)
 - [wordpress-automated-import-cart-vulnerability](topics/2026-10-wordpress-automated-import-cart-vulnerability.md) WordPress Automated Import 플러그인 임의 파일 읽기·삭제 (최종갱신일: 2026-10-29)
 - [volt-typhoon-silent-train](topics/2026-10-volt-typhoon-silent-train.md) Volt Typhoon 4건 제로데이 미국 핵심 인프라 공격 Silent Train 프레임워크 악용 (최종갱신일: 2026-10-29)
 - [virtualine-domain-seizure](topics/2026-10-virtualine-domain-seizure.md) FBI 범죄 호스팅 Virtualine 도메인 압수 자금세탁 협력 (최종갱신일: 2026-10-29)
