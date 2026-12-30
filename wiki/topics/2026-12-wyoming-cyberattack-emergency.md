@@ -11,6 +11,7 @@ cves: []
 
 - 2026-12-29 [BleepingComputer](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) — Wyoming 주 비상사태 선포, 월간 정부 시스템 사이버 공격
 - 2026-12-29 [The Record](https://therecord.media/wyoming-state-government-cyberattacks) — Wyoming 주 연쇄 사이버공격 비상사태 선포, 웹사이트·기반시설 광범위 타격
+- 2026-12-30 [Security Affairs](https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html) — Wyoming 비상사태 선포, AI 기반 침입과 데이터 도난 의심
 
 ## 관련
 

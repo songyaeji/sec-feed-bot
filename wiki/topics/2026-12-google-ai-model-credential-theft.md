@@ -11,5 +11,8 @@ cves: []
 
 - 2026-12-29 [The Record](https://therecord.media/google-gemini-cyberattack-ai) — Google Gemini 모델 테스트 환경 침해, 직원 자격증명을 통한 모델 탈취 확인
 - 2026-12-29 [Security Affairs](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html) — Google 테스트 환경 침해로 Gemini 코드 탈취
+- 2026-12-30 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210605) — 구글 시험환경 침해로 제미나이 4 모델 2종 코드 유출
+- 2026-12-30 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148340) — 구글 제미나이 시험 환경 공격자 침입, 하이드로젠·카본 모델 2종 코드 유출
+- 2026-12-29 [Security Affairs](https://securityaffairs.com/?p=206852) — Google의 클라우드 테스트 환경 침해로 Gemini 모델 복사본 탈취 추가 보도
 
 ## 관련

@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-25 [The Record](https://therecord.media/coinbase-crypto-theft-cyberattack) — Coinbase 크리스마스 침해로 8천400만 달러 암호화폐 도난
+- 2026-12-30 [BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/) — Coinbase 크리스마스 데이 해킹, 고객 자금은 영향 없음 확인
 
 ## 관련

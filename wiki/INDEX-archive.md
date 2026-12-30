@@ -2,6 +2,11 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [northflank-breach](topics/2026-10-northflank-breach.md) 클라우드 호스팅 플랫폼 Northflank 침해 고객 AI API 키 악용 (최종갱신일: 2026-10-31)
+- [hackers-now-exploiting-max-severity-gitlab](topics/2026-10-hackers-now-exploiting-max-severity-gitlab.md) GitLab 최고심각도 취약점 실제 악용 중 (최종갱신일: 2026-10-31)
+- [drupal-warns-of-critical-commerce-core](topics/2026-10-drupal-warns-of-critical-commerce-core.md) Drupal Commerce Core 접근제어 우회 취약점 (최종갱신일: 2026-10-31)
+- [chatgpt-share-link-xss](topics/2026-10-chatgpt-share-link-xss.md) ChatGPT 악의적 공유 링크 세션 XSS·비공개 대화 열람 (최종갱신일: 2026-10-31)
+- [android-sms-of-death](topics/2026-10-android-sms-of-death.md) Android SMS of Death 취약점 CVE-2026-58882 PoC 공개 (최종갱신일: 2026-10-31)
 - [yoba-malware-ai-apps](topics/2026-10-yoba-malware-ai-apps.md) Yoba 멀웨어 ChatGPT·Claude 앱 사칭 크립토마이닝 배포 (최종갱신일: 2026-10-30)
 - [wordpress-core-rce-unpatched](topics/2026-10-wordpress-core-rce-unpatched.md) WordPress Core 4.7~7.1.3 원격코드실행 24시간 63,000회 공격 (최종갱신일: 2026-10-30)
 - [trezor-hardware-tampering](topics/2026-10-trezor-hardware-tampering.md) Trezor Safe 5 하드웨어 지갑 동남아 공급망 변조 암호도난 (최종갱신일: 2026-10-30)
@@ -684,7 +689,6 @@
 - [zombie-cards-nfc-expiry-tampering](topics/2026-08-zombie-cards-nfc-expiry-tampering.md) 비자카드 "좀비 카드" NFC 유효기간 조작 공격 (최종갱신일: 2026-08-21)
 - [xinference-rce-eval-injection](topics/2026-08-xinference-rce-eval-injection.md) Xinference eval() 주입 원격코드실행 CVSS 10.0 (최종갱신일: 2026-08-21)
 - [trueconf-backdoor](topics/2026-08-trueconf-backdoor.md) Head Mare 그룹 TrueConf 서버 침해 설치 프로그램 백도어 변조·CVE-2026-72530/72529 공개 (최종갱신일: 2026-08-21)
-- [synkloader-teams-phishing](topics/2026-08-synkloader-teams-phishing.md) SynkLoader 신규 악성코드 Microsoft Teams 피싱 자격증명 탈취 (최종갱신일: 2026-08-21)
 - [sickkids-breach](topics/2026-08-sickkids-breach.md) SickKids 병원 직원·지원자 개인정보 유출 제3자 소프트웨어 결함 (최종갱신일: 2026-08-21)
 - [npm-redc2-supply-chain-attack](topics/2026-08-npm-redc2-supply-chain-attack.md) 14개의 악성 npm 패키지가 달력·스트릭 추적 유틸로 위장한 채 RedC2 4.0 Linux 백도어를 배포하고 있다 (최종갱신일: 2026-08-21)
 - [microsoft-entra-id-max-severity](topics/2026-08-microsoft-entra-id-max-severity.md) Microsoft Entra ID 최대 심각도 취약점 공격 악용 중 (최종갱신일: 2026-08-21)

@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-28 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210533) — LG CNS 기업용 AI, 스마트팩토리 기술지원 시스템 해킹, 고객 개인정보 유출 우려
+- 2026-12-28 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148284) — LG CNS 침해가 고객사로 확대, 투썸플레이스 등 복수 고객사 임직원 정보 유출
 
 ## 관련

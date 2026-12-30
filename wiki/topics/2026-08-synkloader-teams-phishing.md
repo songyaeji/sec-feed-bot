@@ -10,3 +10,4 @@ cves: []
 ## 타임라인
 
 - 2026-08-21 [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-synkloader-malware-pushed-in-microsoft-teams-phishing-campaign/) — SynkLoader 신규 악성코드 Teams 피싱 캠프 자격증명 탈취
+- 2026-12-30 [BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) — SynkLoader, 가짜 IT 지원 사칭 캠페인으로 단일 조직에서 43GB 데이터 80분 내 탈취
