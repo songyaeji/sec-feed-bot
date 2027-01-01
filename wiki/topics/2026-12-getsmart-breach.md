@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-17 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148072) — 겟스마트 관리자 영역 비정상 접근, 12월 13-14일 사건, 고객사 임직원 개인정보 유출, KISA·개인정보위에 신고
+- 2026-12-29 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148306) — GS25 교육 플랫폼 운영사 침해 확인, 가맹점주 아이디, 이름, 휴대전화번호 등 개인정보 유출
 
 ## 관련

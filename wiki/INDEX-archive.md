@@ -2,6 +2,21 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [wordpress-rce](topics/2026-11-wordpress-rce.md) WordPress 7.1.4 RCE 취약점 — 24시간 6만3천 건 공격 (최종갱신일: 2026-11-01)
+- [telegram-android-flaw-lets-attackers](topics/2026-11-telegram-android-flaw-lets-attackers.md) Telegram Android 음성통화 응답 시 원격코드실행 취약점 (최종갱신일: 2026-11-01)
+- [prefab-ui-pyodide-rce](topics/2026-11-prefab-ui-pyodide-rce.md) Prefab UI Generative 샌드박스 Pyodide 파일 쓰기 RCE CVSS 10.0 (최종갱신일: 2026-11-01)
+- [polymarket-supply-chain-attack](topics/2026-11-polymarket-supply-chain-attack.md) 예측시장 Polymarket 공급망 공격으로 $2.7M 암호화폐 도난 (최종갱신일: 2026-11-01)
+- [oray-pugongying-auth-bypass](topics/2026-11-oray-pugongying-auth-bypass.md) Oray Pugongying X5 Pro API 권한 검증 미흡 권한우회 (최종갱신일: 2026-11-01)
+- [ntt-digital-securities-breach](topics/2026-11-ntt-digital-securities-breach.md) 일본 NTT데이터 디지털증권 서비스 해킹 수천 명 개인정보 유출 (최종갱신일: 2026-11-01)
+- [netamloader-malware](topics/2026-11-netamloader-malware.md) NetamLoader 아시아 정부 기관 표적 신규 .NET 악성코드 감염 체인 (최종갱신일: 2026-11-01)
+- [moin-breach](topics/2026-11-moin-breach.md) 해외송금 핀테크 모인 해킹 신분증·주민번호·계좌정보 유출 (최종갱신일: 2026-11-01)
+- [lxd-microcloud-auth-bypass](topics/2026-11-lxd-microcloud-auth-bypass.md) Canonical LXD·MicroCloud CVSS 10.0 인증 우회 취약점 (최종갱신일: 2026-11-01)
+- [hitachi-energy-tro600-series-products](topics/2026-11-hitachi-energy-tro600-series-products.md) Hitachi Energy TRO600 — 원격코드 실행 취약점 (최종갱신일: 2026-11-01)
+- [hanpass-breach](topics/2026-11-hanpass-breach.md) 핀테크 한패스 해킹으로 고객 개인정보 유출 (최종갱신일: 2026-11-01)
+- [event-0550d724](topics/2026-11-event-0550d724.md) 더존비즈온 백업서비스 침해 금융·공공기관 광범위 유출 (최종갱신일: 2026-11-01)
+- [beta9-worker-rce](topics/2026-11-beta9-worker-rce.md) Beta9 빌드 워커 컨테이너 격리 우회 파일시스템 접근 RCE CVSS 9.9 (최종갱신일: 2026-11-01)
+- [alpine-linux-gitlab-rce](topics/2026-11-alpine-linux-gitlab-rce.md) Alpine Linux 개발 GitLab 치명적 취약점 악용 시도로 서버 재구축 (최종갱신일: 2026-11-01)
+- [hugging-face-gpu-malware-campaign](topics/2026-10-hugging-face-gpu-malware-campaign.md) Hugging Face 말웨어 캠프인 GPU 크립토마이닝 28,000회 감염 (최종갱신일: 2026-11-01)
 - [northflank-breach](topics/2026-10-northflank-breach.md) 클라우드 호스팅 플랫폼 Northflank 침해 고객 AI API 키 악용 (최종갱신일: 2026-10-31)
 - [hackers-now-exploiting-max-severity-gitlab](topics/2026-10-hackers-now-exploiting-max-severity-gitlab.md) GitLab 최고심각도 취약점 실제 악용 중 (최종갱신일: 2026-10-31)
 - [drupal-warns-of-critical-commerce-core](topics/2026-10-drupal-warns-of-critical-commerce-core.md) Drupal Commerce Core 접근제어 우회 취약점 (최종갱신일: 2026-10-31)

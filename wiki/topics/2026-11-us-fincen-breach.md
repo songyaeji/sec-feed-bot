@@ -10,3 +10,4 @@ cves: []
 ## 타임라인
 
 - 2026-11-25 [The Hacker News](https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html) — FinCEN 사이버 침해 확인, 일부 시스템 오프라인 전환
+- 2026-12-31 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148346) — FinCEN, 침입자가 시스템에서 제거됐다고 확인, 침해로 보고 기한을 못 맞춘 금융사에 제재 없음 선언

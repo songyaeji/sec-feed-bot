@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-27 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210519) — 토스, Nightfall AI 보안 솔루션 공급사 침해로 임직원 개인정보 유출
+- 2026-12-31 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210627) — Nightfall AI CEO 공식 입장, 인프라 침해 인정 및 고객사 데이터 접근 확인, 싱가포르 엔다우어스도 피해
 
 ## 관련

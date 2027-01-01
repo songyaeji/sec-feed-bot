@@ -13,5 +13,8 @@ cves: []
 - 2026-12-21 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148121) — Microsoft가 PQC 하이브리드 암호 도입 목표를 2029년에서 2027년 말로 단축, AI 암호화 위협 가속화 이유
 - 2026-12-30 [NCSC-UK](https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration) — NCSC CEO, 미국 NSA 권고 이후 양자 내성 암호화 마이그레이션 긴급성 재강조
 - 2026-12-30 [The Record](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades) — NSA, CISA, NIST 등이 교체해야 할 4가지 취약 암호화 알고리즘 지정, 양자 내성 암호화로 전환 권고
+- 2026-12-31 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148380) — NSA, P-256·DSA 등 AI 기반 공격에 취약한 암호화 알고리즘 지목, PQC 조속 전환 권고
+- 2026-12-31 [Security Affairs](https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html) — 미국 정부기관, AI 발전이 기존 암호화 알고리즘에 미치는 위협 경고, **양자내성암호화**(PQC) 전환 서두를 것 권고
+- 2026-12-31 [The Hacker News](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html) — NSA, CISA가 P-256, Ed25519 등 폐기 권고, 2027년 12월 31일 데드라인 설정
 
 ## 관련
