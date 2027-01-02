@@ -2,6 +2,19 @@
 
 최종갱신일이 오래돼 INDEX.md에서 빠진 토픽 목록(자동 생성 — wiki_index.rebuild_index).
 
+- [volta-infostealer-ai](topics/2026-11-volta-infostealer-ai.md) VOLTA 정보탈취 악성코드 LLM 사용해 피해자 가치 자동 평가 (최종갱신일: 2026-11-02)
+- [ukraine-russia-emergency-alert-breach](topics/2026-11-ukraine-russia-emergency-alert-breach.md) 우크라이나 러시아 긴급경보 앱 침해 가짜 핵 위협 경고 송출 (최종갱신일: 2026-11-02)
+- [lcsi-breach](topics/2026-11-lcsi-breach.md) 림스연구소 홈페이지 해킹 회원 개인정보 유출 가능성 (최종갱신일: 2026-11-02)
+- [langflow-unauthenticated-rce](topics/2026-11-langflow-unauthenticated-rce.md) Langflow AI 플랫폼 미인증 원격코드실행 두 개 취약점 1.0.0~1.12.8 영향 (최종갱신일: 2026-11-02)
+- [hive-entertainment-breach](topics/2026-11-hive-entertainment-breach.md) SK하이브 엔터테인먼트 전자결재시스템 침해 협력사·임직원 정보 유출 (최종갱신일: 2026-11-02)
+- [hacker-leaks-data-on-more-than](topics/2026-11-hacker-leaks-data-on-more-than.md) 미국 국토안보부 직원 4만명 개인정보 유출 (최종갱신일: 2026-11-02)
+- [government-linux-sysgorat-campaign](topics/2026-11-government-linux-sysgorat-campaign.md) 정부 표적 Linux 사이버스파이 캠페인 CL-UNK-1211 SysGoRAT RAT AI 스크립트 (최종갱신일: 2026-11-02)
+- [dlink-router-tftp-vulnerabilities](topics/2026-11-dlink-router-tftp-vulnerabilities.md) D-Link DIR-505 TFTP 업로드 버퍼오버플로우 CVSS 10.0 (최종갱신일: 2026-11-02)
+- [darkblinders-israel-kurdistan-breach](topics/2026-11-darkblinders-israel-kurdistan-breach.md) 이란 국가행위자 DarkBlinders 이스라엘 고위 인물·이라크 쿠르드 정부 클라우드 침해 (최종갱신일: 2026-11-02)
+- [arara-message-breach](topics/2026-11-arara-message-breach.md) 일본 이메일 서비스 아라라 메시지 해킹 피해 301만건에서 7700만건으로 확대 (최종갱신일: 2026-11-02)
+- [wavlink-iot-vulnerabilities](topics/2026-10-wavlink-iot-vulnerabilities.md) Wavlink IP 카메라·무선 제품 버퍼오버플로우·명령 인젝션 CVSS 10.0 (최종갱신일: 2026-11-02)
+- [microsoft-teams-it-support-scams](topics/2026-10-microsoft-teams-it-support-scams.md) Teams 외부 채팅으로 IT 지원 사칭 피싱·멀웨어 배포 AD CS 악용 도메인 컨트롤러 접근 (최종갱신일: 2026-11-02)
+- [ivanti-connect-secure-zerodaychain](topics/2026-10-ivanti-connect-secure-zerodaychain.md) Ivanti Connect Secure 세 개 제로데이 체인화 루트 권한 실행 두 개 패치 공개 (최종갱신일: 2026-11-02)
 - [wordpress-rce](topics/2026-11-wordpress-rce.md) WordPress 7.1.4 RCE 취약점 — 24시간 6만3천 건 공격 (최종갱신일: 2026-11-01)
 - [telegram-android-flaw-lets-attackers](topics/2026-11-telegram-android-flaw-lets-attackers.md) Telegram Android 음성통화 응답 시 원격코드실행 취약점 (최종갱신일: 2026-11-01)
 - [prefab-ui-pyodide-rce](topics/2026-11-prefab-ui-pyodide-rce.md) Prefab UI Generative 샌드박스 Pyodide 파일 쓰기 RCE CVSS 10.0 (최종갱신일: 2026-11-01)

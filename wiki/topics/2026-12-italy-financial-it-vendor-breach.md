@@ -10,5 +10,6 @@ cves: []
 ## 타임라인
 
 - 2026-12-31 [데일리시큐](https://www.dailysecu.com/news/articleView.html?idxno=210621) — 이탈리아 금융 IT 위탁사 엑스체인징 침해, 금융사 약 30곳 고객 개인정보 대량 유출, 현·전 고객 신분증·생년월일·거주지·납세번호 포함
+- 2027-01-01 [보안뉴스](https://www.boannews.com/news/articleView.html?idxno=148373) — 삭소SIM(Saxo SIM) 피해 확인, 엑스체인징 이탈리아 침해로 거주지·은행정보·신용카드 일부 포함 고객정보 유출
 
 ## 관련
